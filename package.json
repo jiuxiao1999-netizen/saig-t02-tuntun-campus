@@ -1,0 +1,23 @@
+{
+  "name":"tuntun-campus",
+  "version":"1.0.0",
+  "private":true,
+  "type":"module",
+  "engines":{"node":">=22.13"},
+  "scripts":{
+    "start":"node --env-file-if-exists=.env backend/server.js",
+    "test:pwa":"node tests/pwa.mjs",
+    "icons":"node scripts/render-icons.mjs",
+    "seed":"node scripts/seed.mjs",
+    "test:frontend":"node frontend/shared/check.mjs",
+    "test:e2e":"node tests/e2e-dual-end.mjs",
+    "test:fix":"node tests/fix-round1.mjs",
+    "test:fields":"node tests/field-alignment.mjs",
+    "test:trials":"node tests/trials.mjs",
+    "capture":"node tests/fix-round1.mjs --capture && node tests/field-alignment.mjs --capture && node tests/e2e-dual-end.mjs --capture && node tests/trials.mjs --capture --first && node tests/trials.mjs --capture && node scripts/package-evidence.mjs && node tests/verify-delivery.mjs",
+    "verify:delivery":"node tests/verify-delivery.mjs && swift tests/verify-pdfs.swift",
+    "test:backend":"node scripts/test-backend.mjs",
+    "test":"node scripts/test-backend.mjs",
+    "smoke":"DEMO_FALLBACK=1 node scripts/test-backend.mjs"
+  }
+}

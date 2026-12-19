@@ -1,0 +1,1839 @@
+{
+  "styles": {
+    "warm": [
+      "好呀，已询问 3 位同学，当前协商中，冻结 6 积分。正在等同学回应。 有变化随时告诉我。",
+      "好呀，已询问 3 位同学，冻结 6 积分。实际放款 0 积分。 有变化随时告诉我。",
+      "好呀，已询问 3 位同学，当前无人接单，冻结 6 积分。 有变化随时告诉我。"
+    ],
+    "efficient": [
+      "已询问 3 位同学，当前协商中，冻结 6 积分。正在等同学回应。",
+      "已询问 3 位同学，冻结 6 积分。实际放款 0 积分。",
+      "已询问 3 位同学，当前无人接单，冻结 6 积分。"
+    ],
+    "lively": [
+      "来啦！已询问 3 位同学，当前协商中，冻结 6 积分。正在等同学回应。 🐬",
+      "来啦！已询问 3 位同学，冻结 6 积分。实际放款 0 积分。 🐬",
+      "来啦！已询问 3 位同学，当前无人接单，冻结 6 积分。 🐬"
+    ]
+  },
+  "diffs": [
+    {
+      "title": "今天顺路带饭",
+      "body": "我分 1 轮询问了 3 只豚豚。一位同学接单了。对方已报告送达。结果为确认放款。冻结 6 积分，放款 6 积分。",
+      "kind": "success_food",
+      "order": "H0017",
+      "evidence": {
+        "source_order_id": "H0017",
+        "source_task_id": "T-demo-0026",
+        "events": [
+          {
+            "message_id": "msg-c3fdd06a-317b-4f91-9f39-6dedc48025c8",
+            "parent_message_id": null,
+            "action": "escrow/freeze",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 1,
+            "round_no": null,
+            "created_at": "2026-12-18T11:40:00.188+08:00"
+          },
+          {
+            "message_id": "msg-d052b86c-737d-45d2-9f43-c91195ef1863",
+            "parent_message_id": null,
+            "action": "tasks/propose",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:00.189+08:00"
+          },
+          {
+            "message_id": "msg-ea609782-1bd4-44de-9a7d-74883417bc4d",
+            "parent_message_id": null,
+            "action": "tasks/propose",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_xiaoyu",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:00.189+08:00"
+          },
+          {
+            "message_id": "msg-4bf116be-75e3-4eec-88c1-de0a49b18536",
+            "parent_message_id": null,
+            "action": "tasks/propose",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_niannian",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:00.190+08:00"
+          },
+          {
+            "message_id": "msg-fcada6f4-fac7-4bb9-9287-313d0b49b6d1",
+            "parent_message_id": "msg-d052b86c-737d-45d2-9f43-c91195ef1863",
+            "action": "tasks/screen",
+            "sender_agent": "tt_zhixia",
+            "receiver_agent": "tt_me",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:00.190+08:00"
+          },
+          {
+            "message_id": "msg-699510bb-26e3-4d14-bf8a-8133dcc9c904",
+            "parent_message_id": "msg-ea609782-1bd4-44de-9a7d-74883417bc4d",
+            "action": "tasks/screen",
+            "sender_agent": "tt_xiaoyu",
+            "receiver_agent": "tt_me",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:00.190+08:00"
+          },
+          {
+            "message_id": "msg-735e0c23-a4df-4367-ab0f-6bcc039d1a08",
+            "parent_message_id": "msg-4bf116be-75e3-4eec-88c1-de0a49b18536",
+            "action": "tasks/screen",
+            "sender_agent": "tt_niannian",
+            "receiver_agent": "tt_me",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:00.190+08:00"
+          },
+          {
+            "message_id": "msg-c1729c8b-a5bf-481e-8e7c-82b80a880da1",
+            "parent_message_id": "msg-d052b86c-737d-45d2-9f43-c91195ef1863",
+            "action": "tasks/accept",
+            "sender_agent": "tt_zhixia",
+            "receiver_agent": "tt_me",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:06.110+08:00"
+          },
+          {
+            "message_id": "msg-8f26d225-328a-4d53-8290-f95be12d740f",
+            "parent_message_id": "msg-699510bb-26e3-4d14-bf8a-8133dcc9c904",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_xiaoyu",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:06.110+08:00"
+          },
+          {
+            "message_id": "msg-a6e7aeab-0401-4548-8873-b9db188b3899",
+            "parent_message_id": "msg-735e0c23-a4df-4367-ab0f-6bcc039d1a08",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_niannian",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:06.110+08:00"
+          },
+          {
+            "message_id": "msg-dfa58457-0461-46de-86f1-16f8299eace5",
+            "parent_message_id": "msg-c1729c8b-a5bf-481e-8e7c-82b80a880da1",
+            "action": "tasks/confirm_meetup",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:06.128+08:00"
+          },
+          {
+            "message_id": "msg-f70875f5-2884-490e-b2d0-a34625dc0984",
+            "parent_message_id": "msg-d052b86c-737d-45d2-9f43-c91195ef1863",
+            "action": "tasks/confirm_meetup",
+            "sender_agent": "tt_zhixia",
+            "receiver_agent": "tt_me",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:06.162+08:00"
+          },
+          {
+            "message_id": "msg-e0fa28e9-be73-46a6-9d77-7c7c774f2db6",
+            "parent_message_id": "msg-d052b86c-737d-45d2-9f43-c91195ef1863",
+            "action": "tasks/deliver",
+            "sender_agent": "tt_zhixia",
+            "receiver_agent": "tt_me",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:06.227+08:00"
+          },
+          {
+            "message_id": "msg-8a3f7a8a-4e69-40ba-b9cf-c1d91c2440ea",
+            "parent_message_id": "msg-c3fdd06a-317b-4f91-9f39-6dedc48025c8",
+            "action": "escrow/release",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 1,
+            "round_no": null,
+            "created_at": "2026-12-18T11:40:06.248+08:00"
+          },
+          {
+            "message_id": "msg-40df2231-bac7-44f9-ab9f-92ce73d7d3e4",
+            "parent_message_id": "msg-e0fa28e9-be73-46a6-9d77-7c7c774f2db6",
+            "action": "escrow/release",
+            "sender_agent": "system",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:06.248+08:00"
+          }
+        ],
+        "round_events": [
+          {
+            "round_no": 1,
+            "status": "matched",
+            "started_at": "2026-12-18T11:40:00.189+08:00",
+            "closed_at": "2026-12-18T11:40:06.110+08:00"
+          }
+        ],
+        "contacted": 3,
+        "rounds": 1,
+        "counters": 0,
+        "rejected": 0,
+        "status": "RELEASED",
+        "ledger": [
+          {
+            "serial": 27,
+            "kind": "FREEZE",
+            "amount_cents": 600,
+            "created_at": "2026-12-18T11:40:00.188+08:00"
+          },
+          {
+            "serial": 28,
+            "kind": "RELEASE",
+            "amount_cents": 600,
+            "created_at": "2026-12-18T11:40:06.248+08:00"
+          }
+        ],
+        "frozen_cents": 0,
+        "release_cents": 600,
+        "refund_cents": 0,
+        "reconciled": true
+      },
+      "checked_messages": 15,
+      "checked_ledger": 2,
+      "differences": []
+    },
+    {
+      "title": "婉拒还价后，另一位同学接单了",
+      "body": "我分 1 轮询问了 3 只豚豚。收到 1 次报价，婉拒了 1 次。一位同学接单了。对方已报告送达。结果为确认放款。冻结 6 积分，放款 6 积分。",
+      "kind": "renegotiated_found",
+      "order": "H0018",
+      "evidence": {
+        "source_order_id": "H0018",
+        "source_task_id": "T-demo-0027",
+        "events": [
+          {
+            "message_id": "msg-42a00037-fa05-4d65-961e-8bea63a9be8a",
+            "parent_message_id": null,
+            "action": "escrow/freeze",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 1,
+            "round_no": null,
+            "created_at": "2026-12-18T11:40:06.279+08:00"
+          },
+          {
+            "message_id": "msg-ab576d77-29e7-4aec-a43f-d87224df20d7",
+            "parent_message_id": null,
+            "action": "tasks/propose",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:06.280+08:00"
+          },
+          {
+            "message_id": "msg-c4a64fda-5948-484c-9b96-7731d621d900",
+            "parent_message_id": null,
+            "action": "tasks/propose",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_xiaoyu",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:06.281+08:00"
+          },
+          {
+            "message_id": "msg-ef5b8631-acbb-46b0-8661-40d14d6a271a",
+            "parent_message_id": null,
+            "action": "tasks/propose",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_niannian",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:06.281+08:00"
+          },
+          {
+            "message_id": "msg-012ced9e-df48-4d5f-ab73-bc4485ecd09a",
+            "parent_message_id": "msg-ab576d77-29e7-4aec-a43f-d87224df20d7",
+            "action": "tasks/screen",
+            "sender_agent": "tt_zhixia",
+            "receiver_agent": "tt_me",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:06.281+08:00"
+          },
+          {
+            "message_id": "msg-3eba4fa8-87e7-446e-ba37-014fee2e34c4",
+            "parent_message_id": "msg-c4a64fda-5948-484c-9b96-7731d621d900",
+            "action": "tasks/screen",
+            "sender_agent": "tt_xiaoyu",
+            "receiver_agent": "tt_me",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:06.281+08:00"
+          },
+          {
+            "message_id": "msg-e6b3139e-1c12-4cd0-ac54-218a4a34b6ef",
+            "parent_message_id": "msg-3eba4fa8-87e7-446e-ba37-014fee2e34c4",
+            "action": "tasks/reject",
+            "sender_agent": "tt_xiaoyu",
+            "receiver_agent": "tt_me",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:06.281+08:00"
+          },
+          {
+            "message_id": "msg-a0a72ad3-12c9-4d88-a768-bb69570dae98",
+            "parent_message_id": "msg-ef5b8631-acbb-46b0-8661-40d14d6a271a",
+            "action": "tasks/screen",
+            "sender_agent": "tt_niannian",
+            "receiver_agent": "tt_me",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:06.281+08:00"
+          },
+          {
+            "message_id": "msg-3600ccb5-b7a0-4239-a9fb-c8fafa824148",
+            "parent_message_id": "msg-a0a72ad3-12c9-4d88-a768-bb69570dae98",
+            "action": "tasks/counter",
+            "sender_agent": "tt_niannian",
+            "receiver_agent": "tt_me",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:06.282+08:00"
+          },
+          {
+            "message_id": "msg-8395467f-d8c6-4f5f-bc39-cf071898468d",
+            "parent_message_id": "msg-3600ccb5-b7a0-4239-a9fb-c8fafa824148",
+            "action": "tasks/reject",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_niannian",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:06.286+08:00"
+          },
+          {
+            "message_id": "msg-5a182cb4-7018-4db8-9d9e-2d0713a5efea",
+            "parent_message_id": "msg-ab576d77-29e7-4aec-a43f-d87224df20d7",
+            "action": "tasks/accept",
+            "sender_agent": "tt_zhixia",
+            "receiver_agent": "tt_me",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:06.540+08:00"
+          },
+          {
+            "message_id": "msg-e247d50c-9792-4a63-8934-0b500aea7e82",
+            "parent_message_id": "msg-5a182cb4-7018-4db8-9d9e-2d0713a5efea",
+            "action": "tasks/confirm_meetup",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:06.558+08:00"
+          },
+          {
+            "message_id": "msg-da1b136e-f3c1-4ae4-982a-bddc87b4fae4",
+            "parent_message_id": "msg-ab576d77-29e7-4aec-a43f-d87224df20d7",
+            "action": "tasks/confirm_meetup",
+            "sender_agent": "tt_zhixia",
+            "receiver_agent": "tt_me",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:06.590+08:00"
+          },
+          {
+            "message_id": "msg-3d2a9fd3-93bc-4f67-b0c0-ed736359a72c",
+            "parent_message_id": "msg-ab576d77-29e7-4aec-a43f-d87224df20d7",
+            "action": "tasks/deliver",
+            "sender_agent": "tt_zhixia",
+            "receiver_agent": "tt_me",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:06.640+08:00"
+          },
+          {
+            "message_id": "msg-d8d9e33d-1460-44cc-a83b-5889757e7f29",
+            "parent_message_id": "msg-42a00037-fa05-4d65-961e-8bea63a9be8a",
+            "action": "escrow/release",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 1,
+            "round_no": null,
+            "created_at": "2026-12-18T11:40:06.659+08:00"
+          },
+          {
+            "message_id": "msg-f2be2ab5-78b8-44bc-ae57-8de60a5e402f",
+            "parent_message_id": "msg-3d2a9fd3-93bc-4f67-b0c0-ed736359a72c",
+            "action": "escrow/release",
+            "sender_agent": "system",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:06.659+08:00"
+          }
+        ],
+        "round_events": [
+          {
+            "round_no": 1,
+            "status": "matched",
+            "started_at": "2026-12-18T11:40:06.280+08:00",
+            "closed_at": "2026-12-18T11:40:06.540+08:00"
+          }
+        ],
+        "contacted": 3,
+        "rounds": 1,
+        "counters": 1,
+        "rejected": 1,
+        "status": "RELEASED",
+        "ledger": [
+          {
+            "serial": 29,
+            "kind": "FREEZE",
+            "amount_cents": 600,
+            "created_at": "2026-12-18T11:40:06.279+08:00"
+          },
+          {
+            "serial": 30,
+            "kind": "RELEASE",
+            "amount_cents": 600,
+            "created_at": "2026-12-18T11:40:06.659+08:00"
+          }
+        ],
+        "frozen_cents": 0,
+        "release_cents": 600,
+        "refund_cents": 0,
+        "reconciled": true
+      },
+      "checked_messages": 16,
+      "checked_ledger": 2,
+      "differences": []
+    },
+    {
+      "title": "无人接单，积分已退回",
+      "body": "我分 1 轮询问了 3 只豚豚。结果为超时退回。冻结 6 积分，退回 6 积分。",
+      "kind": "timeout_refunded",
+      "order": "H0019",
+      "evidence": {
+        "source_order_id": "H0019",
+        "source_task_id": "T-demo-0028",
+        "events": [
+          {
+            "message_id": "msg-d1ef32e4-ccef-4154-860c-8c15a62f7d57",
+            "parent_message_id": null,
+            "action": "escrow/freeze",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 1,
+            "round_no": null,
+            "created_at": "2026-12-18T11:40:06.684+08:00"
+          },
+          {
+            "message_id": "msg-9b926f14-9f68-4f0c-a7ea-ff587e78ed4d",
+            "parent_message_id": null,
+            "action": "tasks/propose",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:06.685+08:00"
+          },
+          {
+            "message_id": "msg-34370641-fe54-4b7d-9d35-1ac70aca113d",
+            "parent_message_id": null,
+            "action": "tasks/propose",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_xiaoyu",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:06.685+08:00"
+          },
+          {
+            "message_id": "msg-689f613a-8292-477b-bfde-f48adedc7fd2",
+            "parent_message_id": null,
+            "action": "tasks/propose",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_niannian",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:06.686+08:00"
+          },
+          {
+            "message_id": "msg-8eef4299-66f0-4bed-b413-d000571f0515",
+            "parent_message_id": "msg-9b926f14-9f68-4f0c-a7ea-ff587e78ed4d",
+            "action": "tasks/screen",
+            "sender_agent": "tt_zhixia",
+            "receiver_agent": "tt_me",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:06.686+08:00"
+          },
+          {
+            "message_id": "msg-e5c52a59-9f46-4040-bb25-ef8e84dc1e7b",
+            "parent_message_id": "msg-34370641-fe54-4b7d-9d35-1ac70aca113d",
+            "action": "tasks/screen",
+            "sender_agent": "tt_xiaoyu",
+            "receiver_agent": "tt_me",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:06.686+08:00"
+          },
+          {
+            "message_id": "msg-2a280f97-0103-4944-a7b7-252d85d0939a",
+            "parent_message_id": "msg-689f613a-8292-477b-bfde-f48adedc7fd2",
+            "action": "tasks/screen",
+            "sender_agent": "tt_niannian",
+            "receiver_agent": "tt_me",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:40:06.686+08:00"
+          },
+          {
+            "message_id": "msg-e21cd609-d05b-439a-a19a-2d49f75970cf",
+            "parent_message_id": "msg-8eef4299-66f0-4bed-b413-d000571f0515",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.688+08:00"
+          },
+          {
+            "message_id": "msg-f69536d2-c614-496f-9cc0-429b1005ea71",
+            "parent_message_id": "msg-e5c52a59-9f46-4040-bb25-ef8e84dc1e7b",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_xiaoyu",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.688+08:00"
+          },
+          {
+            "message_id": "msg-7c05b759-bceb-4493-9599-17933d7bbf55",
+            "parent_message_id": "msg-2a280f97-0103-4944-a7b7-252d85d0939a",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_niannian",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.689+08:00"
+          },
+          {
+            "message_id": "msg-aabbac7d-2445-405d-b0ad-d6bce1c3988a",
+            "parent_message_id": "msg-d1ef32e4-ccef-4154-860c-8c15a62f7d57",
+            "action": "escrow/refund",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 2,
+            "round_no": null,
+            "created_at": "2026-12-18T11:56:06.689+08:00"
+          }
+        ],
+        "round_events": [
+          {
+            "round_no": 1,
+            "status": "cancelled",
+            "started_at": "2026-12-18T11:40:06.685+08:00",
+            "closed_at": "2026-12-18T11:56:06.689+08:00"
+          }
+        ],
+        "contacted": 3,
+        "rounds": 1,
+        "counters": 0,
+        "rejected": 0,
+        "status": "TIMEOUT_REFUNDED",
+        "ledger": [
+          {
+            "serial": 31,
+            "kind": "FREEZE",
+            "amount_cents": 600,
+            "created_at": "2026-12-18T11:40:06.684+08:00"
+          },
+          {
+            "serial": 32,
+            "kind": "REFUND",
+            "amount_cents": 600,
+            "created_at": "2026-12-18T11:56:06.689+08:00"
+          }
+        ],
+        "frozen_cents": 0,
+        "release_cents": 0,
+        "refund_cents": 600,
+        "reconciled": true
+      },
+      "checked_messages": 11,
+      "checked_ledger": 2,
+      "differences": []
+    },
+    {
+      "title": "取消退回",
+      "body": "我分 1 轮询问了 3 只豚豚。更新了互助条件。结果为取消退回。冻结 6 积分，补冻 1.35 积分，退差 1.35 积分，补冻 1.35 积分，退差 1.35 积分，补冻 1.35 积分，退差 1.35 积分，补冻 1.35 积分，退差 1.35 积分，补冻 1.35 积分，退差 1.35 积分，补冻 1.35 积分，退差 1.35 积分，补冻 1.35 积分，退差 1.35 积分，补冻 1.35 积分，退差 1.35 积分，补冻 1.35 积分，退差 1.35 积分，补冻 1.35 积分，退差 1.35 积分，补冻 1.35 积分，退差 1.35 积分，补冻 1.35 积分，退差 1.35 积分，退回 6 积分。",
+      "kind": "custom",
+      "order": "H0020",
+      "evidence": {
+        "source_order_id": "H0020",
+        "source_task_id": "T-demo-0029",
+        "events": [
+          {
+            "message_id": "msg-7d8984d9-3110-43d4-b351-a595063f0c95",
+            "parent_message_id": null,
+            "action": "escrow/freeze",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 1,
+            "round_no": null,
+            "created_at": "2026-12-18T11:56:06.695+08:00"
+          },
+          {
+            "message_id": "msg-2cca10c9-6ae3-48d8-a95d-d6ee7b7aa4d5",
+            "parent_message_id": null,
+            "action": "tasks/propose",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_jiangyutong",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.695+08:00"
+          },
+          {
+            "message_id": "msg-22e6911b-1804-4aa7-a290-316fbac68596",
+            "parent_message_id": null,
+            "action": "tasks/propose",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_dachuan",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.696+08:00"
+          },
+          {
+            "message_id": "msg-5f4a669d-3586-44d5-beb3-114b5036ef35",
+            "parent_message_id": null,
+            "action": "tasks/propose",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.696+08:00"
+          },
+          {
+            "message_id": "msg-e3e4dbf2-10f0-4a19-a097-f00e2eb98d40",
+            "parent_message_id": "msg-2cca10c9-6ae3-48d8-a95d-d6ee7b7aa4d5",
+            "action": "tasks/screen",
+            "sender_agent": "tt_jiangyutong",
+            "receiver_agent": "tt_me",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.696+08:00"
+          },
+          {
+            "message_id": "msg-abf84446-dc92-4187-bf86-4130915640e6",
+            "parent_message_id": "msg-22e6911b-1804-4aa7-a290-316fbac68596",
+            "action": "tasks/screen",
+            "sender_agent": "tt_dachuan",
+            "receiver_agent": "tt_me",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.696+08:00"
+          },
+          {
+            "message_id": "msg-90eb83d3-86a2-4914-af32-7ca7950b9897",
+            "parent_message_id": "msg-5f4a669d-3586-44d5-beb3-114b5036ef35",
+            "action": "tasks/screen",
+            "sender_agent": "tt_zhixia",
+            "receiver_agent": "tt_me",
+            "task_version": 1,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.696+08:00"
+          },
+          {
+            "message_id": "msg-1c61ee97-88a5-4bf2-ba05-27d5a43ee57e",
+            "parent_message_id": "msg-7d8984d9-3110-43d4-b351-a595063f0c95",
+            "action": "escrow/topup",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 2,
+            "round_no": null,
+            "created_at": "2026-12-18T11:56:06.699+08:00"
+          },
+          {
+            "message_id": "msg-c789ad6f-edb4-48ac-8ad3-b2538f1fd188",
+            "parent_message_id": "msg-e3e4dbf2-10f0-4a19-a097-f00e2eb98d40",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_jiangyutong",
+            "task_version": 2,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.699+08:00"
+          },
+          {
+            "message_id": "msg-f82168b2-cc57-425b-8d0e-4507115e4432",
+            "parent_message_id": "msg-abf84446-dc92-4187-bf86-4130915640e6",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_dachuan",
+            "task_version": 2,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.699+08:00"
+          },
+          {
+            "message_id": "msg-775caf2b-95a4-4679-8e52-5b03981e47ac",
+            "parent_message_id": "msg-90eb83d3-86a2-4914-af32-7ca7950b9897",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 2,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.699+08:00"
+          },
+          {
+            "message_id": "msg-d58309be-9b89-463e-a9ff-796ac701dc29",
+            "parent_message_id": "msg-1c61ee97-88a5-4bf2-ba05-27d5a43ee57e",
+            "action": "escrow/adjust",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 3,
+            "round_no": null,
+            "created_at": "2026-12-18T11:56:06.702+08:00"
+          },
+          {
+            "message_id": "msg-97cf88b7-5279-4a90-9f72-45fe511e8d14",
+            "parent_message_id": "msg-c789ad6f-edb4-48ac-8ad3-b2538f1fd188",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_jiangyutong",
+            "task_version": 3,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.702+08:00"
+          },
+          {
+            "message_id": "msg-c7eb1c52-ebdc-4172-af66-95e3e50061a9",
+            "parent_message_id": "msg-f82168b2-cc57-425b-8d0e-4507115e4432",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_dachuan",
+            "task_version": 3,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.702+08:00"
+          },
+          {
+            "message_id": "msg-95a5f1b3-ed5f-41ca-92bc-733910c1979c",
+            "parent_message_id": "msg-775caf2b-95a4-4679-8e52-5b03981e47ac",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 3,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.703+08:00"
+          },
+          {
+            "message_id": "msg-07c4ebbe-44a5-400e-839c-403af28fdd34",
+            "parent_message_id": "msg-d58309be-9b89-463e-a9ff-796ac701dc29",
+            "action": "escrow/topup",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 4,
+            "round_no": null,
+            "created_at": "2026-12-18T11:56:06.707+08:00"
+          },
+          {
+            "message_id": "msg-7e04eeb8-b5b3-435f-a88d-6b5baf4dd178",
+            "parent_message_id": "msg-97cf88b7-5279-4a90-9f72-45fe511e8d14",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_jiangyutong",
+            "task_version": 4,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.708+08:00"
+          },
+          {
+            "message_id": "msg-60060841-bfed-4de0-b516-c48684266afe",
+            "parent_message_id": "msg-c7eb1c52-ebdc-4172-af66-95e3e50061a9",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_dachuan",
+            "task_version": 4,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.708+08:00"
+          },
+          {
+            "message_id": "msg-731594b1-a668-4083-a227-f90620746870",
+            "parent_message_id": "msg-95a5f1b3-ed5f-41ca-92bc-733910c1979c",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 4,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.708+08:00"
+          },
+          {
+            "message_id": "msg-901d86da-6d9f-4d0d-a117-84248e19797f",
+            "parent_message_id": "msg-07c4ebbe-44a5-400e-839c-403af28fdd34",
+            "action": "escrow/adjust",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 5,
+            "round_no": null,
+            "created_at": "2026-12-18T11:56:06.711+08:00"
+          },
+          {
+            "message_id": "msg-3e15f218-de77-4117-a4a2-6700a63cc1b6",
+            "parent_message_id": "msg-7e04eeb8-b5b3-435f-a88d-6b5baf4dd178",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_jiangyutong",
+            "task_version": 5,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.711+08:00"
+          },
+          {
+            "message_id": "msg-42283179-b201-47c5-8ba6-6afc8c0d7186",
+            "parent_message_id": "msg-60060841-bfed-4de0-b516-c48684266afe",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_dachuan",
+            "task_version": 5,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.711+08:00"
+          },
+          {
+            "message_id": "msg-09178e50-66f7-425b-bd28-2fa8bbcf7f75",
+            "parent_message_id": "msg-731594b1-a668-4083-a227-f90620746870",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 5,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.711+08:00"
+          },
+          {
+            "message_id": "msg-903f1e1a-eca5-43d1-b673-f91a3dc96525",
+            "parent_message_id": "msg-901d86da-6d9f-4d0d-a117-84248e19797f",
+            "action": "escrow/topup",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 6,
+            "round_no": null,
+            "created_at": "2026-12-18T11:56:06.714+08:00"
+          },
+          {
+            "message_id": "msg-46ca7e0a-246e-4caa-b7f5-b0971e7b3187",
+            "parent_message_id": "msg-3e15f218-de77-4117-a4a2-6700a63cc1b6",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_jiangyutong",
+            "task_version": 6,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.714+08:00"
+          },
+          {
+            "message_id": "msg-c5e34038-0413-4e24-95d9-2a7223250111",
+            "parent_message_id": "msg-42283179-b201-47c5-8ba6-6afc8c0d7186",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_dachuan",
+            "task_version": 6,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.714+08:00"
+          },
+          {
+            "message_id": "msg-55c74435-1622-417a-a348-eec3a3a1e937",
+            "parent_message_id": "msg-09178e50-66f7-425b-bd28-2fa8bbcf7f75",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 6,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.715+08:00"
+          },
+          {
+            "message_id": "msg-03d14a8f-56de-40a4-8a2b-63103ad86958",
+            "parent_message_id": "msg-903f1e1a-eca5-43d1-b673-f91a3dc96525",
+            "action": "escrow/adjust",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 7,
+            "round_no": null,
+            "created_at": "2026-12-18T11:56:06.717+08:00"
+          },
+          {
+            "message_id": "msg-8fa5dbe3-e55e-4fd2-97d5-a1efa64d2cb3",
+            "parent_message_id": "msg-46ca7e0a-246e-4caa-b7f5-b0971e7b3187",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_jiangyutong",
+            "task_version": 7,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.718+08:00"
+          },
+          {
+            "message_id": "msg-17165e70-71ac-43d8-8ec0-a838f53c1762",
+            "parent_message_id": "msg-c5e34038-0413-4e24-95d9-2a7223250111",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_dachuan",
+            "task_version": 7,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.718+08:00"
+          },
+          {
+            "message_id": "msg-9f3b9b71-5b2e-43bb-a7ae-cb52424efbbf",
+            "parent_message_id": "msg-55c74435-1622-417a-a348-eec3a3a1e937",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 7,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.718+08:00"
+          },
+          {
+            "message_id": "msg-f5293b5a-b6fa-435b-9451-0f731925b846",
+            "parent_message_id": "msg-03d14a8f-56de-40a4-8a2b-63103ad86958",
+            "action": "escrow/topup",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 8,
+            "round_no": null,
+            "created_at": "2026-12-18T11:56:06.721+08:00"
+          },
+          {
+            "message_id": "msg-725458f7-0c92-4e2d-b948-41ef0364a047",
+            "parent_message_id": "msg-8fa5dbe3-e55e-4fd2-97d5-a1efa64d2cb3",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_jiangyutong",
+            "task_version": 8,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.721+08:00"
+          },
+          {
+            "message_id": "msg-f961067b-f545-4835-b0fa-62cb745bff2f",
+            "parent_message_id": "msg-17165e70-71ac-43d8-8ec0-a838f53c1762",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_dachuan",
+            "task_version": 8,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.721+08:00"
+          },
+          {
+            "message_id": "msg-3bc8bc10-4c58-47e2-bbfe-690df0c3ff55",
+            "parent_message_id": "msg-9f3b9b71-5b2e-43bb-a7ae-cb52424efbbf",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 8,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.722+08:00"
+          },
+          {
+            "message_id": "msg-a9bd0457-6a4d-4e89-8db2-fc58fa330f00",
+            "parent_message_id": "msg-f5293b5a-b6fa-435b-9451-0f731925b846",
+            "action": "escrow/adjust",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 9,
+            "round_no": null,
+            "created_at": "2026-12-18T11:56:06.725+08:00"
+          },
+          {
+            "message_id": "msg-509abb07-b18c-42ea-8ecd-c8b4563e9d7f",
+            "parent_message_id": "msg-725458f7-0c92-4e2d-b948-41ef0364a047",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_jiangyutong",
+            "task_version": 9,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.725+08:00"
+          },
+          {
+            "message_id": "msg-b56d343a-dce2-44c1-bde1-9a2e0233c977",
+            "parent_message_id": "msg-f961067b-f545-4835-b0fa-62cb745bff2f",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_dachuan",
+            "task_version": 9,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.725+08:00"
+          },
+          {
+            "message_id": "msg-2f1653ff-6c77-43f9-a873-ca2d9eefed45",
+            "parent_message_id": "msg-3bc8bc10-4c58-47e2-bbfe-690df0c3ff55",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 9,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.725+08:00"
+          },
+          {
+            "message_id": "msg-35fb3df8-8e81-4822-b3cb-9159f5d4c095",
+            "parent_message_id": "msg-a9bd0457-6a4d-4e89-8db2-fc58fa330f00",
+            "action": "escrow/topup",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 10,
+            "round_no": null,
+            "created_at": "2026-12-18T11:56:06.730+08:00"
+          },
+          {
+            "message_id": "msg-269c8dca-e9c4-4dae-9a6a-fa907d10ec44",
+            "parent_message_id": "msg-509abb07-b18c-42ea-8ecd-c8b4563e9d7f",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_jiangyutong",
+            "task_version": 10,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.730+08:00"
+          },
+          {
+            "message_id": "msg-85ba5ffe-a807-4557-9d02-9b2a5b1ff5e8",
+            "parent_message_id": "msg-b56d343a-dce2-44c1-bde1-9a2e0233c977",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_dachuan",
+            "task_version": 10,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.730+08:00"
+          },
+          {
+            "message_id": "msg-2d5ea1e8-ddde-4d64-87ac-7dfce48cbac5",
+            "parent_message_id": "msg-2f1653ff-6c77-43f9-a873-ca2d9eefed45",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 10,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.730+08:00"
+          },
+          {
+            "message_id": "msg-b612c918-2546-41bc-b799-25f5d2f37524",
+            "parent_message_id": "msg-35fb3df8-8e81-4822-b3cb-9159f5d4c095",
+            "action": "escrow/adjust",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 11,
+            "round_no": null,
+            "created_at": "2026-12-18T11:56:06.734+08:00"
+          },
+          {
+            "message_id": "msg-d1ea89fa-ee8e-4015-8036-86b94cfde2ba",
+            "parent_message_id": "msg-269c8dca-e9c4-4dae-9a6a-fa907d10ec44",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_jiangyutong",
+            "task_version": 11,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.735+08:00"
+          },
+          {
+            "message_id": "msg-e1afac78-d826-4440-99be-e73f24e3dea8",
+            "parent_message_id": "msg-85ba5ffe-a807-4557-9d02-9b2a5b1ff5e8",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_dachuan",
+            "task_version": 11,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.735+08:00"
+          },
+          {
+            "message_id": "msg-156dd3e9-7139-4482-abad-5aa3828e1da7",
+            "parent_message_id": "msg-2d5ea1e8-ddde-4d64-87ac-7dfce48cbac5",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 11,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.735+08:00"
+          },
+          {
+            "message_id": "msg-d5ace313-ae70-4d62-913b-0c4f8fde16b7",
+            "parent_message_id": "msg-b612c918-2546-41bc-b799-25f5d2f37524",
+            "action": "escrow/topup",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 12,
+            "round_no": null,
+            "created_at": "2026-12-18T11:56:06.738+08:00"
+          },
+          {
+            "message_id": "msg-cc0655dc-7a0d-463a-83f3-79e47e805aef",
+            "parent_message_id": "msg-d1ea89fa-ee8e-4015-8036-86b94cfde2ba",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_jiangyutong",
+            "task_version": 12,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.739+08:00"
+          },
+          {
+            "message_id": "msg-652fe620-9903-4f00-93d5-0873bdc05101",
+            "parent_message_id": "msg-e1afac78-d826-4440-99be-e73f24e3dea8",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_dachuan",
+            "task_version": 12,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.739+08:00"
+          },
+          {
+            "message_id": "msg-04262ae7-f163-4ad8-a50b-ff3b9d3181c5",
+            "parent_message_id": "msg-156dd3e9-7139-4482-abad-5aa3828e1da7",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 12,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.739+08:00"
+          },
+          {
+            "message_id": "msg-8f8e082d-3bc4-4d76-b101-44e8f3354af6",
+            "parent_message_id": "msg-d5ace313-ae70-4d62-913b-0c4f8fde16b7",
+            "action": "escrow/adjust",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 13,
+            "round_no": null,
+            "created_at": "2026-12-18T11:56:06.746+08:00"
+          },
+          {
+            "message_id": "msg-05ec378b-4dae-4150-bfe5-b7c3a14eec97",
+            "parent_message_id": "msg-cc0655dc-7a0d-463a-83f3-79e47e805aef",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_jiangyutong",
+            "task_version": 13,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.746+08:00"
+          },
+          {
+            "message_id": "msg-149f2e8a-efec-4cc7-a367-9ace61c9c623",
+            "parent_message_id": "msg-652fe620-9903-4f00-93d5-0873bdc05101",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_dachuan",
+            "task_version": 13,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.746+08:00"
+          },
+          {
+            "message_id": "msg-a8c2aa1f-2534-4754-b04f-29d792e4cf53",
+            "parent_message_id": "msg-04262ae7-f163-4ad8-a50b-ff3b9d3181c5",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 13,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.746+08:00"
+          },
+          {
+            "message_id": "msg-d66bb986-5b58-46a2-b99d-c5a3982c7a5d",
+            "parent_message_id": "msg-8f8e082d-3bc4-4d76-b101-44e8f3354af6",
+            "action": "escrow/topup",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 14,
+            "round_no": null,
+            "created_at": "2026-12-18T11:56:06.750+08:00"
+          },
+          {
+            "message_id": "msg-5d2ffa9a-a7fc-41f0-8886-3234d72d3c8b",
+            "parent_message_id": "msg-05ec378b-4dae-4150-bfe5-b7c3a14eec97",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_jiangyutong",
+            "task_version": 14,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.750+08:00"
+          },
+          {
+            "message_id": "msg-78e89774-b60d-403e-a192-9dc90eeac357",
+            "parent_message_id": "msg-149f2e8a-efec-4cc7-a367-9ace61c9c623",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_dachuan",
+            "task_version": 14,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.751+08:00"
+          },
+          {
+            "message_id": "msg-87a0e6ef-5baa-4dab-99a6-16892d73cfb8",
+            "parent_message_id": "msg-a8c2aa1f-2534-4754-b04f-29d792e4cf53",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 14,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.751+08:00"
+          },
+          {
+            "message_id": "msg-a020fe83-7b60-4b1c-aac8-1cdbf0481f1e",
+            "parent_message_id": "msg-d66bb986-5b58-46a2-b99d-c5a3982c7a5d",
+            "action": "escrow/adjust",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 15,
+            "round_no": null,
+            "created_at": "2026-12-18T11:56:06.755+08:00"
+          },
+          {
+            "message_id": "msg-afce7ab4-9c3b-489f-ab77-a95ac2b48be5",
+            "parent_message_id": "msg-5d2ffa9a-a7fc-41f0-8886-3234d72d3c8b",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_jiangyutong",
+            "task_version": 15,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.755+08:00"
+          },
+          {
+            "message_id": "msg-97087d5f-1688-4b07-b358-f3b85d7cf897",
+            "parent_message_id": "msg-78e89774-b60d-403e-a192-9dc90eeac357",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_dachuan",
+            "task_version": 15,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.755+08:00"
+          },
+          {
+            "message_id": "msg-8b706fdf-5fe5-4b7a-97eb-0f401b4eb5e0",
+            "parent_message_id": "msg-87a0e6ef-5baa-4dab-99a6-16892d73cfb8",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 15,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.755+08:00"
+          },
+          {
+            "message_id": "msg-8b3f699a-48a4-4ec2-a06a-8c3fa80f1fda",
+            "parent_message_id": "msg-a020fe83-7b60-4b1c-aac8-1cdbf0481f1e",
+            "action": "escrow/topup",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 16,
+            "round_no": null,
+            "created_at": "2026-12-18T11:56:06.760+08:00"
+          },
+          {
+            "message_id": "msg-042a53f1-cf27-4270-a898-5fcc77e152c8",
+            "parent_message_id": "msg-afce7ab4-9c3b-489f-ab77-a95ac2b48be5",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_jiangyutong",
+            "task_version": 16,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.760+08:00"
+          },
+          {
+            "message_id": "msg-eaa0d9a6-c738-4d17-ad6e-7341375c6617",
+            "parent_message_id": "msg-97087d5f-1688-4b07-b358-f3b85d7cf897",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_dachuan",
+            "task_version": 16,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.760+08:00"
+          },
+          {
+            "message_id": "msg-3a3c531e-1844-42c5-a19b-e104893620d1",
+            "parent_message_id": "msg-8b706fdf-5fe5-4b7a-97eb-0f401b4eb5e0",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 16,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.760+08:00"
+          },
+          {
+            "message_id": "msg-94ddf6fc-78a3-4c3b-b55f-f266d3863450",
+            "parent_message_id": "msg-8b3f699a-48a4-4ec2-a06a-8c3fa80f1fda",
+            "action": "escrow/adjust",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 17,
+            "round_no": null,
+            "created_at": "2026-12-18T11:56:06.768+08:00"
+          },
+          {
+            "message_id": "msg-6f2e223f-e659-41b8-8deb-2369a1cc67aa",
+            "parent_message_id": "msg-042a53f1-cf27-4270-a898-5fcc77e152c8",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_jiangyutong",
+            "task_version": 17,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.769+08:00"
+          },
+          {
+            "message_id": "msg-604d41ce-8d45-47d9-8b2a-106293d673f5",
+            "parent_message_id": "msg-eaa0d9a6-c738-4d17-ad6e-7341375c6617",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_dachuan",
+            "task_version": 17,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.769+08:00"
+          },
+          {
+            "message_id": "msg-c8fd968a-56a5-4f32-92b3-004367f488a1",
+            "parent_message_id": "msg-3a3c531e-1844-42c5-a19b-e104893620d1",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 17,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.769+08:00"
+          },
+          {
+            "message_id": "msg-628b273a-2351-48b7-ba0b-def7d86eb36b",
+            "parent_message_id": "msg-94ddf6fc-78a3-4c3b-b55f-f266d3863450",
+            "action": "escrow/topup",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 18,
+            "round_no": null,
+            "created_at": "2026-12-18T11:56:06.774+08:00"
+          },
+          {
+            "message_id": "msg-44c313f7-900d-4456-b39e-5bd3e3e82f42",
+            "parent_message_id": "msg-6f2e223f-e659-41b8-8deb-2369a1cc67aa",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_jiangyutong",
+            "task_version": 18,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.774+08:00"
+          },
+          {
+            "message_id": "msg-cf59bb8c-b71a-4017-aeda-118aa1cbd52e",
+            "parent_message_id": "msg-604d41ce-8d45-47d9-8b2a-106293d673f5",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_dachuan",
+            "task_version": 18,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.774+08:00"
+          },
+          {
+            "message_id": "msg-92cf0441-963e-4bc4-ba9a-f794756892dd",
+            "parent_message_id": "msg-c8fd968a-56a5-4f32-92b3-004367f488a1",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 18,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.774+08:00"
+          },
+          {
+            "message_id": "msg-e235773b-a1d9-46b6-ab28-6ecff030e6e8",
+            "parent_message_id": "msg-628b273a-2351-48b7-ba0b-def7d86eb36b",
+            "action": "escrow/adjust",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 19,
+            "round_no": null,
+            "created_at": "2026-12-18T11:56:06.779+08:00"
+          },
+          {
+            "message_id": "msg-53951a77-1e18-4da4-9432-a16d82c37b3c",
+            "parent_message_id": "msg-44c313f7-900d-4456-b39e-5bd3e3e82f42",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_jiangyutong",
+            "task_version": 19,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.780+08:00"
+          },
+          {
+            "message_id": "msg-8a4b6d25-9701-433d-bd23-3d4c4115d269",
+            "parent_message_id": "msg-cf59bb8c-b71a-4017-aeda-118aa1cbd52e",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_dachuan",
+            "task_version": 19,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.780+08:00"
+          },
+          {
+            "message_id": "msg-2824da39-0afb-4447-ba5f-d0cf282ad00f",
+            "parent_message_id": "msg-92cf0441-963e-4bc4-ba9a-f794756892dd",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 19,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.780+08:00"
+          },
+          {
+            "message_id": "msg-3c5904b5-45ed-4757-9c7f-1419c493389f",
+            "parent_message_id": "msg-e235773b-a1d9-46b6-ab28-6ecff030e6e8",
+            "action": "escrow/topup",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 20,
+            "round_no": null,
+            "created_at": "2026-12-18T11:56:06.785+08:00"
+          },
+          {
+            "message_id": "msg-63f48d03-e7f9-4bcd-86f8-402ed8e2f826",
+            "parent_message_id": "msg-53951a77-1e18-4da4-9432-a16d82c37b3c",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_jiangyutong",
+            "task_version": 20,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.786+08:00"
+          },
+          {
+            "message_id": "msg-ade79519-2aeb-47c8-9ea9-a2e061c741cc",
+            "parent_message_id": "msg-8a4b6d25-9701-433d-bd23-3d4c4115d269",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_dachuan",
+            "task_version": 20,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.786+08:00"
+          },
+          {
+            "message_id": "msg-8f99e5ea-3729-415c-a70b-df4ac8118376",
+            "parent_message_id": "msg-2824da39-0afb-4447-ba5f-d0cf282ad00f",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 20,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.786+08:00"
+          },
+          {
+            "message_id": "msg-6f1a8eca-ae94-4e09-9964-3de3efecee3a",
+            "parent_message_id": "msg-3c5904b5-45ed-4757-9c7f-1419c493389f",
+            "action": "escrow/adjust",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 21,
+            "round_no": null,
+            "created_at": "2026-12-18T11:56:06.794+08:00"
+          },
+          {
+            "message_id": "msg-6bb25075-e6df-49cf-819d-56f7c3122c42",
+            "parent_message_id": "msg-63f48d03-e7f9-4bcd-86f8-402ed8e2f826",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_jiangyutong",
+            "task_version": 21,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.794+08:00"
+          },
+          {
+            "message_id": "msg-a8fadb86-ede7-4450-9a96-ff787a2f2be3",
+            "parent_message_id": "msg-ade79519-2aeb-47c8-9ea9-a2e061c741cc",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_dachuan",
+            "task_version": 21,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.794+08:00"
+          },
+          {
+            "message_id": "msg-287fb6a5-a51d-4d73-8d1a-d70c85b54176",
+            "parent_message_id": "msg-8f99e5ea-3729-415c-a70b-df4ac8118376",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 21,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.794+08:00"
+          },
+          {
+            "message_id": "msg-01294da0-c14b-413d-9859-c4016d18f49a",
+            "parent_message_id": "msg-6f1a8eca-ae94-4e09-9964-3de3efecee3a",
+            "action": "escrow/topup",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 22,
+            "round_no": null,
+            "created_at": "2026-12-18T11:56:06.800+08:00"
+          },
+          {
+            "message_id": "msg-4b7129c9-488f-438f-a654-07f84f4808cf",
+            "parent_message_id": "msg-6bb25075-e6df-49cf-819d-56f7c3122c42",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_jiangyutong",
+            "task_version": 22,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.800+08:00"
+          },
+          {
+            "message_id": "msg-50278966-0dfa-406b-9fd8-384f05efe488",
+            "parent_message_id": "msg-a8fadb86-ede7-4450-9a96-ff787a2f2be3",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_dachuan",
+            "task_version": 22,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.800+08:00"
+          },
+          {
+            "message_id": "msg-2287e998-12fa-4676-9548-77d7dfa1d6a2",
+            "parent_message_id": "msg-287fb6a5-a51d-4d73-8d1a-d70c85b54176",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 22,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.800+08:00"
+          },
+          {
+            "message_id": "msg-843c3a81-5f76-4172-b476-224898cad61c",
+            "parent_message_id": "msg-01294da0-c14b-413d-9859-c4016d18f49a",
+            "action": "escrow/adjust",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 23,
+            "round_no": null,
+            "created_at": "2026-12-18T11:56:06.809+08:00"
+          },
+          {
+            "message_id": "msg-97a070ea-8d3a-4402-89ab-8095ca084988",
+            "parent_message_id": "msg-4b7129c9-488f-438f-a654-07f84f4808cf",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_jiangyutong",
+            "task_version": 23,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.809+08:00"
+          },
+          {
+            "message_id": "msg-fce4551f-0cd3-4e7c-a618-eccce86d5130",
+            "parent_message_id": "msg-50278966-0dfa-406b-9fd8-384f05efe488",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_dachuan",
+            "task_version": 23,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.809+08:00"
+          },
+          {
+            "message_id": "msg-16ca8147-414a-4052-9608-5c08b1d25863",
+            "parent_message_id": "msg-2287e998-12fa-4676-9548-77d7dfa1d6a2",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 23,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.809+08:00"
+          },
+          {
+            "message_id": "msg-71cc7fcb-c863-40eb-aabc-eb20204ac184",
+            "parent_message_id": "msg-843c3a81-5f76-4172-b476-224898cad61c",
+            "action": "escrow/topup",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 24,
+            "round_no": null,
+            "created_at": "2026-12-18T11:56:06.815+08:00"
+          },
+          {
+            "message_id": "msg-a5dc9d59-9d73-4ef7-90a2-7d44b516718e",
+            "parent_message_id": "msg-97a070ea-8d3a-4402-89ab-8095ca084988",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_jiangyutong",
+            "task_version": 24,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.815+08:00"
+          },
+          {
+            "message_id": "msg-a423b28e-00f7-4f10-ac3c-74d7ea2f1702",
+            "parent_message_id": "msg-fce4551f-0cd3-4e7c-a618-eccce86d5130",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_dachuan",
+            "task_version": 24,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.815+08:00"
+          },
+          {
+            "message_id": "msg-6221da4a-691d-4f76-9e38-be5615eafa9d",
+            "parent_message_id": "msg-16ca8147-414a-4052-9608-5c08b1d25863",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 24,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.815+08:00"
+          },
+          {
+            "message_id": "msg-bfcb9505-056a-406d-aaed-618b6e5625de",
+            "parent_message_id": "msg-71cc7fcb-c863-40eb-aabc-eb20204ac184",
+            "action": "escrow/adjust",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 25,
+            "round_no": null,
+            "created_at": "2026-12-18T11:56:06.821+08:00"
+          },
+          {
+            "message_id": "msg-bb080549-aac4-42af-9a4a-020c5430bdaa",
+            "parent_message_id": "msg-a5dc9d59-9d73-4ef7-90a2-7d44b516718e",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_jiangyutong",
+            "task_version": 25,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.822+08:00"
+          },
+          {
+            "message_id": "msg-cddc001f-3d0b-414a-8288-4c41eda5b738",
+            "parent_message_id": "msg-a423b28e-00f7-4f10-ac3c-74d7ea2f1702",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_dachuan",
+            "task_version": 25,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.822+08:00"
+          },
+          {
+            "message_id": "msg-1619f836-c092-48ab-8622-6fb45a46e81e",
+            "parent_message_id": "msg-6221da4a-691d-4f76-9e38-be5615eafa9d",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 25,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.822+08:00"
+          },
+          {
+            "message_id": "msg-3201b266-19b6-4b18-a86c-6c0556a16a4f",
+            "parent_message_id": "msg-bb080549-aac4-42af-9a4a-020c5430bdaa",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_jiangyutong",
+            "task_version": 25,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.828+08:00"
+          },
+          {
+            "message_id": "msg-519282b4-24b2-44af-8aca-e7fed7ab2159",
+            "parent_message_id": "msg-cddc001f-3d0b-414a-8288-4c41eda5b738",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_dachuan",
+            "task_version": 25,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.828+08:00"
+          },
+          {
+            "message_id": "msg-12d12358-022e-4822-9e19-178dfb625824",
+            "parent_message_id": "msg-1619f836-c092-48ab-8622-6fb45a46e81e",
+            "action": "tasks/status",
+            "sender_agent": "tt_me",
+            "receiver_agent": "tt_zhixia",
+            "task_version": 25,
+            "round_no": 1,
+            "created_at": "2026-12-18T11:56:06.828+08:00"
+          },
+          {
+            "message_id": "msg-f9049f07-3888-4dd2-9a60-b200d4258593",
+            "parent_message_id": "msg-bfcb9505-056a-406d-aaed-618b6e5625de",
+            "action": "escrow/refund",
+            "sender_agent": "system",
+            "receiver_agent": "tt_me",
+            "task_version": 26,
+            "round_no": null,
+            "created_at": "2026-12-18T11:56:06.828+08:00"
+          }
+        ],
+        "round_events": [
+          {
+            "round_no": 1,
+            "status": "cancelled",
+            "started_at": "2026-12-18T11:56:06.695+08:00",
+            "closed_at": "2026-12-18T11:56:06.828+08:00"
+          }
+        ],
+        "contacted": 3,
+        "rounds": 1,
+        "counters": 0,
+        "rejected": 0,
+        "status": "CANCELLED_REFUNDED",
+        "ledger": [
+          {
+            "serial": 33,
+            "kind": "FREEZE",
+            "amount_cents": 600,
+            "created_at": "2026-12-18T11:56:06.694+08:00"
+          },
+          {
+            "serial": 34,
+            "kind": "TOPUP",
+            "amount_cents": 135,
+            "created_at": "2026-12-18T11:56:06.698+08:00"
+          },
+          {
+            "serial": 35,
+            "kind": "ADJUST_REFUND",
+            "amount_cents": 135,
+            "created_at": "2026-12-18T11:56:06.702+08:00"
+          },
+          {
+            "serial": 36,
+            "kind": "TOPUP",
+            "amount_cents": 135,
+            "created_at": "2026-12-18T11:56:06.707+08:00"
+          },
+          {
+            "serial": 37,
+            "kind": "ADJUST_REFUND",
+            "amount_cents": 135,
+            "created_at": "2026-12-18T11:56:06.711+08:00"
+          },
+          {
+            "serial": 38,
+            "kind": "TOPUP",
+            "amount_cents": 135,
+            "created_at": "2026-12-18T11:56:06.714+08:00"
+          },
+          {
+            "serial": 39,
+            "kind": "ADJUST_REFUND",
+            "amount_cents": 135,
+            "created_at": "2026-12-18T11:56:06.717+08:00"
+          },
+          {
+            "serial": 40,
+            "kind": "TOPUP",
+            "amount_cents": 135,
+            "created_at": "2026-12-18T11:56:06.721+08:00"
+          },
+          {
+            "serial": 41,
+            "kind": "ADJUST_REFUND",
+            "amount_cents": 135,
+            "created_at": "2026-12-18T11:56:06.725+08:00"
+          },
+          {
+            "serial": 42,
+            "kind": "TOPUP",
+            "amount_cents": 135,
+            "created_at": "2026-12-18T11:56:06.730+08:00"
+          },
+          {
+            "serial": 43,
+            "kind": "ADJUST_REFUND",
+            "amount_cents": 135,
+            "created_at": "2026-12-18T11:56:06.734+08:00"
+          },
+          {
+            "serial": 44,
+            "kind": "TOPUP",
+            "amount_cents": 135,
+            "created_at": "2026-12-18T11:56:06.738+08:00"
+          },
+          {
+            "serial": 45,
+            "kind": "ADJUST_REFUND",
+            "amount_cents": 135,
+            "created_at": "2026-12-18T11:56:06.745+08:00"
+          },
+          {
+            "serial": 46,
+            "kind": "TOPUP",
+            "amount_cents": 135,
+            "created_at": "2026-12-18T11:56:06.750+08:00"
+          },
+          {
+            "serial": 47,
+            "kind": "ADJUST_REFUND",
+            "amount_cents": 135,
+            "created_at": "2026-12-18T11:56:06.755+08:00"
+          },
+          {
+            "serial": 48,
+            "kind": "TOPUP",
+            "amount_cents": 135,
+            "created_at": "2026-12-18T11:56:06.760+08:00"
+          },
+          {
+            "serial": 49,
+            "kind": "ADJUST_REFUND",
+            "amount_cents": 135,
+            "created_at": "2026-12-18T11:56:06.768+08:00"
+          },
+          {
+            "serial": 50,
+            "kind": "TOPUP",
+            "amount_cents": 135,
+            "created_at": "2026-12-18T11:56:06.774+08:00"
+          },
+          {
+            "serial": 51,
+            "kind": "ADJUST_REFUND",
+            "amount_cents": 135,
+            "created_at": "2026-12-18T11:56:06.779+08:00"
+          },
+          {
+            "serial": 52,
+            "kind": "TOPUP",
+            "amount_cents": 135,
+            "created_at": "2026-12-18T11:56:06.785+08:00"
+          },
+          {
+            "serial": 53,
+            "kind": "ADJUST_REFUND",
+            "amount_cents": 135,
+            "created_at": "2026-12-18T11:56:06.794+08:00"
+          },
+          {
+            "serial": 54,
+            "kind": "TOPUP",
+            "amount_cents": 135,
+            "created_at": "2026-12-18T11:56:06.799+08:00"
+          },
+          {
+            "serial": 55,
+            "kind": "ADJUST_REFUND",
+            "amount_cents": 135,
+            "created_at": "2026-12-18T11:56:06.808+08:00"
+          },
+          {
+            "serial": 56,
+            "kind": "TOPUP",
+            "amount_cents": 135,
+            "created_at": "2026-12-18T11:56:06.815+08:00"
+          },
+          {
+            "serial": 57,
+            "kind": "ADJUST_REFUND",
+            "amount_cents": 135,
+            "created_at": "2026-12-18T11:56:06.821+08:00"
+          },
+          {
+            "serial": 58,
+            "kind": "CANCEL_REFUND",
+            "amount_cents": 600,
+            "created_at": "2026-12-18T11:56:06.828+08:00"
+          }
+        ],
+        "frozen_cents": 0,
+        "release_cents": 0,
+        "refund_cents": 600,
+        "reconciled": true
+      },
+      "checked_messages": 107,
+      "checked_ledger": 26,
+      "differences": []
+    }
+  ]
+}

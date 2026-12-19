@@ -1,0 +1,19 @@
+{
+  "request": "从二食堂带热干面加蛋到竹园，12:30 前，给8积分",
+  "before": [
+    "tt_niannian",
+    "tt_zhixia",
+    "tt_xiaoyu"
+  ],
+  "changed": {
+    "id": "tt_niannian",
+    "online": false,
+    "zone": "图书馆",
+    "personality": "cautious"
+  },
+  "after": [
+    "tt_zhixia",
+    "tt_xiaoyu",
+    "tt_ruirui"
+  ]
+}

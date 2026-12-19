@@ -1,0 +1,202 @@
+[
+  {
+    "scenario": "deadline",
+    "deadline": "12:52",
+    "order_id": "H0005",
+    "status": "RELEASED",
+    "release_cents": 1100,
+    "ledger": [
+      [
+        "FREEZE",
+        1100,
+        "2026-12-18T11:40:00.055+08:00"
+      ],
+      [
+        "RELEASE",
+        1100,
+        "2026-12-18T12:45:00.003+08:00"
+      ]
+    ],
+    "grants": [
+      [
+        "spend_points",
+        "superseded",
+        "2026-12-18T12:52:59.999+08:00"
+      ],
+      [
+        "meetup",
+        "superseded",
+        "2026-12-18T12:52:59.999+08:00"
+      ],
+      [
+        "meetup",
+        "superseded",
+        "2026-12-18T12:52:59.999+08:00"
+      ]
+    ]
+  },
+  {
+    "scenario": "delayed",
+    "deadline": "12:05",
+    "order_id": "H0006",
+    "status": "RELEASED",
+    "release_cents": 1100,
+    "ledger": [
+      [
+        "FREEZE",
+        1100,
+        "2026-12-18T11:40:00.058+08:00"
+      ],
+      [
+        "RELEASE",
+        1100,
+        "2026-12-18T12:15:00.002+08:00"
+      ]
+    ],
+    "grants": [
+      [
+        "spend_points",
+        "expired",
+        "2026-12-18T12:05:59.999+08:00"
+      ],
+      [
+        "meetup",
+        "expired",
+        "2026-12-18T12:05:59.999+08:00"
+      ],
+      [
+        "meetup",
+        "expired",
+        "2026-12-18T12:05:59.999+08:00"
+      ]
+    ]
+  },
+  {
+    "scenario": "revoked",
+    "deadline": "12:05",
+    "order_id": "H0007",
+    "status": "RELEASED",
+    "release_cents": 1100,
+    "ledger": [
+      [
+        "FREEZE",
+        1100,
+        "2026-12-18T11:40:00.056+08:00"
+      ],
+      [
+        "RELEASE",
+        1100,
+        "2026-12-18T11:40:01.237+08:00"
+      ]
+    ],
+    "grants": [
+      [
+        "spend_points",
+        "revoked",
+        "2026-12-18T12:05:59.999+08:00"
+      ],
+      [
+        "meetup",
+        "superseded",
+        "2026-12-18T12:05:59.999+08:00"
+      ],
+      [
+        "meetup",
+        "superseded",
+        "2026-12-18T12:05:59.999+08:00"
+      ],
+      [
+        "spend_points",
+        "superseded",
+        "2026-12-18T12:05:59.999+08:00"
+      ]
+    ]
+  },
+  {
+    "scenario": "expired",
+    "deadline": "12:05",
+    "order_id": "H0008",
+    "status": "RELEASED",
+    "release_cents": 1100,
+    "ledger": [
+      [
+        "FREEZE",
+        1100,
+        "2026-12-18T11:40:00.133+08:00"
+      ],
+      [
+        "RELEASE",
+        1100,
+        "2026-12-18T12:15:01.010+08:00"
+      ]
+    ],
+    "grants": [
+      [
+        "spend_points",
+        "expired",
+        "2026-12-18T12:05:59.999+08:00"
+      ],
+      [
+        "meetup",
+        "expired",
+        "2026-12-18T12:05:59.999+08:00"
+      ],
+      [
+        "meetup",
+        "expired",
+        "2026-12-18T12:05:59.999+08:00"
+      ],
+      [
+        "spend_points",
+        "superseded",
+        "2026-12-18T12:30:59.999+08:00"
+      ]
+    ]
+  },
+  {
+    "scenario": "late-meeting",
+    "deadline": "12:05",
+    "order_id": "H0009",
+    "status": "RELEASED",
+    "release_cents": 1100,
+    "ledger": [
+      [
+        "FREEZE",
+        1100,
+        "2026-12-18T11:40:00.061+08:00"
+      ],
+      [
+        "RELEASE",
+        1100,
+        "2026-12-18T12:15:00.009+08:00"
+      ]
+    ],
+    "grants": [
+      [
+        "spend_points",
+        "expired",
+        "2026-12-18T12:05:59.999+08:00"
+      ],
+      [
+        "meetup",
+        "expired",
+        "2026-12-18T12:05:59.999+08:00"
+      ],
+      [
+        "meetup",
+        "expired",
+        "2026-12-18T12:05:59.999+08:00"
+      ],
+      [
+        "meetup",
+        "superseded",
+        "2026-12-18T12:30:59.999+08:00"
+      ],
+      [
+        "meetup",
+        "superseded",
+        "2026-12-18T12:30:59.999+08:00"
+      ]
+    ]
+  }
+]

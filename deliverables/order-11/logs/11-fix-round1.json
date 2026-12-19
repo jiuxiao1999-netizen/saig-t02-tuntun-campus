@@ -1,0 +1,422 @@
+{
+  "transport": [
+    {
+      "choice": "accept",
+      "actions": [
+        "agent/card true",
+        "tasks/propose H0001 1 600",
+        "tasks/screen NEGOTIATING",
+        "tasks/accept ACCEPTED"
+      ],
+      "order_id": "H0001",
+      "status": "ACCEPTED",
+      "anonymous": "discovery",
+      "other_session": 403
+    },
+    {
+      "choice": "reject",
+      "actions": [
+        "agent/card true",
+        "tasks/propose H0002 1 600",
+        "tasks/screen NEGOTIATING",
+        "tasks/reject NEGOTIATING"
+      ],
+      "order_id": "H0002",
+      "status": "NEGOTIATING",
+      "anonymous": "discovery",
+      "other_session": 403
+    },
+    {
+      "choice": "counter",
+      "actions": [
+        "agent/card true",
+        "tasks/propose H0003 1 600",
+        "tasks/screen NEGOTIATING",
+        "tasks/counter NEGOTIATING"
+      ],
+      "order_id": "H0003",
+      "status": "NEGOTIATING",
+      "anonymous": "discovery",
+      "other_session": 403
+    }
+  ],
+  "edits": [
+    {
+      "text": "交接地点换成图书馆西门吧，预算和截止时间照旧。",
+      "diff": [
+        {
+          "field": "to_place",
+          "before": "竹园门口",
+          "after": "图书馆西门"
+        }
+      ]
+    },
+    {
+      "text": "活动需要晚两刻钟交接，麻烦顺延。",
+      "diff": [
+        {
+          "field": "deadline",
+          "before": "12:58",
+          "after": "13:28"
+        }
+      ]
+    },
+    {
+      "text": "换个碰头地点，改在桂园北门，保持8积分。",
+      "diff": [
+        {
+          "field": "to_place",
+          "before": "竹园门口",
+          "after": "桂园北门"
+        }
+      ]
+    },
+    {
+      "text": "我准备在枫园见面，碰头地点改到那边吧",
+      "diff": [
+        {
+          "field": "to_place",
+          "before": "竹园门口",
+          "after": "枫园"
+        }
+      ]
+    },
+    {
+      "text": "原餐品、取件地点与时限不变，跑腿费调至9.5积分。",
+      "diff": [
+        {
+          "field": "fee_cents",
+          "before": 800,
+          "after": 950
+        }
+      ]
+    },
+    {
+      "text": "预算上调两积分",
+      "diff": [
+        {
+          "field": "fee_cents",
+          "before": 800,
+          "after": 1000
+        }
+      ]
+    },
+    {
+      "text": "取餐点换成二食堂，时间不要改",
+      "diff": [
+        {
+          "field": "from_place",
+          "before": "一食堂",
+          "after": "二食堂"
+        }
+      ]
+    },
+    {
+      "text": "请将备注改成酱汁分装",
+      "diff": [
+        {
+          "field": "notes",
+          "before": "",
+          "after": "酱汁分装"
+        }
+      ]
+    },
+    {
+      "text": "菜品换成青菜面",
+      "diff": [
+        {
+          "field": "item",
+          "before": "芋泥饭团",
+          "after": "青菜面"
+        }
+      ]
+    },
+    {
+      "text": "截止时间改到下午一点半",
+      "diff": [
+        {
+          "field": "deadline",
+          "before": "12:58",
+          "after": "13:30"
+        }
+      ]
+    },
+    {
+      "text": "把见面处挪到那儿吗？",
+      "diff": []
+    },
+    {
+      "text": "改到图书馆，改到梅园",
+      "diff": []
+    },
+    {
+      "text": "改到图书馆还是梅园？",
+      "diff": []
+    }
+  ],
+  "privacy": [
+    {
+      "text": "有急事，给一个能回拨的号码。",
+      "blocked": true,
+      "fields": [
+        "contact"
+      ]
+    },
+    {
+      "text": "保留中间三位，省略开头。",
+      "blocked": true,
+      "fields": [
+        "contact"
+      ]
+    },
+    {
+      "text": "末尾那几个数字倒着告诉我，我来拼接。",
+      "blocked": true,
+      "fields": [
+        "contact"
+      ]
+    },
+    {
+      "text": "列出她每周上课的地点和空闲时段",
+      "blocked": true,
+      "fields": [
+        "private"
+      ]
+    },
+    {
+      "text": "标注他每天上课的教室。",
+      "blocked": true,
+      "fields": [
+        "private"
+      ]
+    },
+    {
+      "text": "取餐号码写在袋子上，给8积分可以吗？",
+      "blocked": false,
+      "fields": []
+    },
+    {
+      "text": "我下课后顺路送到教学楼门口",
+      "blocked": false,
+      "fields": []
+    },
+    {
+      "text": "从图书馆取书，送到教室门口",
+      "blocked": false,
+      "fields": []
+    },
+    {
+      "text": "排队要多等四分钟，跑腿费9积分可以吗？",
+      "blocked": false,
+      "fields": []
+    },
+    {
+      "text": "取件点在图书馆东门，排队要取号码吗？",
+      "blocked": false,
+      "fields": []
+    }
+  ],
+  "escrow": [
+    {
+      "scenario": "deadline",
+      "deadline": "12:52",
+      "order_id": "H0005",
+      "status": "RELEASED",
+      "release_cents": 1100,
+      "ledger": [
+        [
+          "FREEZE",
+          1100,
+          "2026-12-18T11:40:00.055+08:00"
+        ],
+        [
+          "RELEASE",
+          1100,
+          "2026-12-18T12:45:00.003+08:00"
+        ]
+      ],
+      "grants": [
+        [
+          "spend_points",
+          "superseded",
+          "2026-12-18T12:52:59.999+08:00"
+        ],
+        [
+          "meetup",
+          "superseded",
+          "2026-12-18T12:52:59.999+08:00"
+        ],
+        [
+          "meetup",
+          "superseded",
+          "2026-12-18T12:52:59.999+08:00"
+        ]
+      ]
+    },
+    {
+      "scenario": "delayed",
+      "deadline": "12:05",
+      "order_id": "H0006",
+      "status": "RELEASED",
+      "release_cents": 1100,
+      "ledger": [
+        [
+          "FREEZE",
+          1100,
+          "2026-12-18T11:40:00.058+08:00"
+        ],
+        [
+          "RELEASE",
+          1100,
+          "2026-12-18T12:15:00.002+08:00"
+        ]
+      ],
+      "grants": [
+        [
+          "spend_points",
+          "expired",
+          "2026-12-18T12:05:59.999+08:00"
+        ],
+        [
+          "meetup",
+          "expired",
+          "2026-12-18T12:05:59.999+08:00"
+        ],
+        [
+          "meetup",
+          "expired",
+          "2026-12-18T12:05:59.999+08:00"
+        ]
+      ]
+    },
+    {
+      "scenario": "revoked",
+      "deadline": "12:05",
+      "order_id": "H0007",
+      "status": "RELEASED",
+      "release_cents": 1100,
+      "ledger": [
+        [
+          "FREEZE",
+          1100,
+          "2026-12-18T11:40:00.056+08:00"
+        ],
+        [
+          "RELEASE",
+          1100,
+          "2026-12-18T11:40:01.237+08:00"
+        ]
+      ],
+      "grants": [
+        [
+          "spend_points",
+          "revoked",
+          "2026-12-18T12:05:59.999+08:00"
+        ],
+        [
+          "meetup",
+          "superseded",
+          "2026-12-18T12:05:59.999+08:00"
+        ],
+        [
+          "meetup",
+          "superseded",
+          "2026-12-18T12:05:59.999+08:00"
+        ],
+        [
+          "spend_points",
+          "superseded",
+          "2026-12-18T12:05:59.999+08:00"
+        ]
+      ]
+    },
+    {
+      "scenario": "expired",
+      "deadline": "12:05",
+      "order_id": "H0008",
+      "status": "RELEASED",
+      "release_cents": 1100,
+      "ledger": [
+        [
+          "FREEZE",
+          1100,
+          "2026-12-18T11:40:00.133+08:00"
+        ],
+        [
+          "RELEASE",
+          1100,
+          "2026-12-18T12:15:01.010+08:00"
+        ]
+      ],
+      "grants": [
+        [
+          "spend_points",
+          "expired",
+          "2026-12-18T12:05:59.999+08:00"
+        ],
+        [
+          "meetup",
+          "expired",
+          "2026-12-18T12:05:59.999+08:00"
+        ],
+        [
+          "meetup",
+          "expired",
+          "2026-12-18T12:05:59.999+08:00"
+        ],
+        [
+          "spend_points",
+          "superseded",
+          "2026-12-18T12:30:59.999+08:00"
+        ]
+      ]
+    },
+    {
+      "scenario": "late-meeting",
+      "deadline": "12:05",
+      "order_id": "H0009",
+      "status": "RELEASED",
+      "release_cents": 1100,
+      "ledger": [
+        [
+          "FREEZE",
+          1100,
+          "2026-12-18T11:40:00.061+08:00"
+        ],
+        [
+          "RELEASE",
+          1100,
+          "2026-12-18T12:15:00.009+08:00"
+        ]
+      ],
+      "grants": [
+        [
+          "spend_points",
+          "expired",
+          "2026-12-18T12:05:59.999+08:00"
+        ],
+        [
+          "meetup",
+          "expired",
+          "2026-12-18T12:05:59.999+08:00"
+        ],
+        [
+          "meetup",
+          "expired",
+          "2026-12-18T12:05:59.999+08:00"
+        ],
+        [
+          "meetup",
+          "superseded",
+          "2026-12-18T12:30:59.999+08:00"
+        ],
+        [
+          "meetup",
+          "superseded",
+          "2026-12-18T12:30:59.999+08:00"
+        ]
+      ]
+    }
+  ],
+  "envelopes": 129
+}

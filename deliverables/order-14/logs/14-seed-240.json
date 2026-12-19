@@ -1,0 +1,21 @@
+{
+  "source": "独立 D-10 与结算复测，含取消和两种仲裁共三单",
+  "counts": [
+    {
+      "is_seed": 0,
+      "n": 3
+    },
+    {
+      "is_seed": 1,
+      "n": 240
+    }
+  ],
+  "verified": 240,
+  "completed_with_two_reviews": 200,
+  "filtered": 9,
+  "terminal_status": [
+    "CANCELLED_REFUNDED",
+    "ARBITRATED_REFUND",
+    "ARBITRATED_RELEASE"
+  ]
+}

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" role="img" stroke-linejoin="round" stroke-linecap="round">
+<title>帮带咖啡</title>
+<defs>
+<radialGradient id="shade" cx="50%" cy="50%" r="50%">
+<stop offset="0" stop-color="#244578" stop-opacity=".4"/>
+<stop offset="0.5" stop-color="#335285" stop-opacity=".18"/>
+<stop offset="1" stop-color="#436497" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="paper" x2="100%" y2="0%">
+<stop offset="0" stop-color="#cdb9a2"/>
+<stop offset="0.25" stop-color="#fff7e7"/>
+<stop offset="0.5" stop-color="#fffffb"/>
+<stop offset="0.75" stop-color="#e5d8ca"/>
+<stop offset="1" stop-color="#b19985"/>
+</linearGradient>
+<linearGradient id="top" x2="95%" y2="65%">
+<stop offset="0" stop-color="#e5dcd3"/>
+<stop offset="0.5" stop-color="#fffaf3"/>
+<stop offset="1" stop-color="#ffffff"/>
+</linearGradient>
+<linearGradient id="sleeve" x2="100%" y2="0%">
+<stop offset="0" stop-color="#90502e"/>
+<stop offset="0.25" stop-color="#d39b63"/>
+<stop offset="0.5" stop-color="#e7b77a"/>
+<stop offset="0.75" stop-color="#bd7f4d"/>
+<stop offset="1" stop-color="#884627"/>
+</linearGradient>
+<linearGradient id="bean" x2="50%" y2="65%">
+<stop offset="0" stop-color="#9b603a"/>
+<stop offset="1" stop-color="#5a301c"/>
+</linearGradient>
+</defs>
+<ellipse cx="40" cy="68" rx="33" ry="8" fill="url(#shade)" />
+<path d="M17 22L23 65C24 74 56 74 57 65L63 22Z" fill="url(#paper)" />
+<ellipse cx="40" cy="25" rx="23" ry="8" fill="url(#shade)" />
+<path d="M17 30C19 39 61 39 63 30L60 54C57 62 23 62 20 54Z" fill="url(#sleeve)" />
+<path d="M18 31C22 38 59 38 62 31" fill="none" stroke="#ffefcf" stroke-width="1.3" opacity="0.6"/>
+<g transform="rotate(32 40 47)" opacity="1">
+<ellipse cx="40" cy="47" rx="6" ry="8" fill="url(#bean)" />
+<path d="M40 40C46 45 34 48 40 54" fill="none" stroke="#ebac72" stroke-width="1.1" opacity="1"/>
+</g>
+<path d="M13 21Q13 15 40 14Q67 14 67 21V25C62 34 18 34 13 25Z" fill="url(#paper)" />
+<ellipse cx="40" cy="21" rx="27" ry="8" fill="url(#top)" />
+<path d="M17 21L19 13H61L63 21C58 28 23 28 17 21" fill="url(#paper)" />
+<ellipse cx="40" cy="14" rx="21" ry="7" fill="#fffefa" />
+<ellipse cx="40" cy="14" rx="17" ry="5" fill="#e8ded5" />
+<ellipse cx="40" cy="15" rx="15" ry="4" fill="#fffaf4" />
+<ellipse cx="40" cy="19" rx="4" ry="1.1" fill="#977d6b" />
+</svg>

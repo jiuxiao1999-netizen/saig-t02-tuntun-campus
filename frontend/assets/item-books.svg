@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" role="img" stroke-linejoin="round" stroke-linecap="round">
+<title>图书馆还书</title>
+<defs>
+<radialGradient id="shade" cx="50%" cy="50%" r="50%">
+<stop offset="0" stop-color="#244578" stop-opacity=".4"/>
+<stop offset="0.5" stop-color="#335285" stop-opacity=".18"/>
+<stop offset="1" stop-color="#436497" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="pages" x2="90%" y2="32%">
+<stop offset="0" stop-color="#edce9f"/>
+<stop offset="0.5" stop-color="#fff9e6"/>
+<stop offset="1" stop-color="#ffd590"/>
+</linearGradient>
+<linearGradient id="b1" x2="0%" y2="100%">
+<stop offset="0" stop-color="#ffdfef"/>
+<stop offset="0.5" stop-color="#ffa1c0"/>
+<stop offset="1" stop-color="#d35e92"/>
+</linearGradient>
+<linearGradient id="c1" x2="0%" y2="100%">
+<stop offset="0" stop-color="#ffabd2"/>
+<stop offset="1" stop-color="#f28fb1"/>
+</linearGradient>
+<linearGradient id="b2" x2="0%" y2="100%">
+<stop offset="0" stop-color="#fff8ca"/>
+<stop offset="0.5" stop-color="#ffd077"/>
+<stop offset="1" stop-color="#e99037"/>
+</linearGradient>
+<linearGradient id="c2" x2="0%" y2="100%">
+<stop offset="0" stop-color="#fff7c1"/>
+<stop offset="1" stop-color="#ffc357"/>
+</linearGradient>
+<linearGradient id="b3" x2="0%" y2="100%">
+<stop offset="0" stop-color="#caf2ff"/>
+<stop offset="0.5" stop-color="#73bcff"/>
+<stop offset="1" stop-color="#2168c7"/>
+</linearGradient>
+<linearGradient id="c3" x2="85%" y2="60%">
+<stop offset="0" stop-color="#b6e6ff"/>
+<stop offset="1" stop-color="#61b1ff"/>
+</linearGradient>
+</defs>
+<ellipse cx="40" cy="68" rx="33" ry="8" fill="url(#shade)" />
+<g transform="translate(39 51) rotate(0) scale(1)" opacity="1">
+<path d="M-30-4L0-16Q2-17 6-16L32-11Q35-9 32-7L32 3Q36 4 33 6L5 19L-30 12Q-35 8-30-4" fill="url(#b1)" />
+<path d="M6 5L32-8Q29-3 32 4L6 16Q2 12 6 5" fill="url(#pages)" />
+<path d="M10 10L29 1M10 13L29 4" fill="none" stroke="#d4aa81" stroke-width="0.6" opacity="0.7"/>
+<path d="M-31-4L2-17L33-11Q35-10 33-9L5 5Z" fill="url(#c1)" />
+<path d="M-30-4L5 5Q2 9 5 19L-30 12Q-35 9-30-4" fill="url(#b1)" />
+<path d="M-30-3L5 5L32-9" fill="none" stroke="#fff" stroke-width="1" opacity="0.65"/>
+<path d="M-25-1Q-28 5-25 12" fill="none" stroke="#303259" stroke-width="1" opacity="0.28"/>
+</g>
+<path d="M51 57L59 54L65 70L60 68L56 73Z" fill="#a671b9" />
+<g transform="translate(41 36) rotate(-3) scale(1)" opacity="1">
+<path d="M-30-4L0-16Q2-17 6-16L32-11Q35-9 32-7L32 3Q36 4 33 6L5 19L-30 12Q-35 8-30-4" fill="url(#b2)" />
+<path d="M6 5L32-8Q29-3 32 4L6 16Q2 12 6 5" fill="url(#pages)" />
+<path d="M10 10L29 1M10 13L29 4" fill="none" stroke="#d4aa81" stroke-width="0.6" opacity="0.7"/>
+<path d="M-31-4L2-17L33-11Q35-10 33-9L5 5Z" fill="url(#c2)" />
+<path d="M-30-4L5 5Q2 9 5 19L-30 12Q-35 9-30-4" fill="url(#b2)" />
+<path d="M-30-3L5 5L32-9" fill="none" stroke="#fff" stroke-width="1" opacity="0.65"/>
+<path d="M-25-1Q-28 5-25 12" fill="none" stroke="#303259" stroke-width="1" opacity="0.28"/>
+</g>
+<g transform="translate(39 22) rotate(2) scale(1)" opacity="1">
+<path d="M-30-4L0-16Q2-17 6-16L32-11Q35-9 32-7L32 3Q36 4 33 6L5 19L-30 12Q-35 8-30-4" fill="url(#b3)" />
+<path d="M6 5L32-8Q29-3 32 4L6 16Q2 12 6 5" fill="url(#pages)" />
+<path d="M10 10L29 1M10 13L29 4" fill="none" stroke="#d4aa81" stroke-width="0.6" opacity="0.7"/>
+<path d="M-31-4L2-17L33-11Q35-10 33-9L5 5Z" fill="url(#c3)" />
+<path d="M-30-4L5 5Q2 9 5 19L-30 12Q-35 9-30-4" fill="url(#b3)" />
+<path d="M-30-3L5 5L32-9" fill="none" stroke="#fff" stroke-width="1" opacity="0.65"/>
+<path d="M-25-1Q-28 5-25 12" fill="none" stroke="#303259" stroke-width="1" opacity="0.28"/>
+</g>
+</svg>

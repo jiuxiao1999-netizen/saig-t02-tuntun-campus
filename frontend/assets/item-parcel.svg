@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" role="img" stroke-linejoin="round" stroke-linecap="round">
+<title>东门取快递</title>
+<defs>
+<radialGradient id="shade" cx="50%" cy="50%" r="50%">
+<stop offset="0" stop-color="#244578" stop-opacity=".4"/>
+<stop offset="0.5" stop-color="#335285" stop-opacity=".18"/>
+<stop offset="1" stop-color="#436497" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="lid" x2="80%" y2="30%">
+<stop offset="0" stop-color="#ffe2b3"/>
+<stop offset="1" stop-color="#f3af69"/>
+</linearGradient>
+<linearGradient id="box" x2="22%" y2="100%">
+<stop offset="0" stop-color="#f8c78f"/>
+<stop offset="1" stop-color="#d9985d"/>
+</linearGradient>
+<linearGradient id="side" x2="100%" y2="15%">
+<stop offset="0" stop-color="#ecb378"/>
+<stop offset="1" stop-color="#c58346"/>
+</linearGradient>
+<linearGradient id="tape" x2="0%" y2="100%">
+<stop offset="0" stop-color="#fff4dd"/>
+<stop offset="0.5" stop-color="#fce1b6"/>
+<stop offset="1" stop-color="#d6a371"/>
+</linearGradient>
+</defs>
+<ellipse cx="40" cy="68" rx="33" ry="8" fill="url(#shade)" />
+<path d="M8 22L40 10L72 22L40 37Z" fill="url(#lid)" />
+<path d="M8 22L40 36L40 71L10 57Q8 56 8 53Z" fill="url(#box)" />
+<path d="M40 36L72 22V54Q72 56 70 57L40 71Z" fill="url(#side)" />
+<path d="M10 23L40 36L71 23M40 36V69" fill="none" stroke="#fff2d6" stroke-width="1" opacity="0.55"/>
+<path d="M9 54L39 68L71 54" fill="none" stroke="#bd7735" stroke-width="1" opacity="0.4"/>
+<path d="M24 16L56 29" fill="none" stroke="#c48450" stroke-width="1.2" opacity="1"/>
+<path d="M18 18L29 14L61 27V40L58 39L56 42L54 41L51 44V31Z" fill="url(#tape)" />
+<path d="M23 17L55 30" fill="none" stroke="#e1bb88" stroke-width="0.8" opacity="1"/>
+<g transform="translate(48 52) skewY(-24)" opacity="1">
+<rect x="0" y="0" width="18" height="10" rx="1" fill="#ffdea8" />
+<path d="M2 2v6" fill="none" stroke="#965e3c" stroke-width="1.4" opacity="1"/>
+<path d="M4 2v6" fill="none" stroke="#965e3c" stroke-width="0.8" opacity="1"/>
+<path d="M5 2v6" fill="none" stroke="#965e3c" stroke-width="1.4" opacity="1"/>
+<path d="M8 2v6" fill="none" stroke="#965e3c" stroke-width="0.8" opacity="1"/>
+<path d="M11 2v6" fill="none" stroke="#965e3c" stroke-width="1.4" opacity="1"/>
+<path d="M13 2v6" fill="none" stroke="#965e3c" stroke-width="0.8" opacity="1"/>
+<path d="M16 2v6" fill="none" stroke="#965e3c" stroke-width="1.4" opacity="1"/>
+</g>
+<g transform="translate(13 41) skewY(24)" opacity="1">
+<path d="M0 3l2-3 2 3M2 1v8M7 3l2-3 2 3M9 1v8M0 11H11" fill="none" stroke="#b37040" stroke-width="1.35" opacity="1"/>
+</g>
+</svg>

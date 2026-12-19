@@ -1,0 +1,7 @@
+{$TUNTUN_DOMAIN} {
+    @outside not remote_ip {$TUNTUN_ALLOWED_CIDRS:0.0.0.0/0 ::/0}
+    respond @outside "Access restricted" 403
+    reverse_proxy {$TUNTUN_UPSTREAM:127.0.0.1:8745} {
+        flush_interval -1
+    }
+}

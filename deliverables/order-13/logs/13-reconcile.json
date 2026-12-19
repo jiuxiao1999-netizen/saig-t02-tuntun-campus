@@ -1,0 +1,165 @@
+{
+  "four_checks": {
+    "ok": true,
+    "diff_cents": 0,
+    "available_cents": 1550000,
+    "frozen_cents": 0,
+    "pool_cents": 0,
+    "checks": {
+      "total": true,
+      "subledger": true,
+      "replay": true,
+      "nonnegative": true
+    }
+  },
+  "orders": [
+    {
+      "order_id": "H0009",
+      "status": "RELEASED",
+      "owner_id": "stu_me",
+      "helper_id": "stu_zhixia",
+      "release_cents": 600,
+      "refund_cents": 0,
+      "ledger": [
+        {
+          "namespace": "demo",
+          "serial": 11,
+          "order_id": "H0009",
+          "task_id": "T-demo-0013",
+          "kind": "FREEZE",
+          "debit_user": "POOL",
+          "credit_user": "stu_me",
+          "amount_cents": 600,
+          "before_json": "[50000,0,0]",
+          "after_json": "[49400,600,600]",
+          "request_id": "req-cc8bc7db-a806-4942-9af8-e0e2b7899d4d",
+          "created_at": "2026-12-18T11:40:00.230+08:00",
+          "remark": "已冻结"
+        },
+        {
+          "namespace": "demo",
+          "serial": 12,
+          "order_id": "H0009",
+          "task_id": "T-demo-0013",
+          "kind": "RELEASE",
+          "debit_user": "stu_zhixia",
+          "credit_user": "POOL",
+          "amount_cents": 600,
+          "before_json": "[50000,600,600]",
+          "after_json": "[50600,0,0]",
+          "request_id": "req-8718f3ca-87f4-4e52-ac94-3af9e51c4b10",
+          "created_at": "2026-12-18T11:40:00.718+08:00",
+          "remark": "已送达"
+        }
+      ]
+    },
+    {
+      "order_id": "H0010",
+      "status": "TIMEOUT_REFUNDED",
+      "owner_id": "stu_me",
+      "helper_id": null,
+      "release_cents": 0,
+      "refund_cents": 600,
+      "ledger": [
+        {
+          "namespace": "demo",
+          "serial": 13,
+          "order_id": "H0010",
+          "task_id": "T-demo-0014",
+          "kind": "FREEZE",
+          "debit_user": "POOL",
+          "credit_user": "stu_me",
+          "amount_cents": 600,
+          "before_json": "[49400,0,0]",
+          "after_json": "[48800,600,600]",
+          "request_id": "req-b327b15c-b576-43c8-8bf4-fde2e5b6d552",
+          "created_at": "2026-12-18T11:40:00.748+08:00",
+          "remark": "已冻结"
+        },
+        {
+          "namespace": "demo",
+          "serial": 14,
+          "order_id": "H0010",
+          "task_id": "T-demo-0014",
+          "kind": "REFUND",
+          "debit_user": "stu_me",
+          "credit_user": "POOL",
+          "amount_cents": 600,
+          "before_json": "[48800,600,600]",
+          "after_json": "[49400,0,0]",
+          "request_id": "req-5fbaa579-c05a-4ca7-9530-33ebaa54729a",
+          "created_at": "2026-12-18T11:56:00.753+08:00",
+          "remark": "协商中"
+        }
+      ]
+    },
+    {
+      "order_id": "H0011",
+      "status": "ARBITRATED_SPLIT",
+      "owner_id": "stu_me",
+      "helper_id": "stu_jiangyutong",
+      "release_cents": 300,
+      "refund_cents": 300,
+      "ledger": [
+        {
+          "namespace": "demo",
+          "serial": 15,
+          "order_id": "H0011",
+          "task_id": "T-demo-0015",
+          "kind": "FREEZE",
+          "debit_user": "POOL",
+          "credit_user": "stu_me",
+          "amount_cents": 600,
+          "before_json": "[49400,0,0]",
+          "after_json": "[48800,600,600]",
+          "request_id": "req-a9b6c0d0-bc5f-4338-b341-7ea3222e69fe",
+          "created_at": "2026-12-18T11:56:01.053+08:00",
+          "remark": "已冻结"
+        },
+        {
+          "namespace": "demo",
+          "serial": 16,
+          "order_id": "H0011",
+          "task_id": "T-demo-0015",
+          "kind": "ARBITRATE_REFUND",
+          "debit_user": "stu_me",
+          "credit_user": "POOL",
+          "amount_cents": 300,
+          "before_json": "[48800,600,600]",
+          "after_json": "[49100,300,300]",
+          "request_id": "req-8eef1e40-46a8-435d-b09e-efc8d2c1c6c6",
+          "created_at": "2026-12-18T11:56:02.159+08:00",
+          "remark": "争议锁定"
+        },
+        {
+          "namespace": "demo",
+          "serial": 17,
+          "order_id": "H0011",
+          "task_id": "T-demo-0015",
+          "kind": "ARBITRATE_RELEASE",
+          "debit_user": "stu_jiangyutong",
+          "credit_user": "POOL",
+          "amount_cents": 300,
+          "before_json": "[50000,300,300]",
+          "after_json": "[50300,0,0]",
+          "request_id": "req-8eef1e40-46a8-435d-b09e-efc8d2c1c6c6",
+          "created_at": "2026-12-18T11:56:02.159+08:00",
+          "remark": "争议锁定"
+        }
+      ]
+    }
+  ],
+  "additional": {
+    "ok": true,
+    "diff_cents": 0,
+    "available_cents": 1550000,
+    "frozen_cents": 0,
+    "pool_cents": 0,
+    "checks": {
+      "total": true,
+      "subledger": true,
+      "replay": true,
+      "nonnegative": true
+    }
+  }
+}

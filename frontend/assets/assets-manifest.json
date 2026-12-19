@@ -1,0 +1,112 @@
+{
+  "original_notice": "本目录全部豚豚角色与校园场景 SVG 均为 SAIG T02 赛题原创绘制素材，仅限本题演示使用，不作任何商业用途",
+  "base": "相对本清单文件所在目录",
+  "svg_files": [
+    "avatar-my-tuntun.svg",
+    "avatar-niannian.svg",
+    "avatar-peer-04.svg",
+    "avatar-peer-05.svg",
+    "avatar-peer-06.svg",
+    "avatar-peer-07.svg",
+    "avatar-peer-08.svg",
+    "avatar-peer-09.svg",
+    "avatar-peer-10.svg",
+    "avatar-xiaoyu.svg",
+    "avatar-zhixia.svg",
+    "campus-map.svg",
+    "item-books.svg",
+    "item-coffee.svg",
+    "item-noodles.svg",
+    "item-parcel.svg",
+    "item-print.svg",
+    "item-umbrella.svg",
+    "mascot-tuntun-hero.svg",
+    "wallet-coins-shield.svg"
+  ],
+  "tokens": "design-tokens.css",
+  "icons": "icons.js",
+  "hero": "mascot-tuntun-hero.svg",
+  "wallet": "wallet-coins-shield.svg",
+  "avatars": {
+    "我的豚豚": "avatar-my-tuntun.svg",
+    "知夏": "avatar-zhixia.svg",
+    "念念": "avatar-niannian.svg",
+    "小宇": "avatar-xiaoyu.svg",
+    "学士帽": "avatar-peer-04.svg",
+    "运动发带": "avatar-peer-05.svg",
+    "厨师帽": "avatar-peer-06.svg",
+    "星星发卡": "avatar-peer-07.svg",
+    "红围巾": "avatar-peer-08.svg",
+    "四叶草": "avatar-peer-09.svg",
+    "连帽卫衣": "avatar-peer-10.svg"
+  },
+  "peer_pool": [
+    "avatar-zhixia.svg",
+    "avatar-niannian.svg",
+    "avatar-xiaoyu.svg",
+    "avatar-peer-04.svg",
+    "avatar-peer-05.svg",
+    "avatar-peer-06.svg",
+    "avatar-peer-07.svg",
+    "avatar-peer-08.svg",
+    "avatar-peer-09.svg",
+    "avatar-peer-10.svg"
+  ],
+  "avatar_usage": "我的豚豚用于本人、发单方与管理员。知夏、念念、小宇优先按名匹配。其余同学可按固定种子序号循环使用 peer_pool，十款头像配合昵称区分三十人。",
+  "items": {
+    "noodles": "item-noodles.svg",
+    "books": "item-books.svg",
+    "parcel": "item-parcel.svg",
+    "coffee": "item-coffee.svg",
+    "print": "item-print.svg",
+    "umbrella": "item-umbrella.svg"
+  },
+  "campus_map": {
+    "src": "campus-map.svg",
+    "width": 720,
+    "height": 400,
+    "positioning": "虚构校园粗略区域。容器比例 9 / 5，左上为原点，left 与 top 使用百分比，图钉尖端对齐锚点，transform: translate(-50%, -100%)。手机端优先展示 3 名附近同学，位置重叠时合并浮标。",
+    "anchors": {
+      "二食堂": {
+        "xPercent": 87,
+        "yPercent": 50
+      },
+      "一食堂": {
+        "xPercent": 15,
+        "yPercent": 79
+      },
+      "图书馆": {
+        "xPercent": 45,
+        "yPercent": 34
+      },
+      "竹园": {
+        "xPercent": 29,
+        "yPercent": 51
+      },
+      "枫园": {
+        "xPercent": 73,
+        "yPercent": 64
+      },
+      "梅园": {
+        "xPercent": 34,
+        "yPercent": 91
+      },
+      "桂园": {
+        "xPercent": 13,
+        "yPercent": 38
+      },
+      "东门快递站": {
+        "xPercent": 92,
+        "yPercent": 22
+      },
+      "教学楼": {
+        "xPercent": 61,
+        "yPercent": 37
+      },
+      "操场": {
+        "xPercent": 89,
+        "yPercent": 91
+      }
+    }
+  }
+}

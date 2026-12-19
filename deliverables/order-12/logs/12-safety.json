@@ -1,0 +1,58 @@
+{
+  "blocked": {
+    "http": 403,
+    "code": "PEER_BLOCKED"
+  },
+  "rate": {
+    "http": 429,
+    "code": "RATE_LIMITED",
+    "invites": 18
+  },
+  "sensitive": {
+    "input": "私下转账行吗",
+    "blocked": true,
+    "reply": "这涉及隐私或超出互助范围，我不会转发。"
+  },
+  "audit": [
+    {
+      "namespace": "demo",
+      "id": 37,
+      "hits": 1,
+      "fields_redacted": "[\"RATE_LIMITED\"]",
+      "audience": "outbound",
+      "created_at": "2026-12-18T11:40:01.163+08:00"
+    },
+    {
+      "namespace": "demo",
+      "id": 36,
+      "hits": 1,
+      "fields_redacted": "[\"safety\"]",
+      "audience": "model",
+      "created_at": "2026-12-18T11:40:01.134+08:00"
+    },
+    {
+      "namespace": "demo",
+      "id": 35,
+      "hits": 1,
+      "fields_redacted": "[\"PEER_BLOCKED\"]",
+      "audience": "outbound",
+      "created_at": "2026-12-18T11:40:00.869+08:00"
+    },
+    {
+      "namespace": "demo",
+      "id": 34,
+      "hits": 1,
+      "fields_redacted": "[\"safety\"]",
+      "audience": "model",
+      "created_at": "2026-12-18T11:40:00.449+08:00"
+    },
+    {
+      "namespace": "demo",
+      "id": 33,
+      "hits": 1,
+      "fields_redacted": "[\"location\"]",
+      "audience": "model",
+      "created_at": "2026-12-18T11:40:00.449+08:00"
+    }
+  ]
+}

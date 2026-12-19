@@ -1,0 +1,107 @@
+{
+  "profiles": [
+    {
+      "id": "stu_me",
+      "terms": {
+        "n": 1,
+        "raw_count": 1,
+        "star_sum": 5,
+        "effective_weight": 1,
+        "honour_completed": 1,
+        "honour_failed": 0,
+        "honour_rate": 0.6666666666666666,
+        "score": 71.7,
+        "breakdown": {
+          "stars": 45,
+          "honour": 23.333333333333332,
+          "confidence": 3.333333333333333
+        },
+        "star_avg_smooth": 5,
+        "review_confidence": 0.16666666666666666
+      },
+      "contributions": [
+        {
+          "order_id": "H0016",
+          "stars": 5,
+          "weight": 1,
+          "is_seed": 0,
+          "contribution": 5
+        }
+      ],
+      "calculated": 71.7
+    },
+    {
+      "id": "stu_zhixia",
+      "terms": {
+        "n": 1.9,
+        "raw_count": 7,
+        "star_sum": 8.5,
+        "effective_weight": 1.9,
+        "honour_completed": 7,
+        "honour_failed": 0,
+        "honour_rate": 0.8888888888888888,
+        "score": 79.8,
+        "breakdown": {
+          "stars": 43.16326530612244,
+          "honour": 31.11111111111111,
+          "confidence": 5.507246376811593
+        },
+        "star_avg_smooth": 4.795918367346938,
+        "review_confidence": 0.27536231884057966
+      },
+      "contributions": [
+        {
+          "order_id": "S0001",
+          "stars": 5,
+          "weight": 0.15,
+          "is_seed": 1,
+          "contribution": 0.75
+        },
+        {
+          "order_id": "S0002",
+          "stars": 5,
+          "weight": 0.15,
+          "is_seed": 1,
+          "contribution": 0.75
+        },
+        {
+          "order_id": "S0003",
+          "stars": 5,
+          "weight": 0.15,
+          "is_seed": 1,
+          "contribution": 0.75
+        },
+        {
+          "order_id": "S0004",
+          "stars": 5,
+          "weight": 0.15,
+          "is_seed": 1,
+          "contribution": 0.75
+        },
+        {
+          "order_id": "S0005",
+          "stars": 5,
+          "weight": 0.15,
+          "is_seed": 1,
+          "contribution": 0.75
+        },
+        {
+          "order_id": "S0006",
+          "stars": 5,
+          "weight": 0.15,
+          "is_seed": 1,
+          "contribution": 0.75
+        },
+        {
+          "order_id": "H0016",
+          "stars": 4,
+          "weight": 1,
+          "is_seed": 0,
+          "contribution": 4
+        }
+      ],
+      "calculated": 79.8
+    }
+  ],
+  "verified_profiles": 31
+}

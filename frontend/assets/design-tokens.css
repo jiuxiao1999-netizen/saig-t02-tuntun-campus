@@ -1,0 +1,125 @@
+/* 豚豚 · 手机和管理端共用。按 390px 手机与 1440px 桌面估算布局，保留系统字体缩放。
+   参考图内 sRGB 采样点（图号、像素坐标），渐变与阴影为视觉拟合。 */
+:root {
+  --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+  --font-number: ui-rounded, "SF Pro Rounded", "DIN Alternate", var(--font-sans);
+  --text-xs: .75rem;
+  --text-sm: .875rem;
+  --text-base: 1rem;
+  --text-chat: 1.0625rem;
+  --text-lg: 1.125rem;
+  --text-title: 1.25rem;
+  --text-page: 1.875rem;
+  --text-balance: 2.625rem;
+  --weight-body: 400;
+  --weight-label: 500;
+  --weight-title: 650;
+  --weight-display: 750;
+  --leading-title: 1.25;
+  --leading-body: 1.5;
+  --leading-chat: 1.48;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --mobile-gutter: clamp(12px, 4vw, 20px);
+  --mobile-max-width: 32rem;
+  --tap-size: 44px;
+  --nav-height: 64px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-card: 18px;
+  --radius-bubble: 20px;
+  --radius-map: 22px;
+  --radius-pill: 999px;
+  --ink: #081431;
+  --ink-secondary: #46526C;
+  --ink-muted: #64708A;
+  --divider: #DCE5F3;
+  --white: #FFFFFF;
+  --primary: #1D5EFF;
+  --primary-pressed: #184BD9;
+  --primary-alt: #2563EB;
+  --on-primary: #FFFFFF;
+  --focus-ring: 0 0 0 3px rgb(37 99 235 / 28%);
+  /* 01 (90,81) #DCEBFD，02 (182,140) #EEF5FD */
+  --mobile-bg: linear-gradient(165deg, #DCEBFF 0%, #EEF6FF 46%, #F8FBFF 100%);
+  --mobile-glow: radial-gradient(ellipse at 75% 0%, #AFD3FF88, transparent 39%),
+    radial-gradient(ellipse at 0% 65%, #CDE5FF80, transparent 50%);
+  --card-bg: #FFFFFF;
+  --card-glass: linear-gradient(135deg, #FFFFFFF5, #F8FBFFCF);
+  --card-stroke: 1px solid #FFFFFFD9;
+  --glass-blur: blur(18px) saturate(125%);
+  --nav-bg: rgb(252 253 255 / 94%);
+  --input-bg: #EAF0F8;
+  --shadow-card: 0 4px 16px rgb(47 104 183 / 8%), 0 1px 3px rgb(47 104 183 / 4%);
+  --shadow-float: 0 6px 16px rgb(30 80 156 / 18%), inset 0 1px 0 #FFFFFFB3;
+  --shadow-bubble: 0 3px 10px rgb(27 85 179 / 8%);
+  --negotiation-border: #A8C3FF;
+  --negotiation-border-soft: #B9D0FF;
+  --negotiation-outline: 2px solid var(--negotiation-border);
+  --negotiation-bg: linear-gradient(145deg, #FFFFFFED, #EDF4FFDE);
+  /* 01 (310,330) #CADDFD，(930,467) #4881FC */
+  --bubble-request: #C9DCFF;
+  --bubble-request-gradient: linear-gradient(135deg, #D5E3FF, var(--bubble-request) 70%, #BBD3FF);
+  --bubble-request-text: #16243D;
+  --bubble-reply: #FFFFFF;
+  --bubble-peer: #E7EDF7;
+  --bubble-active: var(--primary);
+  --button-primary: linear-gradient(115deg, #4074FF, var(--primary) 64%, var(--primary-alt));
+  --balance-gradient: linear-gradient(135deg, #345FF0 0%, #5F8BFF 100%);
+  --online: #19C360;
+  --authorized-bg: #E2F5EC;
+  --authorized-icon: #16A34A;
+  --authorized-text: #126534;
+  --memory: #8155FF;
+  --preference: #FF8D18;
+  /* 03 (241,84) #F7F9FD，(315,197) #EFF3FE，(768,472) #E7F2FD */
+  --admin-bg: #F2F6FC;
+  --admin-card-bg: #FFFFFF;
+  --admin-card-radius: 16px;
+  --admin-shadow: 0 2px 10px rgb(31 63 116 / 7%), 0 1px 2px rgb(31 63 116 / 4%);
+  --admin-selected: #EAF0FF;
+  --admin-divider: #E3E9F3;
+  --admin-bubble-owner: #E3F0FF;
+  --admin-bubble-purple: #F2EBFF;
+  --admin-bubble-green: #E0FAEC;
+  --admin-sidebar: 13rem;
+  --admin-gap: 16px;
+  --admin-padding: 20px;
+  --status-info-bg: #DBE8FF;
+  --status-info-text: #164CCF;
+  --status-success-bg: #DFF9E9;
+  --status-success-text: #087A39;
+  --status-warning-bg: #FEF3C7;
+  --status-warning-text: #B45309;
+  --status-neutral-bg: #ECEFF5;
+  --status-neutral-text: #515B70;
+  --status-danger-bg: #FFE5E9;
+  --status-danger-text: #B32643;
+  --status-frozen-bg: #E2F9EA;
+  --status-frozen-border: #8AE6AF;
+  --status-frozen-text: #097638;
+}
+
+/* Inline SVG from icon('waveform'). No motion when reduced motion is requested. */
+@media (prefers-reduced-motion: no-preference) {
+  .tt-icon-waveform .tt-wave-bar {
+    transform-origin: 12px 12px;
+    animation: tt-wave-pulse .82s ease-in-out infinite alternate;
+  }
+  .tt-wave-bar:nth-child(2) { animation-delay: -.38s; }
+  .tt-wave-bar:nth-child(3) { animation-delay: -.75s; }
+  .tt-wave-bar:nth-child(4) { animation-delay: -.23s; }
+  .tt-wave-bar:nth-child(5) { animation-delay: -.58s; }
+}
+@keyframes tt-wave-pulse {
+  from { transform: scaleY(.42); }
+  to { transform: scaleY(1.03); }
+}

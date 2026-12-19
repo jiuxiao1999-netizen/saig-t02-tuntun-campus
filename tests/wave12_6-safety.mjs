@@ -1,0 +1,62 @@
+import assert from 'node:assert/strict'
+import {bench,api,click,close,nav,chat,see,result,form,button} from './bench.mjs'
+import {extract,inspectEdit} from '../backend/core/task_parser.js'
+import {Store} from '../backend/db/store.js'
+import {seed,blind} from '../backend/db/seeds.js'
+const ask='从二食堂带热干面加蛋到竹园，12:30前，最多给6积分'
+assert.equal(extract(ask,690).fee_cents,600)
+assert.equal(inspectEdit('多给2积分',{fee_cents:600}).patch.fee_cents,800)
+const db=new Store()
+try{
+ db.tx(()=>seed(db))
+ assert.equal(blind(db,{requests:[ask]}).items[0].success,true)
+}finally{db.close()}
+await bench(async({page,pass})=>{
+ const a=await page('/admin?namespace=demo&view=safety')
+ const m=await page('/app?namespace=demo&view=plaza',true)
+ const before=await api(m,'privacy/safety')
+ const beforeOrders=await api(m,'orders')
+ for(const [kind,status] of [['block',403],['rate',429],['sensitive',422]]){
+   const r=await result(a,'/safety-test',()=>click(a,'safetyTest_'+kind))
+   assert.ok(r.passed&&r.status===status&&r.kind===kind)
+   await see(a,'已拦截 · '+status)
+ }
+ await see(a,'3 / 3 通过')
+ assert.deepEqual(await api(m,'orders'),beforeOrders)
+ assert.deepEqual(await api(m,'privacy/safety'),before)
+ pass('三类真实规则命中，未污染已有演示订单与个人记录')
+ await m.locator('.peer-row').first().click()
+ await click(m,'askBlock')
+ const block=await result(m,'/block',()=>click(m,'confirmBlock'))
+ assert.equal(block.blocked,true)
+ await nav(m,'me');await click(m,'safety')
+ await see(m,'黑名单 · 1 人')
+ assert.ok((await api(m,'privacy/safety')).blocked_ids.includes(block.owner_id))
+ await click(m,'askBlock',block.owner_id)
+ const release=await result(m,'/block',()=>click(m,'confirmBlock'))
+ assert.equal(release.blocked,false)
+ await see(m,'黑名单 · 0 人')
+ await close(m)
+ pass('广场拉黑、我的防骚扰中心解除、数据回读')
+ await nav(m,'home')
+ const draft=await chat(m,ask)
+ assert.equal(draft.task_card.fee_cents,600)
+ assert.equal(draft.task_card.to_place,'竹园')
+ await result(m,'/api/tasks',()=>form(m,'task'))
+ const order=await result(m,'/submit',()=>click(m,'submitOrder'))
+ assert.equal(order.frozen_cents,600)
+ await click(m,'expand');await click(m,'roomSafety')
+ await button(m,'askBlock').waitFor()
+ await click(m,'askBlock')
+ const peer=await result(m,'/block',()=>click(m,'confirmBlock'))
+ assert.ok(peer.blocked)
+ await click(m,'roomSafety')
+ await click(m,'askBlock',peer.owner_id)
+ assert.equal((await result(m,'/block',()=>click(m,'confirmBlock'))).blocked,false)
+ await click(m,'split');await click(m,'collapse')
+ const d=await api(m,'privacy/safety')
+ assert.ok(d.used>0&&d.limit===20&&d.sensitive_enabled&&d.window_seconds===60)
+ await nav(m,'me');await click(m,'safety');await see(m,d.used+' / 20')
+ assert.ok(await m.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
+ pass('最多给 6 积分建卡冻结，协商室拉黑、解除、分屏返回，真实计数 '+d.used+'/20')
+})

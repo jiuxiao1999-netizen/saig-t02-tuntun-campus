@@ -1,0 +1,16 @@
+{
+  "name": "豚豚 TUNTUN",
+  "short_name": "豚豚",
+  "lang": "zh-CN",
+  "start_url": "/app",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EEF6FF",
+  "theme_color": "#DCEBFF",
+  "icons": [
+    {"src": "/assets/pwa-icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/assets/pwa-icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "/assets/avatar-my-tuntun.svg", "sizes": "any", "type": "image/svg+xml"}
+  ]
+}

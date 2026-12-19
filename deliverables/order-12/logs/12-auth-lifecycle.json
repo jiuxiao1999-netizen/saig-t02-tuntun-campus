@@ -1,0 +1,118 @@
+{
+  "requested": {
+    "spend_points": {
+      "http": 409,
+      "code": "OWNER_APPROVAL_REQUIRED"
+    },
+    "meetup": {
+      "http": 409,
+      "code": "OWNER_APPROVAL_REQUIRED"
+    },
+    "share_location": {
+      "http": 409,
+      "code": "OWNER_APPROVAL_REQUIRED"
+    }
+  },
+  "issued": [
+    {
+      "kind": "spend_points",
+      "status": "superseded",
+      "amount_cents": 600,
+      "task_version": 1,
+      "owner_id": "stu_me"
+    },
+    {
+      "kind": "spend_points",
+      "status": "superseded",
+      "amount_cents": 600,
+      "task_version": 2,
+      "owner_id": "stu_me"
+    },
+    {
+      "kind": "share_location",
+      "status": "superseded",
+      "amount_cents": 0,
+      "task_version": 2,
+      "owner_id": "stu_me"
+    },
+    {
+      "kind": "meetup",
+      "status": "superseded",
+      "amount_cents": 0,
+      "task_version": 2,
+      "owner_id": "stu_me"
+    },
+    {
+      "kind": "meetup",
+      "status": "superseded",
+      "amount_cents": 0,
+      "task_version": 2,
+      "owner_id": "stu_zhixia"
+    }
+  ],
+  "history": [
+    {
+      "kind": "spend_points",
+      "case": "denied",
+      "blocked": true
+    },
+    {
+      "kind": "spend_points",
+      "case": "revoked",
+      "blocked": true
+    },
+    {
+      "kind": "spend_points",
+      "case": "expired",
+      "blocked": true
+    },
+    {
+      "kind": "meetup",
+      "case": "denied",
+      "blocked": true
+    },
+    {
+      "kind": "meetup",
+      "case": "revoked",
+      "blocked": true
+    },
+    {
+      "kind": "meetup",
+      "case": "expired",
+      "blocked": true
+    },
+    {
+      "kind": "share_location",
+      "case": "denied",
+      "blocked": true
+    },
+    {
+      "kind": "share_location",
+      "case": "revoked",
+      "blocked": true
+    },
+    {
+      "kind": "share_location",
+      "case": "expired",
+      "blocked": true
+    }
+  ],
+  "old_version": [
+    {
+      "http": 409,
+      "code": "TASK_VERSION_STALE"
+    },
+    {
+      "http": 409,
+      "code": "TASK_VERSION_STALE"
+    }
+  ],
+  "admin_denied": {
+    "http": 403,
+    "code": "ADMIN_CANNOT_AUTHORIZE_OWNER_ACTION"
+  },
+  "backend": [
+    "12.2 双方确认后撤回见面授权，拦截交付并保留原单，重新明确确认后恢复",
+    "12.2 花费、约见与位置各自拒绝、撤回、过期共 9 项，作用域及管理员越权校验"
+  ]
+}

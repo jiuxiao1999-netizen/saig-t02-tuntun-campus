@@ -1,0 +1,317 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tuntun.local/schema/a2a-message.schema.json",
+  "title": "tuntun.a2a/2.0 校园互助 A2A 消息信封",
+  "description": "豚豚校园互助整合版（#11 + #13）统一消息格式。向上兼容 tuntun.a2a/1.0 的 JSON-RPC 2.0 语义，新增担保结算事件引用、主人授权引用、脱敏披露字段与结果回执。全流程仅使用虚拟积分（整数分）。",
+  "type": "object",
+  "required": [
+    "protocol_version",
+    "message_id",
+    "task_id",
+    "task_version",
+    "sender",
+    "receiver",
+    "action",
+    "payload",
+    "timestamp"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "integer", "minimum": 1,
+      "description": "仅收件箱输出。数据库递增游标，回复请用对方 message_id，不传此字段。"
+    },
+    "request_id": {
+      "type": "string", "pattern": "^req-[a-zA-Z0-9_-]{1,128}$",
+      "description": "仅兼容旧版传输。新请求通过 Idempotency-Key 请求头发送，同传必须一致。"
+    },
+    "protocol_version": {
+      "type": "string",
+      "enum": ["tuntun.a2a/2.0"],
+      "description": "协议版本；1.0 旧消息可通过升级适配器补齐 order_id/task_version/result 后进入本 Schema 校验。"
+    },
+    "jsonrpc": {
+      "type": "string",
+      "enum": ["2.0"],
+      "description": "兼容字段：固定 JSON-RPC 2.0。"
+    },
+    "message_id": {
+      "type": "string",
+      "minLength": 4,
+      "maxLength": 80,
+      "pattern": "^msg-[A-Za-z0-9_-]+$",
+      "description": "单条消息全局唯一 ID，响应原样回传 parent_message_id。"
+    },
+    "parent_message_id": {
+      "type": ["string", "null"],
+      "pattern": "^msg-[A-Za-z0-9_-]+$",
+      "description": "父消息 ID；主动发起消息为 null，回复类消息指向被回复消息。"
+    },
+    "task_id": {
+      "type": "string",
+      "pattern": "^T-[A-Za-z0-9_-]{4,40}$",
+      "description": "任务唯一编号（一单一号），同一任务下所有轮次、分支、结算共用。"
+    },
+    "order_id": {
+      "type": ["string", "null"],
+      "pattern": "^H[0-9]{4,}$",
+      "description": "担保订单号；冻结成功前为 null，冻结后必须与 task_id 一一绑定，严禁一个任务拆成多单重复冻结。"
+    },
+    "task_version": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "任务版本号。改地点/时间/金额/取消时单调递增，同条件重签仅轮换授权编号；旧版本消息到达时服务端以 409 TASK_VERSION_STALE 拒绝执行但保留审计。"
+    },
+    "sender": {
+      "$ref": "#/$defs/participant",
+      "description": "发送方（豚豚 agent 或 system）。"
+    },
+    "receiver": {
+      "$ref": "#/$defs/participant",
+      "description": "接收方（单播为指定豚豚，broadcast 为广播）。"
+    },
+    "action": {
+      "type": "string",
+      "enum": [
+        "agent/card",
+        "tasks/propose",
+        "tasks/screen",
+        "tasks/counter",
+        "tasks/reject",
+        "tasks/accept",
+        "tasks/confirm_meetup",
+        "tasks/deliver",
+        "tasks/review",
+        "tasks/status",
+        "tasks/cancel",
+        "escrow/freeze",
+        "escrow/topup",
+        "escrow/adjust",
+        "escrow/release",
+        "escrow/refund",
+        "escrow/dispute",
+        "escrow/arbitrate",
+        "escrow/timeout_scan",
+        "auth/grant",
+        "auth/revoke",
+        "auth/request",
+        "safety/block",
+        "safety/rate_limit",
+        "system/error"
+      ],
+      "description": "动作名。tasks/* 为协商与履约，escrow/* 为担保资金事件，auth/* 为主人授权令牌事件，safety/* 为防骚扰与拦截。"
+    },
+    "payload": {
+      "type": "object",
+      "description": "动作专属业务载荷，按 action 约束字段；不得包含未授权字段、手机号、宿舍号、课表、私人日记或模型内部推理。",
+      "properties": {
+        "item": {"type":"string","minLength":1,"maxLength":120},
+        "reason": {"type":"string","minLength":1,"maxLength":120},
+        "proof_note": {"type":"string","minLength":1,"maxLength":120},
+        "task_state": {"type":"string","minLength":1,"maxLength":120},
+        "place_coarse": {"type":"string","minLength":1,"maxLength":120},
+        "from_place": {"type":"string","minLength":1,"maxLength":120},
+        "to_place_coarse": {"type":"string","minLength":1,"maxLength":120},
+        "deadline": {"type":"string","pattern":"^([01][0-9]|2[0-3]):[0-5][0-9]$"},
+        "eta": {"type":"string","pattern":"^([01][0-9]|2[0-3]):[0-5][0-9]$"},
+        "time": {"type":"string","pattern":"^([01][0-9]|2[0-3]):[0-5][0-9]$"},
+        "proposed_deadline": {"type":"string","pattern":"^([01][0-9]|2[0-3]):[0-5][0-9]$"},
+        "reasons": {"type":"array","items":{"type":"string","minLength":1,"maxLength":40}},
+        "tags": {"type":"array","items":{"type":"string","minLength":1,"maxLength":40}},
+        "amount_cents": {"type":"integer","minimum":1,"maximum":5000},
+        "accepted_cents": {"type":"integer","minimum":1,"maximum":5000},
+        "proposed_cents": {"type":"integer","minimum":1,"maximum":5000},
+        "fee_cents": {"type":"integer","minimum":1,"maximum":5000},
+        "budget_cents": {"type":"integer","minimum":1,"maximum":5000},
+        "topup_cents": {"type":"integer","minimum":1,"maximum":5000},
+        "new_frozen_cents": {"type":"integer","minimum":1,"maximum":5000},
+        "quoted_cents": {"type":"integer","minimum":1,"maximum":5000},
+        "min_points_cents": {"type":"integer","minimum":0,"maximum":5000},
+        "refund_cents": {"type":"integer","minimum":0,"maximum":5000},
+        "release_cents": {"type":"integer","minimum":0,"maximum":5000},
+        "delivered_at": {"type":"string","format":"date-time"},
+        "branch_invite_id": {"type":"string","pattern":"^msg-[a-zA-Z0-9_-]{1,76}$"}
+      },
+      "additionalProperties": true
+    },
+    "auth_ref": {
+      "oneOf": [
+        { "type": "null" },
+        { "$ref": "#/$defs/authRef" }
+      ],
+      "description": "主人授权引用。涉及花费积分、约见、分享位置、改条件时必须指向有效且未过期的 auth_tokens 记录。"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]{1,6})?(Z|[+-][0-9]{2}:[0-9]{2})$",
+      "description": "ISO 8601 时间戳（演示可用虚拟校园时钟）。"
+    },
+    "result": {
+      "oneOf": [
+        { "type": "null" },
+        { "$ref": "#/$defs/result" }
+      ],
+      "description": "业务执行回执。只有服务端业务事务成功提交后由服务端写入；客户端与模型不得伪造。"
+    },
+    "privacy": {
+      "$ref": "#/$defs/privacyMeta"
+    },
+    "extensions": {
+      "type": "object",
+      "description": "自定义扩展命名空间，键名须以 x- 开头，开放 A2A 未知字段可忽略。",
+      "propertyNames": { "pattern": "^x-[a-z0-9-]+$" }
+    },
+    "summary": {
+      "type": "string",
+      "maxLength": 200,
+      "description": "界面展示用脱敏中文摘要（与人话时间线共用）。"
+    }
+  },
+  "allOf": [
+    {"if":{"properties":{"action":{"enum":["tasks/propose"]}}},"then":{"properties":{"payload":{"required":["item","from_place","to_place_coarse","deadline","budget_cents"]}}}},
+    {"if":{"properties":{"action":{"enum":["tasks/screen"]}}},"then":{"properties":{"payload":{"required":["result","reasons"],"properties":{"result":{"enum":["passed","declined"]},"asked_owner":{"type":"boolean"}}}}}},
+    {"if":{"properties":{"action":{"enum":["tasks/counter"]}}},"then":{"properties":{"payload":{"required":["proposed_cents"]}}}},
+    {"if":{"properties":{"action":{"enum":["tasks/reject"]}}},"then":{"properties":{"payload":{"required":["reason_code"],"properties":{"reason_code":{"enum":["busy","too_far","price","owner_declined","policy"]}}}}}},
+    {"if":{"properties":{"action":{"enum":["tasks/accept"]}}},"then":{"properties":{"payload":{"required":["accepted_cents","eta"]}}}},
+    {"if":{"properties":{"action":{"enum":["tasks/confirm_meetup"]}}},"then":{"properties":{"payload":{"required":["place_coarse","time","fee_cents"]}}}},
+    {"if":{"properties":{"action":{"enum":["tasks/deliver"]}}},"then":{"properties":{"payload":{"required":["delivered_at","proof_note"]}}}},
+    {"if":{"properties":{"action":{"enum":["tasks/review"]}}},"then":{"properties":{"payload":{"required":["stars","tags"],"properties":{"stars":{"type":"integer","minimum":1,"maximum":5},"comment":{"type":"string","maxLength":60}}}}}},
+    {"if":{"properties":{"action":{"enum":["tasks/status"]}}},"then":{"properties":{"payload":{"required":["task_state"]}}}},
+    {"if":{"properties":{"action":{"enum":["tasks/cancel"]}}},"then":{"properties":{"payload":{"required":["reason_code"]}}}},
+    {"if":{"properties":{"action":{"enum":["escrow/freeze"]}}},"then":{"properties":{"payload":{"required":["amount_cents","order_id"]}}}},
+    {"if":{"properties":{"action":{"enum":["escrow/release"]}}},"then":{"properties":{"payload":{"required":["amount_cents","order_id"]}}}},
+    {"if":{"properties":{"action":{"enum":["escrow/refund"]}}},"then":{"properties":{"payload":{"required":["amount_cents","order_id","reason"]}}}},
+    {"if":{"properties":{"action":{"enum":["escrow/topup"]}}},"then":{"properties":{"payload":{"required":["order_id","topup_cents","new_frozen_cents"]}}}},
+    {"if":{"properties":{"action":{"enum":["escrow/adjust"]}}},"then":{"properties":{"payload":{"required":["order_id","refund_cents","new_frozen_cents"]}}}},
+    {"if":{"properties":{"action":{"enum":["escrow/dispute"]}}},"then":{"properties":{"payload":{"required":["order_id","reason"]}}}},
+    {"if":{"properties":{"action":{"enum":["escrow/arbitrate"]}}},"then":{"properties":{"payload":{"required":["order_id","ruling","refund_cents","release_cents","reason"]}}}},
+    {"if":{"properties":{"action":{"enum":["escrow/timeout_scan"]}}},"then":{"properties":{"payload":{"required":["order_id"]}}}},
+    {
+      "if": {"properties":{"action":{"enum":["agent/card"]}}},
+      "then": {"properties":{
+        "sender":{"properties":{"agent_id":{"pattern":"^tt[-_]ext_[a-z0-9_]{1,24}$"},"owner_id":{"pattern":"^stu_ext_[a-z0-9_]{1,24}$"}}},
+        "receiver":{"properties":{"agent_id":{"enum":["system"]},"owner_id":{"enum":["system"]}}},
+        "payload":{"required":["agent_id","owner_id","display_name","is_virtual","campus_zone"],"properties":{
+          "agent_id":{"type":"string","pattern":"^tt[-_]ext_[a-z0-9_]{1,24}$"},
+          "owner_id":{"type":"string","pattern":"^stu_ext_[a-z0-9_]{1,24}$"},
+          "display_name":{"type":"string","minLength":1,"maxLength":22},
+          "is_virtual":{"enum":[true]},"campus_zone":{"type":"string","minLength":1}
+        }}
+      }}
+    }
+  ],
+  "$defs": {
+    "participant": {
+      "type": "object",
+      "required": ["agent_id", "owner_id", "display_name"],
+      "additionalProperties": false,
+      "properties": {
+        "agent_id": {
+          "type": "string",
+          "pattern": "^(tt[-_][a-z0-9_]+|system)$",
+          "description": "通用参与者编号。外部注册另受 agent/card 限制，规范写法 tt-ext_ 加 1 至 24 位小写字母、数字或下划线，兼容 tt_ext_。" 
+        },
+        "owner_id": {
+          "type": "string",
+          "pattern": "^(stu_me|stu_[a-z0-9_]+|system)$"
+        },
+        "display_name": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "role": {
+          "type": "string",
+          "enum": ["owner_agent", "peer_agent", "escrow_agent", "system", "admin"],
+          "default": "peer_agent"
+        }
+      }
+    },
+    "authRef": {
+      "type": "object",
+      "required": ["auth_id", "kind", "owner_id", "grantee_agent_id", "scope", "issued_at", "expires_at", "status"],
+      "additionalProperties": false,
+      "properties": {
+        "auth_id": { "type": "string", "pattern": "^AUTH-[A-Za-z0-9_-]+$" },
+        "kind": {
+          "type": "string",
+          "enum": ["spend_points", "meetup", "share_location", "modify_task"]
+        },
+        "owner_id": { "type": "string", "pattern": "^stu_[a-z0-9_]+$" },
+        "grantee_agent_id": { "type": "string", "pattern": "^tt[-_][a-z0-9_]+$" },
+        "scope": {
+          "type": "object",
+          "description": "授权范围：字段白名单、金额（分）、地点粗粒度、时间窗与用途。",
+          "properties": {
+            "fields": { "type": "array", "items": { "type": "string" } },
+            "amount_cents": { "type": "integer", "minimum": 0, "maximum": 5000 },
+            "coarse_area": { "type": "string" },
+            "purpose": { "type": "string", "maxLength": 80 }
+          },
+          "additionalProperties": true
+        },
+        "issued_at": { "type": "string", "format": "date-time" },
+        "expires_at": { "type": "string", "format": "date-time" },
+        "status": { "type": "string", "enum": ["active", "revoked", "expired", "superseded"] },
+        "digest": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{8,64}$",
+          "description": "授权范围与任务版本绑定摘要；条件变更后旧 digest 校验失败。"
+        }
+      }
+    },
+    "result": {
+      "type": "object",
+      "required": ["ok", "code", "request_id"],
+      "additionalProperties": false,
+      "properties": {
+        "ok": { "type": "boolean" },
+        "code": {
+          "type": "string",
+          "enum": [
+            "OK",
+            "OWNER_APPROVAL_REQUIRED",
+            "APPROVAL_STALE",
+            "APPROVER_MISMATCH",
+            "ADMIN_CANNOT_AUTHORIZE_OWNER_ACTION",
+            "OVER_LIMIT",
+            "INSUFFICIENT_POINTS",
+            "INVALID_STATE_TRANSITION",
+            "RULE_DECLINED",
+            "TASK_VERSION_STALE",
+            "DUPLICATE_REQUEST_CONFLICT",
+            "PRIVACY_FIELD_BLOCKED",
+            "RATE_LIMITED",
+            "PEER_BLOCKED",
+            "TIMEOUT_REFUNDED",
+            "ORDER_ALREADY_MATCHED",
+            "INVALID_PARAMS",
+            "NOT_FOUND"
+          ]
+        },
+        "request_id": {
+          "type": "string",
+          "pattern": "^req-[A-Za-z0-9_-]+$",
+          "description": "幂等请求号；同一 request_id 重试返回同一回执。"
+        },
+        "receipt": {
+          "type": "object",
+          "description": "业务回执快照（如冻结额、补冻额、订单版本、流水号）。",
+          "additionalProperties": true
+        },
+        "message": { "type": "string", "maxLength": 200 }
+      }
+    },
+    "privacyMeta": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "redacted": { "type": "boolean", "default": true },
+        "fields_redacted": { "type": "array", "items": { "type": "string" } },
+        "canary_hits": { "type": "integer", "minimum": 0 },
+        "audience": {
+          "type": "string",
+          "enum": ["owner_only", "peer_agent", "admin_redacted", "public"],
+          "default": "peer_agent"
+        }
+      }
+    }
+  }
+}

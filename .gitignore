@@ -1,0 +1,13 @@
+/data/
+/backend/data/
+*.db
+*.db-*
+*.sqlite*
+*.log
+node_modules/
+.DS_Store
+.env
+.env.*
+!.env.example
+/tests/previews/
+/tests/run-*/

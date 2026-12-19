@@ -1,0 +1,5 @@
+tests/trials.mjs 检查脱敏 SVG、用途声明、Chrome 预览和下载。前三份日记逐条对照事件，另对 24 次调价的长文测试自动高度。
+H0017 · success_food · 事件 15 · 流水 2 · 差异 0
+H0018 · renegotiated_found · 事件 16 · 流水 2 · 差异 0
+H0019 · timeout_refunded · 事件 11 · 流水 2 · 差异 0
+H0020 · custom · 事件 107 · 流水 26 · 差异 0

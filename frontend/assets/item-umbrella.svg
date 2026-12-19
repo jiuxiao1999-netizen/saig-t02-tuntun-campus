@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" role="img" stroke-linejoin="round" stroke-linecap="round">
+<title>顺路送伞</title>
+<defs>
+<radialGradient id="shade" cx="50%" cy="50%" r="50%">
+<stop offset="0" stop-color="#244578" stop-opacity=".4"/>
+<stop offset="0.5" stop-color="#335285" stop-opacity=".18"/>
+<stop offset="1" stop-color="#436497" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="edge" x2="0%" y2="100%">
+<stop offset="0" stop-color="#accfff"/>
+<stop offset="0.5" stop-color="#3672bf"/>
+<stop offset="1" stop-color="#2859a9"/>
+</linearGradient>
+<linearGradient id="blue" x2="60%" y2="75%">
+<stop offset="0" stop-color="#8fe5ff"/>
+<stop offset="0.5" stop-color="#439afa"/>
+<stop offset="1" stop-color="#2366df"/>
+</linearGradient>
+<linearGradient id="sky" x2="50%" y2="90%">
+<stop offset="0" stop-color="#ddfaff"/>
+<stop offset="0.5" stop-color="#83d2ff"/>
+<stop offset="1" stop-color="#4495eb"/>
+</linearGradient>
+<linearGradient id="grip" x2="70%" y2="70%">
+<stop offset="0" stop-color="#ffe8a7"/>
+<stop offset="0.5" stop-color="#f3a144"/>
+<stop offset="1" stop-color="#e67c22"/>
+</linearGradient>
+</defs>
+<ellipse cx="40" cy="68" rx="33" ry="8" fill="url(#shade)" />
+<g transform="rotate(22 40 39)" opacity="1">
+<path d="M40 8V61Q40 70 33 70Q26 70 26 62" fill="none" stroke="url(#edge)" stroke-width="3.6" opacity="1"/>
+<path d="M40 56V62Q40 70 33 70Q26 70 26 62" fill="none" stroke="url(#grip)" stroke-width="6" opacity="1"/>
+<path d="M39 57V63Q39 69 32 69" fill="none" stroke="#fff3a1" stroke-width="1.3" opacity="1"/>
+<path d="M6 41Q8 14 40 11Q72 13 74 41Q65 33 57 42Q40 33 23 42Q15 34 6 41" fill="url(#blue)" />
+<path d="M6 41Q15 34 23 42Q25 17 40 11Q12 13 6 41M40 11Q54 15 57 42Q66 34 74 41Q71 15 40 11" fill="url(#sky)" />
+<path d="M23 41Q26 18 40 11Q54 16 57 41M40 12V37" fill="none" stroke="#d2f6ff" stroke-width="1.5" opacity="0.8"/>
+<path d="M10 32Q15 19 26 16" fill="none" stroke="#fff" stroke-width="1.7" opacity="0.74"/>
+<rect x="37" y="5" width="6" height="8" rx="3" fill="url(#grip)" />
+<path d="M39 31l8 1v6l-8-1Z" fill="#397acc" />
+<ellipse cx="43" cy="34" rx="1.4" ry="1.4" fill="#fff" />
+</g>
+<g transform="translate(10 15) rotate(0) scale(0.52)" opacity="1">
+<path d="M0-10Q1-1 8 0Q1 1 0 10Q-1 1-8 0Q-1-1 0-10" fill="#91dafa" />
+</g>
+<g transform="translate(70 25) rotate(0) scale(0.55)" opacity="1">
+<path d="M0-10Q1-1 8 0Q1 1 0 10Q-1 1-8 0Q-1-1 0-10" fill="#5baaff" />
+</g>
+</svg>

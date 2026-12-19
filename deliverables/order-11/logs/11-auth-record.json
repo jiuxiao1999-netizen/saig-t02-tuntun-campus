@@ -1,0 +1,63 @@
+{
+  "approvals": [
+    {
+      "kind": "spend_points",
+      "status": "superseded",
+      "amount_cents": 600,
+      "task_version": 1,
+      "owner_id": "stu_me"
+    },
+    {
+      "kind": "spend_points",
+      "status": "superseded",
+      "amount_cents": 600,
+      "task_version": 2,
+      "owner_id": "stu_me"
+    },
+    {
+      "kind": "share_location",
+      "status": "superseded",
+      "amount_cents": 0,
+      "task_version": 2,
+      "owner_id": "stu_me"
+    },
+    {
+      "kind": "meetup",
+      "status": "superseded",
+      "amount_cents": 0,
+      "task_version": 2,
+      "owner_id": "stu_me"
+    },
+    {
+      "kind": "meetup",
+      "status": "superseded",
+      "amount_cents": 0,
+      "task_version": 2,
+      "owner_id": "stu_zhixia"
+    }
+  ],
+  "admin_denied": {
+    "http": 403,
+    "code": "ADMIN_CANNOT_AUTHORIZE_OWNER_ACTION"
+  },
+  "stale": [
+    {
+      "http": 409,
+      "code": "TASK_VERSION_STALE"
+    },
+    {
+      "http": 409,
+      "code": "TASK_VERSION_STALE"
+    }
+  ],
+  "receipt": {
+    "message_id": "msg-8b578ed8-918b-4fb1-9e59-129132013466",
+    "order_id": "H0001",
+    "task_id": "T-main-0001",
+    "task_version": 2,
+    "status": "ACCEPTED",
+    "order_version": 7,
+    "simulated": true,
+    "external": false
+  }
+}

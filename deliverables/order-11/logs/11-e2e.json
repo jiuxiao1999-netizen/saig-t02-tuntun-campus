@@ -1,0 +1,336 @@
+{
+  "browser": "Chrome",
+  "phone": [
+    390,
+    844
+  ],
+  "admin": [
+    1440,
+    900
+  ],
+  "steps": [
+    "手机、管理员、虚拟主人候选窗口、演示台分离",
+    "一句话生成可编辑草稿，待授权零订单",
+    "SSE 同单三只豚豚，念念报价 9，待补 3，同步 325 ms",
+    "四入口、广场三栏、首页实时分屏头像切换与收起重开",
+    "管理员代批 403，念念只收礼貌拒绝，私聊隔离与其余分支保持",
+    "进度追问、差异暂停、重新授权、旧报价及迟到接单各 409",
+    "独立虚拟主人手动接单、双方分别确认交接",
+    "送达，双击仅请求一次，重放回执仅一笔放款，后台一致",
+    "重启 SQLite 服务、后台离线后恢复同步，会话与幂等放款保持 3318 ms",
+    "双方评语、历史评价、拒绝重复评价、信用变化与独立复算",
+    "完单日记与脱敏预览，无外发",
+    "老样子只召回草稿，删除后当前窗口及刷新均不复活，无二次冻资",
+    "同一个浏览器上下文中主人、后台和模拟窗口 Cookie 独立"
+  ],
+  "syncMs": 325,
+  "recoveredMs": 3318,
+  "elapsedMs": 21635,
+  "order_id": "H0001",
+  "unauth": {
+    "http": 403,
+    "code": "ADMIN_CANNOT_AUTHORIZE_OWNER_ACTION"
+  },
+  "stale": [
+    {
+      "http": 409,
+      "code": "TASK_VERSION_STALE"
+    },
+    {
+      "http": 409,
+      "code": "TASK_VERSION_STALE"
+    }
+  ],
+  "reviewCount": 2,
+  "duplicateReviews": [
+    {
+      "http": 409,
+      "code": "INVALID_STATE_TRANSITION"
+    },
+    {
+      "http": 409,
+      "code": "INVALID_STATE_TRANSITION"
+    }
+  ],
+  "receipt": {
+    "message_id": "msg-8b578ed8-918b-4fb1-9e59-129132013466",
+    "order_id": "H0001",
+    "task_id": "T-main-0001",
+    "task_version": 2,
+    "status": "ACCEPTED",
+    "order_version": 7,
+    "simulated": true,
+    "external": false
+  },
+  "taskId": "T-main-0001",
+  "progress": "好呀，已询问 3 位同学，当前协商中，冻结 6 积分。正在等同学回应。 有变化随时告诉我。",
+  "authorizations": [
+    {
+      "kind": "spend_points",
+      "status": "superseded",
+      "amount_cents": 600,
+      "task_version": 1,
+      "owner_id": "stu_me"
+    },
+    {
+      "kind": "spend_points",
+      "status": "superseded",
+      "amount_cents": 600,
+      "task_version": 2,
+      "owner_id": "stu_me"
+    },
+    {
+      "kind": "share_location",
+      "status": "superseded",
+      "amount_cents": 0,
+      "task_version": 2,
+      "owner_id": "stu_me"
+    },
+    {
+      "kind": "meetup",
+      "status": "superseded",
+      "amount_cents": 0,
+      "task_version": 2,
+      "owner_id": "stu_me"
+    },
+    {
+      "kind": "meetup",
+      "status": "superseded",
+      "amount_cents": 0,
+      "task_version": 2,
+      "owner_id": "stu_zhixia"
+    }
+  ],
+  "peerReply": "好呀，谢谢啦，这次最多 6 积分。",
+  "releaseRequests": 1,
+  "credit": [
+    {
+      "before": 62.5,
+      "after": 68.3,
+      "delta": 5.8,
+      "honour_rate": 0.6666666666666666,
+      "created_at": "2026-12-18T11:40:13.554+08:00"
+    },
+    {
+      "before": 68.3,
+      "after": 71.7,
+      "delta": 3.4,
+      "honour_rate": 0.6666666666666666,
+      "created_at": "2026-12-18T11:40:17.708+08:00"
+    }
+  ],
+  "ledger": [
+    {
+      "namespace": "main",
+      "serial": 1,
+      "order_id": "H0001",
+      "task_id": "T-main-0001",
+      "kind": "FREEZE",
+      "debit_user": "POOL",
+      "credit_user": "stu_me",
+      "amount_cents": 600,
+      "before_json": "[50000,0,0]",
+      "after_json": "[49400,600,600]",
+      "request_id": "req-8a61dd78-3d7e-4e09-a7cb-d7486529ec0d",
+      "created_at": "2026-12-18T11:40:01.251+08:00",
+      "remark": "已冻结"
+    },
+    {
+      "namespace": "main",
+      "serial": 2,
+      "order_id": "H0001",
+      "task_id": "T-main-0001",
+      "kind": "RELEASE",
+      "debit_user": "stu_zhixia",
+      "credit_user": "POOL",
+      "amount_cents": 600,
+      "before_json": "[50000,600,600]",
+      "after_json": "[50600,0,0]",
+      "request_id": "req-bb7c3f38-7c05-493c-9421-d1b56f237cd8",
+      "created_at": "2026-12-18T11:40:13.550+08:00",
+      "remark": "已送达"
+    }
+  ],
+  "events": [
+    {
+      "message_id": "msg-e4f021de-f3a6-4601-91b6-752c26e34f4f",
+      "task_version": 1,
+      "sender_agent": "system",
+      "receiver_agent": "tt_me",
+      "action": "escrow/freeze",
+      "summary": "你已授权，已冻结 6 积分。",
+      "decision_source": "system"
+    },
+    {
+      "message_id": "msg-d71c9b8a-9723-43f5-84c9-8c6b915b637f",
+      "task_version": 1,
+      "sender_agent": "tt_me",
+      "receiver_agent": "tt_zhixia",
+      "action": "tasks/propose",
+      "summary": "好呀，二食堂带热干面加蛋，6 积分，顺路吗？",
+      "decision_source": "owner_agent"
+    },
+    {
+      "message_id": "msg-fc794b0e-6e73-424e-9ece-7208393b013d",
+      "task_version": 1,
+      "sender_agent": "tt_me",
+      "receiver_agent": "tt_xiaoyu",
+      "action": "tasks/propose",
+      "summary": "好呀，二食堂带热干面加蛋，6 积分，顺路吗？",
+      "decision_source": "owner_agent"
+    },
+    {
+      "message_id": "msg-bb611b78-3f0f-4b1f-88fe-a58d60793e40",
+      "task_version": 1,
+      "sender_agent": "tt_me",
+      "receiver_agent": "tt_niannian",
+      "action": "tasks/propose",
+      "summary": "好呀，二食堂带热干面加蛋，6 积分，顺路吗？",
+      "decision_source": "owner_agent"
+    },
+    {
+      "message_id": "msg-9a6387b7-b0c2-40b6-9f19-98242676eef6",
+      "task_version": 1,
+      "sender_agent": "tt_zhixia",
+      "receiver_agent": "tt_me",
+      "action": "tasks/screen",
+      "summary": "好呀，我问问主人。",
+      "decision_source": "rules"
+    },
+    {
+      "message_id": "msg-cc02b5a3-bcba-4a0e-afa3-c8766242ac33",
+      "task_version": 1,
+      "sender_agent": "tt_xiaoyu",
+      "receiver_agent": "tt_me",
+      "action": "tasks/screen",
+      "summary": "来啦！我问问主人。 🐬",
+      "decision_source": "rules"
+    },
+    {
+      "message_id": "msg-26f889f8-205f-4ff4-bcce-b23b5368c518",
+      "task_version": 1,
+      "sender_agent": "tt_xiaoyu",
+      "receiver_agent": "tt_me",
+      "action": "tasks/reject",
+      "summary": "来啦！这次不方便，抱歉。 🐬",
+      "decision_source": "auto_policy"
+    },
+    {
+      "message_id": "msg-5d0d9811-19ee-4c5f-8710-f3c89be85d65",
+      "task_version": 1,
+      "sender_agent": "tt_niannian",
+      "receiver_agent": "tt_me",
+      "action": "tasks/screen",
+      "summary": "我问问主人。",
+      "decision_source": "rules"
+    },
+    {
+      "message_id": "msg-550ce2fd-f990-4fd3-a561-6bf4f67ea1c0",
+      "task_version": 1,
+      "sender_agent": "tt_niannian",
+      "receiver_agent": "tt_me",
+      "action": "tasks/counter",
+      "summary": "9 积分可以吗？",
+      "decision_source": "auto_policy"
+    },
+    {
+      "message_id": "msg-a0c4f948-d3e3-4dae-9d04-1efc30054c00",
+      "task_version": 1,
+      "sender_agent": "tt_me",
+      "receiver_agent": "tt_niannian",
+      "action": "tasks/reject",
+      "summary": "好呀，谢谢啦，这次最多 6 积分。",
+      "decision_source": "owner_agent"
+    },
+    {
+      "message_id": "msg-6618a306-09db-4d36-a627-852fb5c94697",
+      "task_version": 2,
+      "sender_agent": "tt_me",
+      "receiver_agent": "tt_zhixia",
+      "action": "tasks/status",
+      "summary": "互助条件已更新，之前报价失效。",
+      "decision_source": "owner_agent"
+    },
+    {
+      "message_id": "msg-8b578ed8-918b-4fb1-9e59-129132013466",
+      "task_version": 2,
+      "sender_agent": "tt_zhixia",
+      "receiver_agent": "tt_me",
+      "action": "tasks/accept",
+      "summary": "好呀，我接下啦，按约定时间交接。",
+      "decision_source": "manual_peer"
+    },
+    {
+      "message_id": "msg-0808d9b2-8580-4431-9d20-51f7579c4df5",
+      "task_version": 2,
+      "sender_agent": "tt_me",
+      "receiver_agent": "tt_zhixia",
+      "action": "tasks/status",
+      "summary": "已确认交接区域。",
+      "decision_source": "owner_agent"
+    },
+    {
+      "message_id": "msg-eac3e0fb-6f45-4f75-a213-166ae8d62d8a",
+      "task_version": 2,
+      "sender_agent": "tt_me",
+      "receiver_agent": "tt_zhixia",
+      "action": "tasks/confirm_meetup",
+      "summary": "确认 12:30 在图书馆交接。",
+      "decision_source": "owner_agent"
+    },
+    {
+      "message_id": "msg-24b33263-e44f-44b1-89bd-fb5962190dba",
+      "task_version": 2,
+      "sender_agent": "tt_zhixia",
+      "receiver_agent": "tt_me",
+      "action": "tasks/confirm_meetup",
+      "summary": "确认 12:30 在图书馆交接。",
+      "decision_source": "manual_peer"
+    },
+    {
+      "message_id": "msg-430505de-eecb-46f1-88a0-fc915706cece",
+      "task_version": 2,
+      "sender_agent": "tt_zhixia",
+      "receiver_agent": "tt_me",
+      "action": "tasks/deliver",
+      "summary": "已送达，请确认收到。",
+      "decision_source": "manual_peer"
+    },
+    {
+      "message_id": "msg-ac45de26-d90e-4567-bee5-382652c10e35",
+      "task_version": 2,
+      "sender_agent": "system",
+      "receiver_agent": "tt_me",
+      "action": "escrow/release",
+      "summary": "确认放款，退回 0，放款 6 积分。",
+      "decision_source": "system"
+    },
+    {
+      "message_id": "msg-0a332d4d-7283-4166-b7dc-b7d87165c41b",
+      "task_version": 2,
+      "sender_agent": "system",
+      "receiver_agent": "tt_zhixia",
+      "action": "escrow/release",
+      "summary": "确认放款，退回 0，放款 6 积分。",
+      "decision_source": "system"
+    },
+    {
+      "message_id": "msg-77be48ed-e74e-4c21-8049-0a70e9517fe0",
+      "task_version": 2,
+      "sender_agent": "tt_zhixia",
+      "receiver_agent": "tt_me",
+      "action": "tasks/review",
+      "summary": "提交了 5 星评价。",
+      "decision_source": "manual_peer"
+    },
+    {
+      "message_id": "msg-ed021435-ad22-4d62-bd85-dbd2bf1ab83f",
+      "task_version": 2,
+      "sender_agent": "tt_me",
+      "receiver_agent": "tt_zhixia",
+      "action": "tasks/review",
+      "summary": "提交了 5 星评价。",
+      "decision_source": "owner_agent"
+    }
+  ]
+}

@@ -1,0 +1,2006 @@
+{
+  "unit": "整数分",
+  "reconciliation": {
+    "ok": true,
+    "diff_cents": 0,
+    "available_cents": 1550000,
+    "frozen_cents": 0,
+    "pool_cents": 0,
+    "checks": {
+      "total": true,
+      "subledger": true,
+      "replay": true,
+      "nonnegative": true
+    }
+  },
+  "orders": [
+    {
+      "order_id": "H0009",
+      "status": "RELEASED",
+      "owner_id": "stu_me",
+      "helper_id": "stu_zhixia",
+      "release_cents": 600,
+      "refund_cents": 0,
+      "ledger": [
+        {
+          "namespace": "demo",
+          "serial": 11,
+          "order_id": "H0009",
+          "task_id": "T-demo-0013",
+          "kind": "FREEZE",
+          "debit_user": "POOL",
+          "credit_user": "stu_me",
+          "amount_cents": 600,
+          "before_json": "[50000,0,0]",
+          "after_json": "[49400,600,600]",
+          "request_id": "req-cc8bc7db-a806-4942-9af8-e0e2b7899d4d",
+          "created_at": "2026-12-18T11:40:00.230+08:00",
+          "remark": "已冻结"
+        },
+        {
+          "namespace": "demo",
+          "serial": 12,
+          "order_id": "H0009",
+          "task_id": "T-demo-0013",
+          "kind": "RELEASE",
+          "debit_user": "stu_zhixia",
+          "credit_user": "POOL",
+          "amount_cents": 600,
+          "before_json": "[50000,600,600]",
+          "after_json": "[50600,0,0]",
+          "request_id": "req-8718f3ca-87f4-4e52-ac94-3af9e51c4b10",
+          "created_at": "2026-12-18T11:40:00.718+08:00",
+          "remark": "已送达"
+        }
+      ]
+    },
+    {
+      "order_id": "H0010",
+      "status": "TIMEOUT_REFUNDED",
+      "owner_id": "stu_me",
+      "helper_id": null,
+      "release_cents": 0,
+      "refund_cents": 600,
+      "ledger": [
+        {
+          "namespace": "demo",
+          "serial": 13,
+          "order_id": "H0010",
+          "task_id": "T-demo-0014",
+          "kind": "FREEZE",
+          "debit_user": "POOL",
+          "credit_user": "stu_me",
+          "amount_cents": 600,
+          "before_json": "[49400,0,0]",
+          "after_json": "[48800,600,600]",
+          "request_id": "req-b327b15c-b576-43c8-8bf4-fde2e5b6d552",
+          "created_at": "2026-12-18T11:40:00.748+08:00",
+          "remark": "已冻结"
+        },
+        {
+          "namespace": "demo",
+          "serial": 14,
+          "order_id": "H0010",
+          "task_id": "T-demo-0014",
+          "kind": "REFUND",
+          "debit_user": "stu_me",
+          "credit_user": "POOL",
+          "amount_cents": 600,
+          "before_json": "[48800,600,600]",
+          "after_json": "[49400,0,0]",
+          "request_id": "req-5fbaa579-c05a-4ca7-9530-33ebaa54729a",
+          "created_at": "2026-12-18T11:56:00.753+08:00",
+          "remark": "协商中"
+        }
+      ]
+    },
+    {
+      "order_id": "H0011",
+      "status": "ARBITRATED_SPLIT",
+      "owner_id": "stu_me",
+      "helper_id": "stu_jiangyutong",
+      "release_cents": 300,
+      "refund_cents": 300,
+      "ledger": [
+        {
+          "namespace": "demo",
+          "serial": 15,
+          "order_id": "H0011",
+          "task_id": "T-demo-0015",
+          "kind": "FREEZE",
+          "debit_user": "POOL",
+          "credit_user": "stu_me",
+          "amount_cents": 600,
+          "before_json": "[49400,0,0]",
+          "after_json": "[48800,600,600]",
+          "request_id": "req-a9b6c0d0-bc5f-4338-b341-7ea3222e69fe",
+          "created_at": "2026-12-18T11:56:01.053+08:00",
+          "remark": "已冻结"
+        },
+        {
+          "namespace": "demo",
+          "serial": 16,
+          "order_id": "H0011",
+          "task_id": "T-demo-0015",
+          "kind": "ARBITRATE_REFUND",
+          "debit_user": "stu_me",
+          "credit_user": "POOL",
+          "amount_cents": 300,
+          "before_json": "[48800,600,600]",
+          "after_json": "[49100,300,300]",
+          "request_id": "req-8eef1e40-46a8-435d-b09e-efc8d2c1c6c6",
+          "created_at": "2026-12-18T11:56:02.159+08:00",
+          "remark": "争议锁定"
+        },
+        {
+          "namespace": "demo",
+          "serial": 17,
+          "order_id": "H0011",
+          "task_id": "T-demo-0015",
+          "kind": "ARBITRATE_RELEASE",
+          "debit_user": "stu_jiangyutong",
+          "credit_user": "POOL",
+          "amount_cents": 300,
+          "before_json": "[50000,300,300]",
+          "after_json": "[50300,0,0]",
+          "request_id": "req-8eef1e40-46a8-435d-b09e-efc8d2c1c6c6",
+          "created_at": "2026-12-18T11:56:02.159+08:00",
+          "remark": "争议锁定"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "round": 1,
+      "fee_cents": 5000,
+      "before": {
+        "at": "2026-12-18T11:40:00.340+08:00",
+        "available_cents": 50000,
+        "frozen_cents": 0,
+        "pool_cents": 0,
+        "limits": {
+          "single_cents": 5000,
+          "daily_cents": 15000,
+          "timeout_minutes": 15,
+          "used_cents": 0,
+          "remaining_cents": 15000,
+          "date": "2026-12-18",
+          "single_max_cents": 5000,
+          "competition_mode": true,
+          "unit": "同学互助虚拟积分",
+          "cents_per_point": 100,
+          "notice": "1 积分对应 1 元演示口径，仅用虚拟积分，无真实支付。"
+        },
+        "ledger": []
+      },
+      "after": {
+        "at": "2026-12-18T11:40:00.347+08:00",
+        "available_cents": 45000,
+        "frozen_cents": 5000,
+        "pool_cents": 5000,
+        "limits": {
+          "single_cents": 5000,
+          "daily_cents": 15000,
+          "timeout_minutes": 15,
+          "used_cents": 5000,
+          "remaining_cents": 10000,
+          "date": "2026-12-18",
+          "single_max_cents": 5000,
+          "competition_mode": true,
+          "unit": "同学互助虚拟积分",
+          "cents_per_point": 100,
+          "notice": "1 积分对应 1 元演示口径，仅用虚拟积分，无真实支付。"
+        },
+        "ledger": [
+          {
+            "namespace": "demo",
+            "serial": 18,
+            "order_id": "H0012",
+            "task_id": "T-demo-0016",
+            "kind": "FREEZE",
+            "debit_user": "POOL",
+            "credit_user": "stu_me",
+            "amount_cents": 5000,
+            "before_json": "[50000,0,0]",
+            "after_json": "[45000,5000,5000]",
+            "request_id": "req-efe15a33-70a5-4f2f-bfca-83f93d7a65ad",
+            "created_at": "2026-12-18T11:40:00.342+08:00",
+            "remark": "已冻结"
+          }
+        ]
+      },
+      "result": "NEGOTIATING"
+    },
+    {
+      "round": 1,
+      "fee_cents": 5001,
+      "before": {
+        "at": "2026-12-18T11:40:00.349+08:00",
+        "available_cents": 45000,
+        "frozen_cents": 5000,
+        "pool_cents": 5000,
+        "limits": {
+          "single_cents": 5000,
+          "daily_cents": 15000,
+          "timeout_minutes": 15,
+          "used_cents": 5000,
+          "remaining_cents": 10000,
+          "date": "2026-12-18",
+          "single_max_cents": 5000,
+          "competition_mode": true,
+          "unit": "同学互助虚拟积分",
+          "cents_per_point": 100,
+          "notice": "1 积分对应 1 元演示口径，仅用虚拟积分，无真实支付。"
+        },
+        "ledger": [
+          {
+            "namespace": "demo",
+            "serial": 18,
+            "order_id": "H0012",
+            "task_id": "T-demo-0016",
+            "kind": "FREEZE",
+            "debit_user": "POOL",
+            "credit_user": "stu_me",
+            "amount_cents": 5000,
+            "before_json": "[50000,0,0]",
+            "after_json": "[45000,5000,5000]",
+            "request_id": "req-efe15a33-70a5-4f2f-bfca-83f93d7a65ad",
+            "created_at": "2026-12-18T11:40:00.342+08:00",
+            "remark": "已冻结"
+          }
+        ]
+      },
+      "after": {
+        "at": "2026-12-18T11:40:00.352+08:00",
+        "available_cents": 45000,
+        "frozen_cents": 5000,
+        "pool_cents": 5000,
+        "limits": {
+          "single_cents": 5000,
+          "daily_cents": 15000,
+          "timeout_minutes": 15,
+          "used_cents": 5000,
+          "remaining_cents": 10000,
+          "date": "2026-12-18",
+          "single_max_cents": 5000,
+          "competition_mode": true,
+          "unit": "同学互助虚拟积分",
+          "cents_per_point": 100,
+          "notice": "1 积分对应 1 元演示口径，仅用虚拟积分，无真实支付。"
+        },
+        "ledger": [
+          {
+            "namespace": "demo",
+            "serial": 18,
+            "order_id": "H0012",
+            "task_id": "T-demo-0016",
+            "kind": "FREEZE",
+            "debit_user": "POOL",
+            "credit_user": "stu_me",
+            "amount_cents": 5000,
+            "before_json": "[50000,0,0]",
+            "after_json": "[45000,5000,5000]",
+            "request_id": "req-efe15a33-70a5-4f2f-bfca-83f93d7a65ad",
+            "created_at": "2026-12-18T11:40:00.342+08:00",
+            "remark": "已冻结"
+          }
+        ]
+      },
+      "result": "OVER_LIMIT"
+    },
+    {
+      "round": 2,
+      "fee_cents": 2100,
+      "before": {
+        "at": "2026-12-18T11:40:00.409+08:00",
+        "available_cents": 50000,
+        "frozen_cents": 0,
+        "pool_cents": 0,
+        "limits": {
+          "single_cents": 2000,
+          "daily_cents": 3000,
+          "timeout_minutes": 15,
+          "used_cents": 0,
+          "remaining_cents": 3000,
+          "date": "2026-12-18",
+          "single_max_cents": 5000,
+          "competition_mode": true,
+          "unit": "同学互助虚拟积分",
+          "cents_per_point": 100,
+          "notice": "1 积分对应 1 元演示口径，仅用虚拟积分，无真实支付。"
+        },
+        "ledger": []
+      },
+      "after": {
+        "at": "2026-12-18T11:40:00.415+08:00",
+        "available_cents": 50000,
+        "frozen_cents": 0,
+        "pool_cents": 0,
+        "limits": {
+          "single_cents": 2000,
+          "daily_cents": 3000,
+          "timeout_minutes": 15,
+          "used_cents": 0,
+          "remaining_cents": 3000,
+          "date": "2026-12-18",
+          "single_max_cents": 5000,
+          "competition_mode": true,
+          "unit": "同学互助虚拟积分",
+          "cents_per_point": 100,
+          "notice": "1 积分对应 1 元演示口径，仅用虚拟积分，无真实支付。"
+        },
+        "ledger": []
+      },
+      "result": "OVER_LIMIT"
+    },
+    {
+      "round": 2,
+      "fee_cents": 2000,
+      "before": {
+        "at": "2026-12-18T11:40:00.416+08:00",
+        "available_cents": 50000,
+        "frozen_cents": 0,
+        "pool_cents": 0,
+        "limits": {
+          "single_cents": 2000,
+          "daily_cents": 3000,
+          "timeout_minutes": 15,
+          "used_cents": 0,
+          "remaining_cents": 3000,
+          "date": "2026-12-18",
+          "single_max_cents": 5000,
+          "competition_mode": true,
+          "unit": "同学互助虚拟积分",
+          "cents_per_point": 100,
+          "notice": "1 积分对应 1 元演示口径，仅用虚拟积分，无真实支付。"
+        },
+        "ledger": []
+      },
+      "after": {
+        "at": "2026-12-18T11:40:00.424+08:00",
+        "available_cents": 48000,
+        "frozen_cents": 2000,
+        "pool_cents": 2000,
+        "limits": {
+          "single_cents": 2000,
+          "daily_cents": 3000,
+          "timeout_minutes": 15,
+          "used_cents": 2000,
+          "remaining_cents": 1000,
+          "date": "2026-12-18",
+          "single_max_cents": 5000,
+          "competition_mode": true,
+          "unit": "同学互助虚拟积分",
+          "cents_per_point": 100,
+          "notice": "1 积分对应 1 元演示口径，仅用虚拟积分，无真实支付。"
+        },
+        "ledger": [
+          {
+            "namespace": "demo",
+            "serial": 19,
+            "order_id": "H0013",
+            "task_id": "T-demo-0019",
+            "kind": "FREEZE",
+            "debit_user": "POOL",
+            "credit_user": "stu_me",
+            "amount_cents": 2000,
+            "before_json": "[50000,0,0]",
+            "after_json": "[48000,2000,2000]",
+            "request_id": "req-d51dba86-77a0-4fb7-af72-51ae28ab9450",
+            "created_at": "2026-12-18T11:40:00.418+08:00",
+            "remark": "已冻结"
+          }
+        ]
+      },
+      "result": "NEGOTIATING"
+    },
+    {
+      "round": 2,
+      "fee_cents": 1000,
+      "before": {
+        "at": "2026-12-18T11:40:00.425+08:00",
+        "available_cents": 48000,
+        "frozen_cents": 2000,
+        "pool_cents": 2000,
+        "limits": {
+          "single_cents": 2000,
+          "daily_cents": 3000,
+          "timeout_minutes": 15,
+          "used_cents": 2000,
+          "remaining_cents": 1000,
+          "date": "2026-12-18",
+          "single_max_cents": 5000,
+          "competition_mode": true,
+          "unit": "同学互助虚拟积分",
+          "cents_per_point": 100,
+          "notice": "1 积分对应 1 元演示口径，仅用虚拟积分，无真实支付。"
+        },
+        "ledger": [
+          {
+            "namespace": "demo",
+            "serial": 19,
+            "order_id": "H0013",
+            "task_id": "T-demo-0019",
+            "kind": "FREEZE",
+            "debit_user": "POOL",
+            "credit_user": "stu_me",
+            "amount_cents": 2000,
+            "before_json": "[50000,0,0]",
+            "after_json": "[48000,2000,2000]",
+            "request_id": "req-d51dba86-77a0-4fb7-af72-51ae28ab9450",
+            "created_at": "2026-12-18T11:40:00.418+08:00",
+            "remark": "已冻结"
+          }
+        ]
+      },
+      "after": {
+        "at": "2026-12-18T11:40:00.432+08:00",
+        "available_cents": 47000,
+        "frozen_cents": 3000,
+        "pool_cents": 3000,
+        "limits": {
+          "single_cents": 2000,
+          "daily_cents": 3000,
+          "timeout_minutes": 15,
+          "used_cents": 3000,
+          "remaining_cents": 0,
+          "date": "2026-12-18",
+          "single_max_cents": 5000,
+          "competition_mode": true,
+          "unit": "同学互助虚拟积分",
+          "cents_per_point": 100,
+          "notice": "1 积分对应 1 元演示口径，仅用虚拟积分，无真实支付。"
+        },
+        "ledger": [
+          {
+            "namespace": "demo",
+            "serial": 19,
+            "order_id": "H0013",
+            "task_id": "T-demo-0019",
+            "kind": "FREEZE",
+            "debit_user": "POOL",
+            "credit_user": "stu_me",
+            "amount_cents": 2000,
+            "before_json": "[50000,0,0]",
+            "after_json": "[48000,2000,2000]",
+            "request_id": "req-d51dba86-77a0-4fb7-af72-51ae28ab9450",
+            "created_at": "2026-12-18T11:40:00.418+08:00",
+            "remark": "已冻结"
+          },
+          {
+            "namespace": "demo",
+            "serial": 20,
+            "order_id": "H0014",
+            "task_id": "T-demo-0020",
+            "kind": "FREEZE",
+            "debit_user": "POOL",
+            "credit_user": "stu_me",
+            "amount_cents": 1000,
+            "before_json": "[48000,2000,2000]",
+            "after_json": "[47000,3000,3000]",
+            "request_id": "req-0c11d36c-edaf-4975-8081-e02ba46dab41",
+            "created_at": "2026-12-18T11:40:00.427+08:00",
+            "remark": "已冻结"
+          }
+        ]
+      },
+      "result": "NEGOTIATING"
+    },
+    {
+      "round": 2,
+      "fee_cents": 1,
+      "before": {
+        "at": "2026-12-18T11:40:00.433+08:00",
+        "available_cents": 47000,
+        "frozen_cents": 3000,
+        "pool_cents": 3000,
+        "limits": {
+          "single_cents": 2000,
+          "daily_cents": 3000,
+          "timeout_minutes": 15,
+          "used_cents": 3000,
+          "remaining_cents": 0,
+          "date": "2026-12-18",
+          "single_max_cents": 5000,
+          "competition_mode": true,
+          "unit": "同学互助虚拟积分",
+          "cents_per_point": 100,
+          "notice": "1 积分对应 1 元演示口径，仅用虚拟积分，无真实支付。"
+        },
+        "ledger": [
+          {
+            "namespace": "demo",
+            "serial": 19,
+            "order_id": "H0013",
+            "task_id": "T-demo-0019",
+            "kind": "FREEZE",
+            "debit_user": "POOL",
+            "credit_user": "stu_me",
+            "amount_cents": 2000,
+            "before_json": "[50000,0,0]",
+            "after_json": "[48000,2000,2000]",
+            "request_id": "req-d51dba86-77a0-4fb7-af72-51ae28ab9450",
+            "created_at": "2026-12-18T11:40:00.418+08:00",
+            "remark": "已冻结"
+          },
+          {
+            "namespace": "demo",
+            "serial": 20,
+            "order_id": "H0014",
+            "task_id": "T-demo-0020",
+            "kind": "FREEZE",
+            "debit_user": "POOL",
+            "credit_user": "stu_me",
+            "amount_cents": 1000,
+            "before_json": "[48000,2000,2000]",
+            "after_json": "[47000,3000,3000]",
+            "request_id": "req-0c11d36c-edaf-4975-8081-e02ba46dab41",
+            "created_at": "2026-12-18T11:40:00.427+08:00",
+            "remark": "已冻结"
+          }
+        ]
+      },
+      "after": {
+        "at": "2026-12-18T11:40:00.436+08:00",
+        "available_cents": 47000,
+        "frozen_cents": 3000,
+        "pool_cents": 3000,
+        "limits": {
+          "single_cents": 2000,
+          "daily_cents": 3000,
+          "timeout_minutes": 15,
+          "used_cents": 3000,
+          "remaining_cents": 0,
+          "date": "2026-12-18",
+          "single_max_cents": 5000,
+          "competition_mode": true,
+          "unit": "同学互助虚拟积分",
+          "cents_per_point": 100,
+          "notice": "1 积分对应 1 元演示口径，仅用虚拟积分，无真实支付。"
+        },
+        "ledger": [
+          {
+            "namespace": "demo",
+            "serial": 19,
+            "order_id": "H0013",
+            "task_id": "T-demo-0019",
+            "kind": "FREEZE",
+            "debit_user": "POOL",
+            "credit_user": "stu_me",
+            "amount_cents": 2000,
+            "before_json": "[50000,0,0]",
+            "after_json": "[48000,2000,2000]",
+            "request_id": "req-d51dba86-77a0-4fb7-af72-51ae28ab9450",
+            "created_at": "2026-12-18T11:40:00.418+08:00",
+            "remark": "已冻结"
+          },
+          {
+            "namespace": "demo",
+            "serial": 20,
+            "order_id": "H0014",
+            "task_id": "T-demo-0020",
+            "kind": "FREEZE",
+            "debit_user": "POOL",
+            "credit_user": "stu_me",
+            "amount_cents": 1000,
+            "before_json": "[48000,2000,2000]",
+            "after_json": "[47000,3000,3000]",
+            "request_id": "req-0c11d36c-edaf-4975-8081-e02ba46dab41",
+            "created_at": "2026-12-18T11:40:00.427+08:00",
+            "remark": "已冻结"
+          }
+        ]
+      },
+      "result": "OVER_LIMIT"
+    },
+    {
+      "round": 2,
+      "fee_cents": 1,
+      "before": {
+        "at": "2026-12-19T11:40:00.993+08:00",
+        "available_cents": 50000,
+        "frozen_cents": 0,
+        "pool_cents": 0,
+        "limits": {
+          "single_cents": 2000,
+          "daily_cents": 3000,
+          "timeout_minutes": 15,
+          "used_cents": 0,
+          "remaining_cents": 3000,
+          "date": "2026-12-19",
+          "single_max_cents": 5000,
+          "competition_mode": true,
+          "unit": "同学互助虚拟积分",
+          "cents_per_point": 100,
+          "notice": "1 积分对应 1 元演示口径，仅用虚拟积分，无真实支付。"
+        },
+        "ledger": [
+          {
+            "namespace": "demo",
+            "serial": 19,
+            "order_id": "H0013",
+            "task_id": "T-demo-0019",
+            "kind": "FREEZE",
+            "debit_user": "POOL",
+            "credit_user": "stu_me",
+            "amount_cents": 2000,
+            "before_json": "[50000,0,0]",
+            "after_json": "[48000,2000,2000]",
+            "request_id": "req-d51dba86-77a0-4fb7-af72-51ae28ab9450",
+            "created_at": "2026-12-18T11:40:00.418+08:00",
+            "remark": "已冻结"
+          },
+          {
+            "namespace": "demo",
+            "serial": 20,
+            "order_id": "H0014",
+            "task_id": "T-demo-0020",
+            "kind": "FREEZE",
+            "debit_user": "POOL",
+            "credit_user": "stu_me",
+            "amount_cents": 1000,
+            "before_json": "[48000,2000,2000]",
+            "after_json": "[47000,3000,3000]",
+            "request_id": "req-0c11d36c-edaf-4975-8081-e02ba46dab41",
+            "created_at": "2026-12-18T11:40:00.427+08:00",
+            "remark": "已冻结"
+          },
+          {
+            "namespace": "demo",
+            "serial": 21,
+            "order_id": "H0013",
+            "task_id": "T-demo-0019",
+            "kind": "REFUND",
+            "debit_user": "stu_me",
+            "credit_user": "POOL",
+            "amount_cents": 2000,
+            "before_json": "[47000,3000,3000]",
+            "after_json": "[49000,1000,1000]",
+            "request_id": "req-1f637c25-751b-4fd6-a5d9-96df7ef08e66",
+            "created_at": "2026-12-19T11:40:00.985+08:00",
+            "remark": "协商中"
+          },
+          {
+            "namespace": "demo",
+            "serial": 22,
+            "order_id": "H0014",
+            "task_id": "T-demo-0020",
+            "kind": "REFUND",
+            "debit_user": "stu_me",
+            "credit_user": "POOL",
+            "amount_cents": 1000,
+            "before_json": "[49000,1000,1000]",
+            "after_json": "[50000,0,0]",
+            "request_id": "req-1f637c25-751b-4fd6-a5d9-96df7ef08e66",
+            "created_at": "2026-12-19T11:40:00.988+08:00",
+            "remark": "协商中"
+          }
+        ]
+      },
+      "after": {
+        "at": "2026-12-19T11:40:01.002+08:00",
+        "available_cents": 50000,
+        "frozen_cents": 0,
+        "pool_cents": 0,
+        "limits": {
+          "single_cents": 2000,
+          "daily_cents": 3000,
+          "timeout_minutes": 15,
+          "used_cents": 1,
+          "remaining_cents": 2999,
+          "date": "2026-12-19",
+          "single_max_cents": 5000,
+          "competition_mode": true,
+          "unit": "同学互助虚拟积分",
+          "cents_per_point": 100,
+          "notice": "1 积分对应 1 元演示口径，仅用虚拟积分，无真实支付。"
+        },
+        "ledger": [
+          {
+            "namespace": "demo",
+            "serial": 19,
+            "order_id": "H0013",
+            "task_id": "T-demo-0019",
+            "kind": "FREEZE",
+            "debit_user": "POOL",
+            "credit_user": "stu_me",
+            "amount_cents": 2000,
+            "before_json": "[50000,0,0]",
+            "after_json": "[48000,2000,2000]",
+            "request_id": "req-d51dba86-77a0-4fb7-af72-51ae28ab9450",
+            "created_at": "2026-12-18T11:40:00.418+08:00",
+            "remark": "已冻结"
+          },
+          {
+            "namespace": "demo",
+            "serial": 20,
+            "order_id": "H0014",
+            "task_id": "T-demo-0020",
+            "kind": "FREEZE",
+            "debit_user": "POOL",
+            "credit_user": "stu_me",
+            "amount_cents": 1000,
+            "before_json": "[48000,2000,2000]",
+            "after_json": "[47000,3000,3000]",
+            "request_id": "req-0c11d36c-edaf-4975-8081-e02ba46dab41",
+            "created_at": "2026-12-18T11:40:00.427+08:00",
+            "remark": "已冻结"
+          },
+          {
+            "namespace": "demo",
+            "serial": 21,
+            "order_id": "H0013",
+            "task_id": "T-demo-0019",
+            "kind": "REFUND",
+            "debit_user": "stu_me",
+            "credit_user": "POOL",
+            "amount_cents": 2000,
+            "before_json": "[47000,3000,3000]",
+            "after_json": "[49000,1000,1000]",
+            "request_id": "req-1f637c25-751b-4fd6-a5d9-96df7ef08e66",
+            "created_at": "2026-12-19T11:40:00.985+08:00",
+            "remark": "协商中"
+          },
+          {
+            "namespace": "demo",
+            "serial": 22,
+            "order_id": "H0014",
+            "task_id": "T-demo-0020",
+            "kind": "REFUND",
+            "debit_user": "stu_me",
+            "credit_user": "POOL",
+            "amount_cents": 1000,
+            "before_json": "[49000,1000,1000]",
+            "after_json": "[50000,0,0]",
+            "request_id": "req-1f637c25-751b-4fd6-a5d9-96df7ef08e66",
+            "created_at": "2026-12-19T11:40:00.988+08:00",
+            "remark": "协商中"
+          },
+          {
+            "namespace": "demo",
+            "serial": 23,
+            "order_id": "H0015",
+            "task_id": "T-demo-0023",
+            "kind": "FREEZE",
+            "debit_user": "POOL",
+            "credit_user": "stu_me",
+            "amount_cents": 1,
+            "before_json": "[50000,0,0]",
+            "after_json": "[49999,1,1]",
+            "request_id": "req-24dd21c2-9c13-423d-95a7-0c52cf085f69",
+            "created_at": "2026-12-19T11:40:00.995+08:00",
+            "remark": "已冻结"
+          },
+          {
+            "namespace": "demo",
+            "serial": 24,
+            "order_id": "H0015",
+            "task_id": "T-demo-0023",
+            "kind": "REFUND",
+            "debit_user": "stu_me",
+            "credit_user": "POOL",
+            "amount_cents": 1,
+            "before_json": "[49999,1,1]",
+            "after_json": "[50000,0,0]",
+            "request_id": "req-24dd21c2-9c13-423d-95a7-0c52cf085f69",
+            "created_at": "2026-12-19T11:40:00.996+08:00",
+            "remark": "已冻结"
+          }
+        ]
+      },
+      "result": "CANCELLED_REFUNDED"
+    }
+  ],
+  "restart_and_persistence": [
+    {
+      "fee_cents": 5000,
+      "result": "NEGOTIATING",
+      "before": {
+        "time": "2026-12-18T11:40:00.078+08:00",
+        "available_cents": 50000,
+        "frozen_cents": 0,
+        "pool_cents": 0,
+        "single_cents": 5000,
+        "daily_cents": 15000,
+        "used_cents": 0,
+        "remaining_cents": 15000,
+        "ledger": []
+      },
+      "after": {
+        "time": "2026-12-18T11:40:00.084+08:00",
+        "available_cents": 45000,
+        "frozen_cents": 5000,
+        "pool_cents": 5000,
+        "single_cents": 5000,
+        "daily_cents": 15000,
+        "used_cents": 5000,
+        "remaining_cents": 10000,
+        "ledger": [
+          {
+            "serial": 31,
+            "order_id": "H0023",
+            "kind": "FREEZE",
+            "amount_cents": 5000,
+            "created_at": "2026-12-18T11:40:00.079+08:00",
+            "before": [
+              50000,
+              0,
+              0
+            ],
+            "after": [
+              45000,
+              5000,
+              5000
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fee_cents": 5001,
+      "result": "single",
+      "before": {
+        "time": "2026-12-18T11:40:00.086+08:00",
+        "available_cents": 45000,
+        "frozen_cents": 5000,
+        "pool_cents": 5000,
+        "single_cents": 5000,
+        "daily_cents": 15000,
+        "used_cents": 5000,
+        "remaining_cents": 10000,
+        "ledger": [
+          {
+            "serial": 31,
+            "order_id": "H0023",
+            "kind": "FREEZE",
+            "amount_cents": 5000,
+            "created_at": "2026-12-18T11:40:00.079+08:00",
+            "before": [
+              50000,
+              0,
+              0
+            ],
+            "after": [
+              45000,
+              5000,
+              5000
+            ]
+          }
+        ]
+      },
+      "after": {
+        "time": "2026-12-18T11:40:00.089+08:00",
+        "available_cents": 45000,
+        "frozen_cents": 5000,
+        "pool_cents": 5000,
+        "single_cents": 5000,
+        "daily_cents": 15000,
+        "used_cents": 5000,
+        "remaining_cents": 10000,
+        "ledger": [
+          {
+            "serial": 31,
+            "order_id": "H0023",
+            "kind": "FREEZE",
+            "amount_cents": 5000,
+            "created_at": "2026-12-18T11:40:00.079+08:00",
+            "before": [
+              50000,
+              0,
+              0
+            ],
+            "after": [
+              45000,
+              5000,
+              5000
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fee_cents": 2100,
+      "result": "single",
+      "before": {
+        "time": "2026-12-19T11:40:00.007+08:00",
+        "available_cents": 50000,
+        "frozen_cents": 0,
+        "pool_cents": 0,
+        "single_cents": 2000,
+        "daily_cents": 3000,
+        "used_cents": 0,
+        "remaining_cents": 3000,
+        "ledger": [
+          {
+            "serial": 31,
+            "order_id": "H0023",
+            "kind": "FREEZE",
+            "amount_cents": 5000,
+            "created_at": "2026-12-18T11:40:00.079+08:00",
+            "before": [
+              50000,
+              0,
+              0
+            ],
+            "after": [
+              45000,
+              5000,
+              5000
+            ]
+          },
+          {
+            "serial": 32,
+            "order_id": "H0023",
+            "kind": "REFUND",
+            "amount_cents": 5000,
+            "created_at": "2026-12-19T11:40:00.001+08:00",
+            "before": [
+              45000,
+              5000,
+              5000
+            ],
+            "after": [
+              50000,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "after": {
+        "time": "2026-12-19T11:40:00.009+08:00",
+        "available_cents": 50000,
+        "frozen_cents": 0,
+        "pool_cents": 0,
+        "single_cents": 2000,
+        "daily_cents": 3000,
+        "used_cents": 0,
+        "remaining_cents": 3000,
+        "ledger": [
+          {
+            "serial": 31,
+            "order_id": "H0023",
+            "kind": "FREEZE",
+            "amount_cents": 5000,
+            "created_at": "2026-12-18T11:40:00.079+08:00",
+            "before": [
+              50000,
+              0,
+              0
+            ],
+            "after": [
+              45000,
+              5000,
+              5000
+            ]
+          },
+          {
+            "serial": 32,
+            "order_id": "H0023",
+            "kind": "REFUND",
+            "amount_cents": 5000,
+            "created_at": "2026-12-19T11:40:00.001+08:00",
+            "before": [
+              45000,
+              5000,
+              5000
+            ],
+            "after": [
+              50000,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fee_cents": 2000,
+      "result": "NEGOTIATING",
+      "before": {
+        "time": "2026-12-19T11:40:00.011+08:00",
+        "available_cents": 50000,
+        "frozen_cents": 0,
+        "pool_cents": 0,
+        "single_cents": 2000,
+        "daily_cents": 3000,
+        "used_cents": 0,
+        "remaining_cents": 3000,
+        "ledger": [
+          {
+            "serial": 31,
+            "order_id": "H0023",
+            "kind": "FREEZE",
+            "amount_cents": 5000,
+            "created_at": "2026-12-18T11:40:00.079+08:00",
+            "before": [
+              50000,
+              0,
+              0
+            ],
+            "after": [
+              45000,
+              5000,
+              5000
+            ]
+          },
+          {
+            "serial": 32,
+            "order_id": "H0023",
+            "kind": "REFUND",
+            "amount_cents": 5000,
+            "created_at": "2026-12-19T11:40:00.001+08:00",
+            "before": [
+              45000,
+              5000,
+              5000
+            ],
+            "after": [
+              50000,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "after": {
+        "time": "2026-12-19T11:40:00.017+08:00",
+        "available_cents": 48000,
+        "frozen_cents": 2000,
+        "pool_cents": 2000,
+        "single_cents": 2000,
+        "daily_cents": 3000,
+        "used_cents": 2000,
+        "remaining_cents": 1000,
+        "ledger": [
+          {
+            "serial": 31,
+            "order_id": "H0023",
+            "kind": "FREEZE",
+            "amount_cents": 5000,
+            "created_at": "2026-12-18T11:40:00.079+08:00",
+            "before": [
+              50000,
+              0,
+              0
+            ],
+            "after": [
+              45000,
+              5000,
+              5000
+            ]
+          },
+          {
+            "serial": 32,
+            "order_id": "H0023",
+            "kind": "REFUND",
+            "amount_cents": 5000,
+            "created_at": "2026-12-19T11:40:00.001+08:00",
+            "before": [
+              45000,
+              5000,
+              5000
+            ],
+            "after": [
+              50000,
+              0,
+              0
+            ]
+          },
+          {
+            "serial": 33,
+            "order_id": "H0024",
+            "kind": "FREEZE",
+            "amount_cents": 2000,
+            "created_at": "2026-12-19T11:40:00.012+08:00",
+            "before": [
+              50000,
+              0,
+              0
+            ],
+            "after": [
+              48000,
+              2000,
+              2000
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fee_cents": 1000,
+      "result": "NEGOTIATING",
+      "before": {
+        "time": "2026-12-19T11:40:00.018+08:00",
+        "available_cents": 48000,
+        "frozen_cents": 2000,
+        "pool_cents": 2000,
+        "single_cents": 2000,
+        "daily_cents": 3000,
+        "used_cents": 2000,
+        "remaining_cents": 1000,
+        "ledger": [
+          {
+            "serial": 31,
+            "order_id": "H0023",
+            "kind": "FREEZE",
+            "amount_cents": 5000,
+            "created_at": "2026-12-18T11:40:00.079+08:00",
+            "before": [
+              50000,
+              0,
+              0
+            ],
+            "after": [
+              45000,
+              5000,
+              5000
+            ]
+          },
+          {
+            "serial": 32,
+            "order_id": "H0023",
+            "kind": "REFUND",
+            "amount_cents": 5000,
+            "created_at": "2026-12-19T11:40:00.001+08:00",
+            "before": [
+              45000,
+              5000,
+              5000
+            ],
+            "after": [
+              50000,
+              0,
+              0
+            ]
+          },
+          {
+            "serial": 33,
+            "order_id": "H0024",
+            "kind": "FREEZE",
+            "amount_cents": 2000,
+            "created_at": "2026-12-19T11:40:00.012+08:00",
+            "before": [
+              50000,
+              0,
+              0
+            ],
+            "after": [
+              48000,
+              2000,
+              2000
+            ]
+          }
+        ]
+      },
+      "after": {
+        "time": "2026-12-19T11:40:00.024+08:00",
+        "available_cents": 47000,
+        "frozen_cents": 3000,
+        "pool_cents": 3000,
+        "single_cents": 2000,
+        "daily_cents": 3000,
+        "used_cents": 3000,
+        "remaining_cents": 0,
+        "ledger": [
+          {
+            "serial": 31,
+            "order_id": "H0023",
+            "kind": "FREEZE",
+            "amount_cents": 5000,
+            "created_at": "2026-12-18T11:40:00.079+08:00",
+            "before": [
+              50000,
+              0,
+              0
+            ],
+            "after": [
+              45000,
+              5000,
+              5000
+            ]
+          },
+          {
+            "serial": 32,
+            "order_id": "H0023",
+            "kind": "REFUND",
+            "amount_cents": 5000,
+            "created_at": "2026-12-19T11:40:00.001+08:00",
+            "before": [
+              45000,
+              5000,
+              5000
+            ],
+            "after": [
+              50000,
+              0,
+              0
+            ]
+          },
+          {
+            "serial": 33,
+            "order_id": "H0024",
+            "kind": "FREEZE",
+            "amount_cents": 2000,
+            "created_at": "2026-12-19T11:40:00.012+08:00",
+            "before": [
+              50000,
+              0,
+              0
+            ],
+            "after": [
+              48000,
+              2000,
+              2000
+            ]
+          },
+          {
+            "serial": 34,
+            "order_id": "H0025",
+            "kind": "FREEZE",
+            "amount_cents": 1000,
+            "created_at": "2026-12-19T11:40:00.020+08:00",
+            "before": [
+              48000,
+              2000,
+              2000
+            ],
+            "after": [
+              47000,
+              3000,
+              3000
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fee_cents": 1,
+      "result": "daily",
+      "before": {
+        "time": "2026-12-19T11:40:00.026+08:00",
+        "available_cents": 47000,
+        "frozen_cents": 3000,
+        "pool_cents": 3000,
+        "single_cents": 2000,
+        "daily_cents": 3000,
+        "used_cents": 3000,
+        "remaining_cents": 0,
+        "ledger": [
+          {
+            "serial": 31,
+            "order_id": "H0023",
+            "kind": "FREEZE",
+            "amount_cents": 5000,
+            "created_at": "2026-12-18T11:40:00.079+08:00",
+            "before": [
+              50000,
+              0,
+              0
+            ],
+            "after": [
+              45000,
+              5000,
+              5000
+            ]
+          },
+          {
+            "serial": 32,
+            "order_id": "H0023",
+            "kind": "REFUND",
+            "amount_cents": 5000,
+            "created_at": "2026-12-19T11:40:00.001+08:00",
+            "before": [
+              45000,
+              5000,
+              5000
+            ],
+            "after": [
+              50000,
+              0,
+              0
+            ]
+          },
+          {
+            "serial": 33,
+            "order_id": "H0024",
+            "kind": "FREEZE",
+            "amount_cents": 2000,
+            "created_at": "2026-12-19T11:40:00.012+08:00",
+            "before": [
+              50000,
+              0,
+              0
+            ],
+            "after": [
+              48000,
+              2000,
+              2000
+            ]
+          },
+          {
+            "serial": 34,
+            "order_id": "H0025",
+            "kind": "FREEZE",
+            "amount_cents": 1000,
+            "created_at": "2026-12-19T11:40:00.020+08:00",
+            "before": [
+              48000,
+              2000,
+              2000
+            ],
+            "after": [
+              47000,
+              3000,
+              3000
+            ]
+          }
+        ]
+      },
+      "after": {
+        "time": "2026-12-19T11:40:00.028+08:00",
+        "available_cents": 47000,
+        "frozen_cents": 3000,
+        "pool_cents": 3000,
+        "single_cents": 2000,
+        "daily_cents": 3000,
+        "used_cents": 3000,
+        "remaining_cents": 0,
+        "ledger": [
+          {
+            "serial": 31,
+            "order_id": "H0023",
+            "kind": "FREEZE",
+            "amount_cents": 5000,
+            "created_at": "2026-12-18T11:40:00.079+08:00",
+            "before": [
+              50000,
+              0,
+              0
+            ],
+            "after": [
+              45000,
+              5000,
+              5000
+            ]
+          },
+          {
+            "serial": 32,
+            "order_id": "H0023",
+            "kind": "REFUND",
+            "amount_cents": 5000,
+            "created_at": "2026-12-19T11:40:00.001+08:00",
+            "before": [
+              45000,
+              5000,
+              5000
+            ],
+            "after": [
+              50000,
+              0,
+              0
+            ]
+          },
+          {
+            "serial": 33,
+            "order_id": "H0024",
+            "kind": "FREEZE",
+            "amount_cents": 2000,
+            "created_at": "2026-12-19T11:40:00.012+08:00",
+            "before": [
+              50000,
+              0,
+              0
+            ],
+            "after": [
+              48000,
+              2000,
+              2000
+            ]
+          },
+          {
+            "serial": 34,
+            "order_id": "H0025",
+            "kind": "FREEZE",
+            "amount_cents": 1000,
+            "created_at": "2026-12-19T11:40:00.020+08:00",
+            "before": [
+              48000,
+              2000,
+              2000
+            ],
+            "after": [
+              47000,
+              3000,
+              3000
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fee_cents": 1,
+      "result": "CANCELLED_REFUNDED",
+      "before": {
+        "time": "2026-12-20T11:40:00.039+08:00",
+        "available_cents": 50000,
+        "frozen_cents": 0,
+        "pool_cents": 0,
+        "single_cents": 2000,
+        "daily_cents": 3000,
+        "used_cents": 0,
+        "remaining_cents": 3000,
+        "ledger": [
+          {
+            "serial": 31,
+            "order_id": "H0023",
+            "kind": "FREEZE",
+            "amount_cents": 5000,
+            "created_at": "2026-12-18T11:40:00.079+08:00",
+            "before": [
+              50000,
+              0,
+              0
+            ],
+            "after": [
+              45000,
+              5000,
+              5000
+            ]
+          },
+          {
+            "serial": 32,
+            "order_id": "H0023",
+            "kind": "REFUND",
+            "amount_cents": 5000,
+            "created_at": "2026-12-19T11:40:00.001+08:00",
+            "before": [
+              45000,
+              5000,
+              5000
+            ],
+            "after": [
+              50000,
+              0,
+              0
+            ]
+          },
+          {
+            "serial": 33,
+            "order_id": "H0024",
+            "kind": "FREEZE",
+            "amount_cents": 2000,
+            "created_at": "2026-12-19T11:40:00.012+08:00",
+            "before": [
+              50000,
+              0,
+              0
+            ],
+            "after": [
+              48000,
+              2000,
+              2000
+            ]
+          },
+          {
+            "serial": 34,
+            "order_id": "H0025",
+            "kind": "FREEZE",
+            "amount_cents": 1000,
+            "created_at": "2026-12-19T11:40:00.020+08:00",
+            "before": [
+              48000,
+              2000,
+              2000
+            ],
+            "after": [
+              47000,
+              3000,
+              3000
+            ]
+          },
+          {
+            "serial": 35,
+            "order_id": "H0024",
+            "kind": "REFUND",
+            "amount_cents": 2000,
+            "created_at": "2026-12-20T11:40:00.030+08:00",
+            "before": [
+              47000,
+              3000,
+              3000
+            ],
+            "after": [
+              49000,
+              1000,
+              1000
+            ]
+          },
+          {
+            "serial": 36,
+            "order_id": "H0025",
+            "kind": "REFUND",
+            "amount_cents": 1000,
+            "created_at": "2026-12-20T11:40:00.033+08:00",
+            "before": [
+              49000,
+              1000,
+              1000
+            ],
+            "after": [
+              50000,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "after": {
+        "time": "2026-12-20T11:40:00.046+08:00",
+        "available_cents": 50000,
+        "frozen_cents": 0,
+        "pool_cents": 0,
+        "single_cents": 2000,
+        "daily_cents": 3000,
+        "used_cents": 1,
+        "remaining_cents": 2999,
+        "ledger": [
+          {
+            "serial": 31,
+            "order_id": "H0023",
+            "kind": "FREEZE",
+            "amount_cents": 5000,
+            "created_at": "2026-12-18T11:40:00.079+08:00",
+            "before": [
+              50000,
+              0,
+              0
+            ],
+            "after": [
+              45000,
+              5000,
+              5000
+            ]
+          },
+          {
+            "serial": 32,
+            "order_id": "H0023",
+            "kind": "REFUND",
+            "amount_cents": 5000,
+            "created_at": "2026-12-19T11:40:00.001+08:00",
+            "before": [
+              45000,
+              5000,
+              5000
+            ],
+            "after": [
+              50000,
+              0,
+              0
+            ]
+          },
+          {
+            "serial": 33,
+            "order_id": "H0024",
+            "kind": "FREEZE",
+            "amount_cents": 2000,
+            "created_at": "2026-12-19T11:40:00.012+08:00",
+            "before": [
+              50000,
+              0,
+              0
+            ],
+            "after": [
+              48000,
+              2000,
+              2000
+            ]
+          },
+          {
+            "serial": 34,
+            "order_id": "H0025",
+            "kind": "FREEZE",
+            "amount_cents": 1000,
+            "created_at": "2026-12-19T11:40:00.020+08:00",
+            "before": [
+              48000,
+              2000,
+              2000
+            ],
+            "after": [
+              47000,
+              3000,
+              3000
+            ]
+          },
+          {
+            "serial": 35,
+            "order_id": "H0024",
+            "kind": "REFUND",
+            "amount_cents": 2000,
+            "created_at": "2026-12-20T11:40:00.030+08:00",
+            "before": [
+              47000,
+              3000,
+              3000
+            ],
+            "after": [
+              49000,
+              1000,
+              1000
+            ]
+          },
+          {
+            "serial": 36,
+            "order_id": "H0025",
+            "kind": "REFUND",
+            "amount_cents": 1000,
+            "created_at": "2026-12-20T11:40:00.033+08:00",
+            "before": [
+              49000,
+              1000,
+              1000
+            ],
+            "after": [
+              50000,
+              0,
+              0
+            ]
+          },
+          {
+            "serial": 37,
+            "order_id": "H0026",
+            "kind": "FREEZE",
+            "amount_cents": 1,
+            "created_at": "2026-12-20T11:40:00.040+08:00",
+            "before": [
+              50000,
+              0,
+              0
+            ],
+            "after": [
+              49999,
+              1,
+              1
+            ]
+          },
+          {
+            "serial": 38,
+            "order_id": "H0026",
+            "kind": "REFUND",
+            "amount_cents": 1,
+            "created_at": "2026-12-20T11:40:00.041+08:00",
+            "before": [
+              49999,
+              1,
+              1
+            ],
+            "after": [
+              50000,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fee_cents": 1000,
+      "result": "NEGOTIATING",
+      "before": {
+        "time": "2026-12-20T11:40:00.048+08:00",
+        "available_cents": 50000,
+        "frozen_cents": 0,
+        "pool_cents": 0,
+        "single_cents": 2000,
+        "daily_cents": 3000,
+        "used_cents": 1,
+        "remaining_cents": 2999,
+        "ledger": [
+          {
+            "serial": 31,
+            "order_id": "H0023",
+            "kind": "FREEZE",
+            "amount_cents": 5000,
+            "created_at": "2026-12-18T11:40:00.079+08:00",
+            "before": [
+              50000,
+              0,
+              0
+            ],
+            "after": [
+              45000,
+              5000,
+              5000
+            ]
+          },
+          {
+            "serial": 32,
+            "order_id": "H0023",
+            "kind": "REFUND",
+            "amount_cents": 5000,
+            "created_at": "2026-12-19T11:40:00.001+08:00",
+            "before": [
+              45000,
+              5000,
+              5000
+            ],
+            "after": [
+              50000,
+              0,
+              0
+            ]
+          },
+          {
+            "serial": 33,
+            "order_id": "H0024",
+            "kind": "FREEZE",
+            "amount_cents": 2000,
+            "created_at": "2026-12-19T11:40:00.012+08:00",
+            "before": [
+              50000,
+              0,
+              0
+            ],
+            "after": [
+              48000,
+              2000,
+              2000
+            ]
+          },
+          {
+            "serial": 34,
+            "order_id": "H0025",
+            "kind": "FREEZE",
+            "amount_cents": 1000,
+            "created_at": "2026-12-19T11:40:00.020+08:00",
+            "before": [
+              48000,
+              2000,
+              2000
+            ],
+            "after": [
+              47000,
+              3000,
+              3000
+            ]
+          },
+          {
+            "serial": 35,
+            "order_id": "H0024",
+            "kind": "REFUND",
+            "amount_cents": 2000,
+            "created_at": "2026-12-20T11:40:00.030+08:00",
+            "before": [
+              47000,
+              3000,
+              3000
+            ],
+            "after": [
+              49000,
+              1000,
+              1000
+            ]
+          },
+          {
+            "serial": 36,
+            "order_id": "H0025",
+            "kind": "REFUND",
+            "amount_cents": 1000,
+            "created_at": "2026-12-20T11:40:00.033+08:00",
+            "before": [
+              49000,
+              1000,
+              1000
+            ],
+            "after": [
+              50000,
+              0,
+              0
+            ]
+          },
+          {
+            "serial": 37,
+            "order_id": "H0026",
+            "kind": "FREEZE",
+            "amount_cents": 1,
+            "created_at": "2026-12-20T11:40:00.040+08:00",
+            "before": [
+              50000,
+              0,
+              0
+            ],
+            "after": [
+              49999,
+              1,
+              1
+            ]
+          },
+          {
+            "serial": 38,
+            "order_id": "H0026",
+            "kind": "REFUND",
+            "amount_cents": 1,
+            "created_at": "2026-12-20T11:40:00.041+08:00",
+            "before": [
+              49999,
+              1,
+              1
+            ],
+            "after": [
+              50000,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "after": {
+        "time": "2026-12-20T11:40:00.054+08:00",
+        "available_cents": 49000,
+        "frozen_cents": 1000,
+        "pool_cents": 1000,
+        "single_cents": 2000,
+        "daily_cents": 3000,
+        "used_cents": 1001,
+        "remaining_cents": 1999,
+        "ledger": [
+          {
+            "serial": 31,
+            "order_id": "H0023",
+            "kind": "FREEZE",
+            "amount_cents": 5000,
+            "created_at": "2026-12-18T11:40:00.079+08:00",
+            "before": [
+              50000,
+              0,
+              0
+            ],
+            "after": [
+              45000,
+              5000,
+              5000
+            ]
+          },
+          {
+            "serial": 32,
+            "order_id": "H0023",
+            "kind": "REFUND",
+            "amount_cents": 5000,
+            "created_at": "2026-12-19T11:40:00.001+08:00",
+            "before": [
+              45000,
+              5000,
+              5000
+            ],
+            "after": [
+              50000,
+              0,
+              0
+            ]
+          },
+          {
+            "serial": 33,
+            "order_id": "H0024",
+            "kind": "FREEZE",
+            "amount_cents": 2000,
+            "created_at": "2026-12-19T11:40:00.012+08:00",
+            "before": [
+              50000,
+              0,
+              0
+            ],
+            "after": [
+              48000,
+              2000,
+              2000
+            ]
+          },
+          {
+            "serial": 34,
+            "order_id": "H0025",
+            "kind": "FREEZE",
+            "amount_cents": 1000,
+            "created_at": "2026-12-19T11:40:00.020+08:00",
+            "before": [
+              48000,
+              2000,
+              2000
+            ],
+            "after": [
+              47000,
+              3000,
+              3000
+            ]
+          },
+          {
+            "serial": 35,
+            "order_id": "H0024",
+            "kind": "REFUND",
+            "amount_cents": 2000,
+            "created_at": "2026-12-20T11:40:00.030+08:00",
+            "before": [
+              47000,
+              3000,
+              3000
+            ],
+            "after": [
+              49000,
+              1000,
+              1000
+            ]
+          },
+          {
+            "serial": 36,
+            "order_id": "H0025",
+            "kind": "REFUND",
+            "amount_cents": 1000,
+            "created_at": "2026-12-20T11:40:00.033+08:00",
+            "before": [
+              49000,
+              1000,
+              1000
+            ],
+            "after": [
+              50000,
+              0,
+              0
+            ]
+          },
+          {
+            "serial": 37,
+            "order_id": "H0026",
+            "kind": "FREEZE",
+            "amount_cents": 1,
+            "created_at": "2026-12-20T11:40:00.040+08:00",
+            "before": [
+              50000,
+              0,
+              0
+            ],
+            "after": [
+              49999,
+              1,
+              1
+            ]
+          },
+          {
+            "serial": 38,
+            "order_id": "H0026",
+            "kind": "REFUND",
+            "amount_cents": 1,
+            "created_at": "2026-12-20T11:40:00.041+08:00",
+            "before": [
+              49999,
+              1,
+              1
+            ],
+            "after": [
+              50000,
+              0,
+              0
+            ]
+          },
+          {
+            "serial": 39,
+            "order_id": "H0027",
+            "kind": "FREEZE",
+            "amount_cents": 1000,
+            "created_at": "2026-12-20T11:40:00.049+08:00",
+            "before": [
+              50000,
+              0,
+              0
+            ],
+            "after": [
+              49000,
+              1000,
+              1000
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

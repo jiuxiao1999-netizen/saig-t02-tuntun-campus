@@ -1,0 +1,17 @@
+[
+  {
+    "kind": "timeout_refunded",
+    "events": 12,
+    "ledger": 2
+  },
+  {
+    "kind": "success_food",
+    "events": 15,
+    "ledger": 2
+  },
+  {
+    "kind": "renegotiated_found",
+    "events": 16,
+    "ledger": 2
+  }
+]

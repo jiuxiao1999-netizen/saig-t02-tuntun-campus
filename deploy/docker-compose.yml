@@ -1,0 +1,43 @@
+name: tuntun-campus
+services:
+  campus:
+    build:
+      context: ..
+    restart: unless-stopped
+    init: true
+    env_file:
+      - ../.env
+    environment:
+      HOST: 0.0.0.0
+      PORT: "8745"
+      TUNTUN_DATA_DIR: /app/data
+      TUNTUN_DOMAIN: ${TUNTUN_DOMAIN:?请在项目根目录的 .env 填写服务器域名}
+    volumes:
+      - campus-data:/app/data
+    healthcheck:
+      test: ["CMD", "node", "-e", "require('node:http').get({hostname:'127.0.0.1',port:8745,path:'/api/health',headers:{Host:process.env.TUNTUN_DOMAIN}},r=>process.exit(r.statusCode===200?0:1)).on('error',()=>process.exit(1))"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 3s
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on:
+      campus:
+        condition: service_healthy
+    environment:
+      TUNTUN_DOMAIN: ${TUNTUN_DOMAIN:?请填写服务器域名}
+      TUNTUN_UPSTREAM: campus:8745
+      TUNTUN_ALLOWED_CIDRS: ${TUNTUN_ALLOWED_CIDRS:-0.0.0.0/0 ::/0}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+volumes:
+  campus-data:
+  caddy-data:
+  caddy-config:

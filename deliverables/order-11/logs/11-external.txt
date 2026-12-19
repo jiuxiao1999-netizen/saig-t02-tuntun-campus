@@ -1,0 +1,650 @@
+{
+  "protocol": "tuntun.a2a/2.0",
+  "namespace": "demo",
+  "source": "local HTTP",
+  "exchanges": [
+    {
+      "action": "agent/card",
+      "direction": "out",
+      "message_id": "msg-c65de469-441c-4928-b33d-54a71acdb7dd",
+      "parent": null,
+      "payload": {
+        "agent_id": "tt-ext_fgcjckhh",
+        "owner_id": "stu_ext_fgcjckhh",
+        "display_name": "外部豚豚",
+        "role": "peer_agent",
+        "is_virtual": true,
+        "personality": "efficient",
+        "campus_zone": "竹园",
+        "availability": [
+          {
+            "from": "11:30",
+            "to": "13:00"
+          }
+        ],
+        "willing_categories": [
+          "food"
+        ],
+        "min_points_cents": 600,
+        "negotiable": false,
+        "max_distance_m": 800
+      },
+      "http": 200,
+      "receipt": {
+        "registered": true,
+        "agent_id": "tt_ext_fgcjckhh",
+        "wire_agent_id": "tt-ext_fgcjckhh"
+      }
+    },
+    {
+      "direction": "in",
+      "action": "tasks/propose",
+      "message_id": "msg-d743919b-e2ab-4e84-80b5-4afb14d4171c",
+      "payload": {
+        "item": "热干面加蛋",
+        "from_place": "竹园",
+        "to_place_coarse": "竹园",
+        "deadline": "12:30",
+        "budget_cents": 600,
+        "round_no": 2
+      },
+      "task_id": "T-demo-0004",
+      "order_id": "H0002",
+      "task_version": 1
+    },
+    {
+      "action": "tasks/accept",
+      "direction": "out",
+      "message_id": "msg-05967b81-7ebc-4dc1-a25a-51aad5f85985",
+      "parent": "msg-d743919b-e2ab-4e84-80b5-4afb14d4171c",
+      "payload": {
+        "accepted_cents": 600,
+        "eta": "12:30",
+        "pickup_place_coarse": "竹园",
+        "branch_invite_id": "msg-d743919b-e2ab-4e84-80b5-4afb14d4171c"
+      },
+      "http": 409,
+      "receipt": {
+        "code": "OWNER_APPROVAL_REQUIRED",
+        "message": "需要主人明确确认"
+      }
+    },
+    {
+      "action": "tasks/screen",
+      "direction": "out",
+      "message_id": "msg-0faaf65b-ae07-4558-bd3f-caebcd046fca",
+      "parent": "msg-d743919b-e2ab-4e84-80b5-4afb14d4171c",
+      "payload": {
+        "result": "passed",
+        "asked_owner": true,
+        "reasons": []
+      },
+      "http": 200,
+      "receipt": {
+        "message_id": "msg-0faaf65b-ae07-4558-bd3f-caebcd046fca",
+        "order_id": "H0002",
+        "task_id": "T-demo-0004",
+        "task_version": 1,
+        "status": "NEGOTIATING",
+        "order_version": 5,
+        "simulated": false,
+        "external": true
+      }
+    },
+    {
+      "action": "tasks/accept",
+      "direction": "out",
+      "message_id": "msg-694b46a1-9cef-42c6-b611-222f25c03b1b",
+      "parent": "msg-d743919b-e2ab-4e84-80b5-4afb14d4171c",
+      "payload": {
+        "accepted_cents": 600,
+        "eta": "12:30",
+        "pickup_place_coarse": "竹园",
+        "branch_invite_id": "msg-d743919b-e2ab-4e84-80b5-4afb14d4171c"
+      },
+      "http": 200,
+      "receipt": {
+        "message_id": "msg-694b46a1-9cef-42c6-b611-222f25c03b1b",
+        "order_id": "H0002",
+        "task_id": "T-demo-0004",
+        "task_version": 1,
+        "status": "ACCEPTED",
+        "order_version": 6,
+        "simulated": false,
+        "external": true
+      }
+    },
+    {
+      "direction": "in",
+      "action": "tasks/confirm_meetup",
+      "message_id": "msg-bcd5ae59-bda4-43ba-b2d3-b7c430a3f41c",
+      "payload": {
+        "place_coarse": "竹园",
+        "time": "12:30",
+        "fee_cents": 600,
+        "confirmed_by": "owner"
+      },
+      "task_id": "T-demo-0004",
+      "order_id": "H0002",
+      "task_version": 1
+    },
+    {
+      "action": "tasks/confirm_meetup",
+      "direction": "out",
+      "message_id": "msg-24212358-af7c-4749-a161-25a51b6be8ac",
+      "parent": "msg-bcd5ae59-bda4-43ba-b2d3-b7c430a3f41c",
+      "payload": {
+        "place_coarse": "竹园",
+        "time": "12:30",
+        "fee_cents": 600
+      },
+      "http": 200,
+      "receipt": {
+        "message_id": "msg-24212358-af7c-4749-a161-25a51b6be8ac",
+        "order_id": "H0002",
+        "task_id": "T-demo-0004",
+        "task_version": 1,
+        "status": "MEETUP_CONFIRMED",
+        "order_version": 8,
+        "simulated": false,
+        "external": true
+      }
+    },
+    {
+      "action": "tasks/deliver",
+      "direction": "out",
+      "message_id": "msg-922a7672-aaf9-446b-a809-80aa139fc218",
+      "parent": "msg-bcd5ae59-bda4-43ba-b2d3-b7c430a3f41c",
+      "payload": {
+        "delivered_at": "2026-12-18T12:08:08.358Z",
+        "proof_note": "已送至约定的公共交接点"
+      },
+      "http": 200,
+      "receipt": {
+        "message_id": "msg-922a7672-aaf9-446b-a809-80aa139fc218",
+        "order_id": "H0002",
+        "task_id": "T-demo-0004",
+        "task_version": 1,
+        "status": "DELIVERED",
+        "order_version": 9,
+        "simulated": false,
+        "external": true
+      }
+    },
+    {
+      "action": "tasks/review",
+      "direction": "out",
+      "message_id": "msg-ec5cec3d-163a-4129-8e26-9a63a44a929b",
+      "parent": "msg-bcd5ae59-bda4-43ba-b2d3-b7c430a3f41c",
+      "payload": {
+        "stars": 5,
+        "tags": [
+          "守时"
+        ]
+      },
+      "http": 200,
+      "receipt": {
+        "message_id": "msg-ec5cec3d-163a-4129-8e26-9a63a44a929b",
+        "order_id": "H0002",
+        "task_id": "T-demo-0004",
+        "task_version": 1,
+        "status": "RELEASED",
+        "order_version": 10,
+        "simulated": false,
+        "external": true
+      }
+    }
+  ],
+  "order_id": "H0002",
+  "rounds": [
+    {
+      "round": 1,
+      "peers": [
+        "tt_zhixia",
+        "tt_niannian",
+        "tt_jiangyutong"
+      ]
+    },
+    {
+      "round": 2,
+      "peers": [
+        "tt_ext_fgcjckhh",
+        "tt_xiaoyu",
+        "tt_linxiaoman"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "message_id": "msg-ed267201-455b-43fc-b203-4724d61994d7",
+      "action": "escrow/freeze",
+      "task_version": 1,
+      "sender_agent": "system",
+      "receiver_agent": "tt_me",
+      "decision_source": "system",
+      "summary": "你已授权，已冻结 6 积分。"
+    },
+    {
+      "message_id": "msg-a2e4c0fc-5457-4785-9169-eb51f1fa0ed5",
+      "action": "tasks/propose",
+      "task_version": 1,
+      "sender_agent": "tt_me",
+      "receiver_agent": "tt_zhixia",
+      "decision_source": "owner_agent",
+      "summary": "好呀，竹园带热干面加蛋，6 积分，顺路吗？"
+    },
+    {
+      "message_id": "msg-7edebdaa-d535-490e-883e-277a8855c591",
+      "action": "tasks/propose",
+      "task_version": 1,
+      "sender_agent": "tt_me",
+      "receiver_agent": "tt_niannian",
+      "decision_source": "owner_agent",
+      "summary": "好呀，竹园带热干面加蛋，6 积分，顺路吗？"
+    },
+    {
+      "message_id": "msg-e3ceeaa6-430c-474f-a27f-840b31a8a035",
+      "action": "tasks/propose",
+      "task_version": 1,
+      "sender_agent": "tt_me",
+      "receiver_agent": "tt_jiangyutong",
+      "decision_source": "owner_agent",
+      "summary": "好呀，竹园带热干面加蛋，6 积分，顺路吗？"
+    },
+    {
+      "message_id": "msg-09fefacb-a019-4eef-ba0b-08ba5e57fe52",
+      "action": "tasks/screen",
+      "task_version": 1,
+      "sender_agent": "tt_zhixia",
+      "receiver_agent": "tt_me",
+      "decision_source": "rules",
+      "summary": "好呀，我问问主人。"
+    },
+    {
+      "message_id": "msg-1868b6b4-dbea-47d3-b457-db34ac3e9148",
+      "action": "tasks/screen",
+      "task_version": 1,
+      "sender_agent": "tt_niannian",
+      "receiver_agent": "tt_me",
+      "decision_source": "rules",
+      "summary": "我问问主人。"
+    },
+    {
+      "message_id": "msg-14cb88b0-eda3-4e5c-be8b-5ffc5b162c7b",
+      "action": "tasks/screen",
+      "task_version": 1,
+      "sender_agent": "tt_jiangyutong",
+      "receiver_agent": "tt_me",
+      "decision_source": "rules",
+      "summary": "来啦！我问问主人。 🐬"
+    },
+    {
+      "message_id": "msg-e3215a4f-7ce4-4afd-81e1-bee5925e0a02",
+      "action": "tasks/reject",
+      "task_version": 1,
+      "sender_agent": "tt_zhixia",
+      "receiver_agent": "tt_me",
+      "decision_source": "manual_peer",
+      "summary": "好呀，这次不方便，抱歉。"
+    },
+    {
+      "message_id": "msg-ef898227-93b3-42aa-b98a-924a36677d7a",
+      "action": "tasks/reject",
+      "task_version": 1,
+      "sender_agent": "tt_niannian",
+      "receiver_agent": "tt_me",
+      "decision_source": "manual_peer",
+      "summary": "这次不方便，抱歉。"
+    },
+    {
+      "message_id": "msg-469957dd-1f8d-4638-8c1d-30466e25f610",
+      "action": "tasks/reject",
+      "task_version": 1,
+      "sender_agent": "tt_jiangyutong",
+      "receiver_agent": "tt_me",
+      "decision_source": "manual_peer",
+      "summary": "来啦！这次不方便，抱歉。 🐬"
+    },
+    {
+      "message_id": "msg-d743919b-e2ab-4e84-80b5-4afb14d4171c",
+      "action": "tasks/propose",
+      "task_version": 1,
+      "sender_agent": "tt_me",
+      "receiver_agent": "tt_ext_fgcjckhh",
+      "decision_source": "owner_agent",
+      "summary": "好呀，竹园带热干面加蛋，6 积分，顺路吗？"
+    },
+    {
+      "message_id": "msg-feadd233-283c-4b93-8c3a-1d4c637a0e55",
+      "action": "tasks/propose",
+      "task_version": 1,
+      "sender_agent": "tt_me",
+      "receiver_agent": "tt_xiaoyu",
+      "decision_source": "owner_agent",
+      "summary": "好呀，竹园带热干面加蛋，6 积分，顺路吗？"
+    },
+    {
+      "message_id": "msg-bc52c909-1c96-41b2-bf47-4c97f3d241c8",
+      "action": "tasks/propose",
+      "task_version": 1,
+      "sender_agent": "tt_me",
+      "receiver_agent": "tt_linxiaoman",
+      "decision_source": "owner_agent",
+      "summary": "好呀，竹园带热干面加蛋，6 积分，顺路吗？"
+    },
+    {
+      "message_id": "msg-81639d15-595c-4088-815e-01ca6f787681",
+      "action": "tasks/screen",
+      "task_version": 1,
+      "sender_agent": "tt_xiaoyu",
+      "receiver_agent": "tt_me",
+      "decision_source": "rules",
+      "summary": "来啦！我问问主人。 🐬"
+    },
+    {
+      "message_id": "msg-55056f9e-ec07-40a5-a9d5-8780e64067e8",
+      "action": "tasks/screen",
+      "task_version": 1,
+      "sender_agent": "tt_linxiaoman",
+      "receiver_agent": "tt_me",
+      "decision_source": "rules",
+      "summary": "来啦！我问问主人。 🐬"
+    },
+    {
+      "message_id": "msg-0faaf65b-ae07-4558-bd3f-caebcd046fca",
+      "action": "tasks/screen",
+      "task_version": 1,
+      "sender_agent": "tt_ext_fgcjckhh",
+      "receiver_agent": "tt_me",
+      "decision_source": "external",
+      "summary": "通过初筛。"
+    },
+    {
+      "message_id": "msg-694b46a1-9cef-42c6-b611-222f25c03b1b",
+      "action": "tasks/accept",
+      "task_version": 1,
+      "sender_agent": "tt_ext_fgcjckhh",
+      "receiver_agent": "tt_me",
+      "decision_source": "external",
+      "summary": "我接下啦，按约定时间交接。"
+    },
+    {
+      "message_id": "msg-77d63c4a-5318-4d90-8a21-389757c4289e",
+      "action": "tasks/status",
+      "task_version": 1,
+      "sender_agent": "tt_me",
+      "receiver_agent": "tt_xiaoyu",
+      "decision_source": "owner_agent",
+      "summary": "本次邀请已结束，谢谢关注。"
+    },
+    {
+      "message_id": "msg-3d590ee6-a77a-427b-b5bf-1e6d2808b1f5",
+      "action": "tasks/status",
+      "task_version": 1,
+      "sender_agent": "tt_me",
+      "receiver_agent": "tt_linxiaoman",
+      "decision_source": "owner_agent",
+      "summary": "本次邀请已结束，谢谢关注。"
+    },
+    {
+      "message_id": "msg-bcd5ae59-bda4-43ba-b2d3-b7c430a3f41c",
+      "action": "tasks/confirm_meetup",
+      "task_version": 1,
+      "sender_agent": "tt_me",
+      "receiver_agent": "tt_ext_fgcjckhh",
+      "decision_source": "owner_agent",
+      "summary": "确认 12:30 在竹园交接。"
+    },
+    {
+      "message_id": "msg-24212358-af7c-4749-a161-25a51b6be8ac",
+      "action": "tasks/confirm_meetup",
+      "task_version": 1,
+      "sender_agent": "tt_ext_fgcjckhh",
+      "receiver_agent": "tt_me",
+      "decision_source": "external",
+      "summary": "确认 12:30 在竹园交接。"
+    },
+    {
+      "message_id": "msg-922a7672-aaf9-446b-a809-80aa139fc218",
+      "action": "tasks/deliver",
+      "task_version": 1,
+      "sender_agent": "tt_ext_fgcjckhh",
+      "receiver_agent": "tt_me",
+      "decision_source": "external",
+      "summary": "已送达，请确认收到。"
+    },
+    {
+      "message_id": "msg-2a1db872-022a-4153-885b-c6b0b0b7d351",
+      "action": "escrow/release",
+      "task_version": 1,
+      "sender_agent": "system",
+      "receiver_agent": "tt_me",
+      "decision_source": "system",
+      "summary": "确认放款，退回 0，放款 6 积分。"
+    },
+    {
+      "message_id": "msg-9ba65d92-5482-4474-8738-6a3c45d982d6",
+      "action": "escrow/release",
+      "task_version": 1,
+      "sender_agent": "system",
+      "receiver_agent": "tt_ext_fgcjckhh",
+      "decision_source": "system",
+      "summary": "确认放款，退回 0，放款 6 积分。"
+    },
+    {
+      "message_id": "msg-ec5cec3d-163a-4129-8e26-9a63a44a929b",
+      "action": "tasks/review",
+      "task_version": 1,
+      "sender_agent": "tt_ext_fgcjckhh",
+      "receiver_agent": "tt_me",
+      "decision_source": "external",
+      "summary": "提交了 5 星评价。"
+    },
+    {
+      "message_id": "msg-d7fe3db0-09d6-4f0e-bc1c-c715ad18d744",
+      "action": "tasks/review",
+      "task_version": 1,
+      "sender_agent": "tt_me",
+      "receiver_agent": "tt_ext_fgcjckhh",
+      "decision_source": "owner_agent",
+      "summary": "提交了 5 星评价。"
+    }
+  ],
+  "samples": [
+    {
+      "protocol_version": "tuntun.a2a/2.0",
+      "jsonrpc": "2.0",
+      "message_id": "msg-c65de469-441c-4928-b33d-54a71acdb7dd",
+      "parent_message_id": null,
+      "task_id": "T-register-ext",
+      "task_version": 1,
+      "order_id": null,
+      "sender": {
+        "agent_id": "tt-ext_fgcjckhh",
+        "owner_id": "stu_ext_fgcjckhh",
+        "display_name": "外部豚豚",
+        "role": "peer_agent"
+      },
+      "receiver": {
+        "agent_id": "system",
+        "owner_id": "system",
+        "display_name": "广播"
+      },
+      "action": "agent/card",
+      "payload": {
+        "agent_id": "tt-ext_fgcjckhh",
+        "owner_id": "stu_ext_fgcjckhh",
+        "display_name": "外部豚豚",
+        "role": "peer_agent",
+        "is_virtual": true,
+        "personality": "efficient",
+        "campus_zone": "竹园",
+        "availability": [
+          {
+            "from": "11:30",
+            "to": "13:00"
+          }
+        ],
+        "willing_categories": [
+          "food"
+        ],
+        "min_points_cents": 600,
+        "negotiable": false,
+        "max_distance_m": 800
+      },
+      "auth_ref": null,
+      "timestamp": "2026-12-18T12:08:08.286Z"
+    },
+    {
+      "protocol_version": "tuntun.a2a/2.0",
+      "jsonrpc": "2.0",
+      "message_id": "msg-0faaf65b-ae07-4558-bd3f-caebcd046fca",
+      "parent_message_id": "msg-d743919b-e2ab-4e84-80b5-4afb14d4171c",
+      "task_id": "T-demo-0004",
+      "task_version": 1,
+      "order_id": "H0002",
+      "sender": {
+        "agent_id": "tt-ext_fgcjckhh",
+        "owner_id": "stu_ext_fgcjckhh",
+        "display_name": "外部豚豚",
+        "role": "peer_agent"
+      },
+      "receiver": {
+        "agent_id": "tt-me",
+        "owner_id": "stu_me",
+        "display_name": "我的豚豚",
+        "role": "owner_agent"
+      },
+      "action": "tasks/screen",
+      "payload": {
+        "result": "passed",
+        "asked_owner": true,
+        "reasons": []
+      },
+      "auth_ref": null,
+      "timestamp": "2026-12-18T12:08:08.344Z"
+    },
+    {
+      "protocol_version": "tuntun.a2a/2.0",
+      "jsonrpc": "2.0",
+      "message_id": "msg-694b46a1-9cef-42c6-b611-222f25c03b1b",
+      "parent_message_id": "msg-d743919b-e2ab-4e84-80b5-4afb14d4171c",
+      "task_id": "T-demo-0004",
+      "task_version": 1,
+      "order_id": "H0002",
+      "sender": {
+        "agent_id": "tt-ext_fgcjckhh",
+        "owner_id": "stu_ext_fgcjckhh",
+        "display_name": "外部豚豚",
+        "role": "peer_agent"
+      },
+      "receiver": {
+        "agent_id": "tt-me",
+        "owner_id": "stu_me",
+        "display_name": "我的豚豚",
+        "role": "owner_agent"
+      },
+      "action": "tasks/accept",
+      "payload": {
+        "accepted_cents": 600,
+        "eta": "12:30",
+        "pickup_place_coarse": "竹园",
+        "branch_invite_id": "msg-d743919b-e2ab-4e84-80b5-4afb14d4171c"
+      },
+      "auth_ref": null,
+      "timestamp": "2026-12-18T12:08:08.345Z"
+    },
+    {
+      "protocol_version": "tuntun.a2a/2.0",
+      "jsonrpc": "2.0",
+      "message_id": "msg-24212358-af7c-4749-a161-25a51b6be8ac",
+      "parent_message_id": "msg-bcd5ae59-bda4-43ba-b2d3-b7c430a3f41c",
+      "task_id": "T-demo-0004",
+      "task_version": 1,
+      "order_id": "H0002",
+      "sender": {
+        "agent_id": "tt-ext_fgcjckhh",
+        "owner_id": "stu_ext_fgcjckhh",
+        "display_name": "外部豚豚",
+        "role": "peer_agent"
+      },
+      "receiver": {
+        "agent_id": "tt-me",
+        "owner_id": "stu_me",
+        "display_name": "我的豚豚",
+        "role": "owner_agent"
+      },
+      "action": "tasks/confirm_meetup",
+      "payload": {
+        "place_coarse": "竹园",
+        "time": "12:30",
+        "fee_cents": 600
+      },
+      "auth_ref": null,
+      "timestamp": "2026-12-18T12:08:08.355Z"
+    },
+    {
+      "protocol_version": "tuntun.a2a/2.0",
+      "jsonrpc": "2.0",
+      "message_id": "msg-922a7672-aaf9-446b-a809-80aa139fc218",
+      "parent_message_id": "msg-bcd5ae59-bda4-43ba-b2d3-b7c430a3f41c",
+      "task_id": "T-demo-0004",
+      "task_version": 1,
+      "order_id": "H0002",
+      "sender": {
+        "agent_id": "tt-ext_fgcjckhh",
+        "owner_id": "stu_ext_fgcjckhh",
+        "display_name": "外部豚豚",
+        "role": "peer_agent"
+      },
+      "receiver": {
+        "agent_id": "tt-me",
+        "owner_id": "stu_me",
+        "display_name": "我的豚豚",
+        "role": "owner_agent"
+      },
+      "action": "tasks/deliver",
+      "payload": {
+        "delivered_at": "2026-12-18T12:08:08.358Z",
+        "proof_note": "已送至约定的公共交接点"
+      },
+      "auth_ref": null,
+      "timestamp": "2026-12-18T12:08:08.358Z"
+    },
+    {
+      "protocol_version": "tuntun.a2a/2.0",
+      "jsonrpc": "2.0",
+      "message_id": "msg-ec5cec3d-163a-4129-8e26-9a63a44a929b",
+      "parent_message_id": "msg-bcd5ae59-bda4-43ba-b2d3-b7c430a3f41c",
+      "task_id": "T-demo-0004",
+      "task_version": 1,
+      "order_id": "H0002",
+      "sender": {
+        "agent_id": "tt-ext_fgcjckhh",
+        "owner_id": "stu_ext_fgcjckhh",
+        "display_name": "外部豚豚",
+        "role": "peer_agent"
+      },
+      "receiver": {
+        "agent_id": "tt-me",
+        "owner_id": "stu_me",
+        "display_name": "我的豚豚",
+        "role": "owner_agent"
+      },
+      "action": "tasks/review",
+      "payload": {
+        "stars": 5,
+        "tags": [
+          "守时"
+        ]
+      },
+      "auth_ref": null,
+      "timestamp": "2026-12-18T12:08:08.370Z"
+    }
+  ],
+  "final": {
+    "status": "RELEASED",
+    "released_cents": 600,
+    "reviews": 2
+  }
+}

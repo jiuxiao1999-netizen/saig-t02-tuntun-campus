@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="140" viewBox="0 0 180 140" role="img" stroke-linejoin="round" stroke-linecap="round">
+<title>虚拟积分 · 担保守护</title>
+<defs>
+<radialGradient id="shade" cx="50%" cy="50%" r="50%">
+<stop offset="0" stop-color="#244578" stop-opacity=".4"/>
+<stop offset="0.5" stop-color="#335285" stop-opacity=".18"/>
+<stop offset="1" stop-color="#436497" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="shine" cx="50%" cy="50%" r="50%">
+<stop offset="0" stop-color="#fff" stop-opacity=".86"/>
+<stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="gold" x2="100%" y2="0%">
+<stop offset="0" stop-color="#e3890c"/>
+<stop offset="0.167" stop-color="#ffd440"/>
+<stop offset="0.333" stop-color="#fff5a2"/>
+<stop offset="0.5" stop-color="#ffd558"/>
+<stop offset="0.667" stop-color="#f4a51d"/>
+<stop offset="0.833" stop-color="#e5850c"/>
+<stop offset="1" stop-color="#ffc242"/>
+</linearGradient>
+<linearGradient id="rim" x2="25%" y2="100%">
+<stop offset="0" stop-color="#fffdd6"/>
+<stop offset="1" stop-color="#ffc43e"/>
+</linearGradient>
+<linearGradient id="face" x2="88%" y2="30%">
+<stop offset="0" stop-color="#ffd85b"/>
+<stop offset="0.5" stop-color="#fff5ab"/>
+<stop offset="1" stop-color="#ffd867"/>
+</linearGradient>
+<linearGradient id="glass" x2="80%" y2="100%">
+<stop offset="0" stop-color="#e0f9ff"/>
+<stop offset="0.333" stop-color="#92beff"/>
+<stop offset="0.667" stop-color="#d3ebff"/>
+<stop offset="1" stop-color="#829aff"/>
+</linearGradient>
+<linearGradient id="ice" x2="90%" y2="65%">
+<stop offset="0" stop-color="#d5ebff"/>
+<stop offset="0.333" stop-color="#a6c3ff"/>
+<stop offset="0.667" stop-color="#608bff"/>
+<stop offset="1" stop-color="#3e5ae6"/>
+</linearGradient>
+<linearGradient id="frost" x2="47%" y2="91%">
+<stop offset="0" stop-color="#88d8ff"/>
+<stop offset="0.5" stop-color="#468bff"/>
+<stop offset="1" stop-color="#2e61ed"/>
+</linearGradient>
+</defs>
+<ellipse cx="94" cy="112" rx="85" ry="22" fill="url(#shade)" />
+<ellipse cx="89" cy="110" rx="70" ry="10" fill="url(#shade)" />
+<g transform="translate(96 66) rotate(0) scale(1)" opacity="1">
+<path d="M-33 0V16C-33 35 33 35 33 16V0" fill="url(#gold)" />
+<path d="M-33 15C-33 33 33 34 33 15" fill="none" stroke="#ffdd78" stroke-width="1.7" opacity="1"/>
+<ellipse cx="0" cy="0" rx="33" ry="14" fill="url(#rim)" />
+<ellipse cx="0" cy="0" rx="30" ry="12" fill="url(#face)" stroke="#fff7af" stroke-width="2"/>
+<path d="M-24 4C-35-9 24-14 25 0" fill="none" stroke="#f7b12d" stroke-width="1.5" opacity="1"/>
+<path d="M-24 5C-31-8 24-12 25 1" fill="none" stroke="#fff8c0" stroke-width="1.4" opacity="1"/>
+<ellipse cx="-13" cy="-2" rx="16" ry="7" fill="url(#shine)" opacity="0.7"/>
+</g>
+<g transform="translate(96 49) rotate(0) scale(1)" opacity="1">
+<path d="M-33 0V16C-33 35 33 35 33 16V0" fill="url(#gold)" />
+<path d="M-33 15C-33 33 33 34 33 15" fill="none" stroke="#ffdd78" stroke-width="1.7" opacity="1"/>
+<ellipse cx="0" cy="0" rx="33" ry="14" fill="url(#rim)" />
+<ellipse cx="0" cy="0" rx="30" ry="12" fill="url(#face)" stroke="#fff7af" stroke-width="2"/>
+<path d="M-24 4C-35-9 24-14 25 0" fill="none" stroke="#f7b12d" stroke-width="1.5" opacity="1"/>
+<path d="M-24 5C-31-8 24-12 25 1" fill="none" stroke="#fff8c0" stroke-width="1.4" opacity="1"/>
+<ellipse cx="-13" cy="-2" rx="16" ry="7" fill="url(#shine)" opacity="0.7"/>
+</g>
+<g transform="translate(96 32) rotate(0) scale(1)" opacity="1">
+<path d="M-33 0V16C-33 35 33 35 33 16V0" fill="url(#gold)" />
+<path d="M-33 15C-33 33 33 34 33 15" fill="none" stroke="#ffdd78" stroke-width="1.7" opacity="1"/>
+<ellipse cx="0" cy="0" rx="33" ry="14" fill="url(#rim)" />
+<ellipse cx="0" cy="0" rx="30" ry="12" fill="url(#face)" stroke="#fff7af" stroke-width="2"/>
+<path d="M-24 4C-35-9 24-14 25 0" fill="none" stroke="#f7b12d" stroke-width="1.5" opacity="1"/>
+<path d="M-24 5C-31-8 24-12 25 1" fill="none" stroke="#fff8c0" stroke-width="1.4" opacity="1"/>
+<ellipse cx="-13" cy="-2" rx="16" ry="7" fill="url(#shine)" opacity="0.7"/>
+</g>
+<ellipse cx="59" cy="104" rx="42" ry="13" fill="url(#shade)" />
+<g transform="translate(53 86) rotate(0) scale(1)" opacity="1">
+<path d="M-33 0V16C-33 35 33 35 33 16V0" fill="url(#gold)" />
+<path d="M-33 15C-33 33 33 34 33 15" fill="none" stroke="#ffdd78" stroke-width="1.7" opacity="1"/>
+<ellipse cx="0" cy="0" rx="33" ry="14" fill="url(#rim)" />
+<ellipse cx="0" cy="0" rx="30" ry="12" fill="url(#face)" stroke="#fff7af" stroke-width="2"/>
+<path d="M-24 4C-35-9 24-14 25 0" fill="none" stroke="#f7b12d" stroke-width="1.5" opacity="1"/>
+<path d="M-24 5C-31-8 24-12 25 1" fill="none" stroke="#fff8c0" stroke-width="1.4" opacity="1"/>
+<ellipse cx="-13" cy="-2" rx="16" ry="7" fill="url(#shine)" opacity="0.7"/>
+</g>
+<g transform="translate(53 69) rotate(0) scale(1)" opacity="1">
+<path d="M-33 0V16C-33 35 33 35 33 16V0" fill="url(#gold)" />
+<path d="M-33 15C-33 33 33 34 33 15" fill="none" stroke="#ffdd78" stroke-width="1.7" opacity="1"/>
+<ellipse cx="0" cy="0" rx="33" ry="14" fill="url(#rim)" />
+<ellipse cx="0" cy="0" rx="30" ry="12" fill="url(#face)" stroke="#fff7af" stroke-width="2"/>
+<path d="M-24 4C-35-9 24-14 25 0" fill="none" stroke="#f7b12d" stroke-width="1.5" opacity="1"/>
+<path d="M-24 5C-31-8 24-12 25 1" fill="none" stroke="#fff8c0" stroke-width="1.4" opacity="1"/>
+<ellipse cx="-13" cy="-2" rx="16" ry="7" fill="url(#shine)" opacity="0.7"/>
+</g>
+<ellipse cx="126" cy="119" rx="43" ry="13" fill="url(#shade)" />
+<g transform="translate(126 86) rotate(12) scale(0.99)" opacity="1">
+<g transform="translate(5 1)" opacity="1">
+<path d="M0-36C5-35 13-27 27-25Q32-24 32-18C31 14 20 27 1 36Q-2 38-6 35C-23 26-32 10-32-18Q-32-24-27-25Q-14-27-4-35Q-2-37 0-36" fill="url(#ice)" />
+</g>
+<path d="M0-36C5-35 13-27 27-25Q32-24 32-18C31 14 20 27 1 36Q-2 38-6 35C-23 26-32 10-32-18Q-32-24-27-25Q-14-27-4-35Q-2-37 0-36" fill="url(#glass)" stroke="#f5ffff" stroke-width="1.4"/>
+<g transform="scale(.84)" opacity="1">
+<path d="M0-36C5-35 13-27 27-25Q32-24 32-18C31 14 20 27 1 36Q-2 38-6 35C-23 26-32 10-32-18Q-32-24-27-25Q-14-27-4-35Q-2-37 0-36" fill="url(#frost)" stroke="#3666ef" stroke-width="2.5" fill-opacity=".84"/>
+<path d="M-28-16C-28 11-16 25-2 31" fill="none" stroke="#d6ffff" stroke-width="2.4" opacity="0.7"/>
+</g>
+<path d="M-23-17Q-10-20 0-26L22-17Q-6-14-21 0Z" fill="#fff" opacity="0.19"/>
+<path d="M-13 2L-3 11L15-9" fill="none" stroke="#234fd4" stroke-width="8" opacity="0.55"/>
+<path d="M-13-1L-3 8L15-12" fill="none" stroke="#fff" stroke-width="7.5" opacity="1"/>
+<ellipse cx="-14" cy="-23" rx="18" ry="5" fill="url(#shine)" />
+</g>
+<g transform="translate(32 41) rotate(0) scale(0.8)" opacity="1">
+<path d="M0-10Q1-1 8 0Q1 1 0 10Q-1 1-8 0Q-1-1 0-10" fill="#fff" />
+</g>
+<g transform="translate(148 32) rotate(0) scale(0.88)" opacity="1">
+<path d="M0-10Q1-1 8 0Q1 1 0 10Q-1 1-8 0Q-1-1 0-10" fill="#fff" />
+</g>
+<g transform="translate(164 52) rotate(0) scale(0.43)" opacity="1">
+<path d="M0-10Q1-1 8 0Q1 1 0 10Q-1 1-8 0Q-1-1 0-10" fill="#fff" />
+</g>
+<g transform="translate(84 92) rotate(0) scale(0.45)" opacity="1">
+<path d="M0-10Q1-1 8 0Q1 1 0 10Q-1 1-8 0Q-1-1 0-10" fill="#fff" />
+</g>
+<path d="M40 31l-6-9M51 27l-1-12" fill="none" stroke="#fff" stroke-width="5" opacity="0.9"/>
+</svg>
